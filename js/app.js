@@ -17,9 +17,12 @@ class IELTSApp {
 
     async init() {
         this.loadUserData();
+        this.setDataStatus('Loading vocabulary and reading data…', 'loading');
         await this.loadData();
+        if (!this.vocabularyData.length || !this.readingData.length) return;
         this.setupEventListeners();
         this.updateUI();
+        window.vocabularyModule.init();
     }
 
     async loadData() {
@@ -29,11 +32,28 @@ class IELTSApp {
                 fetch('data/reading.json')
             ]);
 
+            if (!vocabRes.ok || !readingRes.ok) {
+                throw new Error(`Data request failed (vocabulary: ${vocabRes.status}, reading: ${readingRes.status})`);
+            }
+
             this.vocabularyData = await vocabRes.json();
             this.readingData = await readingRes.json();
+            if (!Array.isArray(this.vocabularyData) || !Array.isArray(this.readingData)) {
+                throw new Error('Vocabulary and reading data must both be JSON arrays.');
+            }
+            this.setDataStatus('', 'ready');
         } catch (error) {
-            console.error('Error loading data:', error);
+            console.error('Unable to load IELTS study data:', error);
+            this.setDataStatus('Study data could not be loaded. Please refresh or check your connection.', 'error');
         }
+    }
+
+    setDataStatus(message, state) {
+        const status = document.getElementById('appStatus');
+        if (!status) return;
+        status.textContent = message;
+        status.dataset.state = state;
+        status.hidden = !message;
     }
 
     setupEventListeners() {
@@ -84,14 +104,22 @@ class IELTSApp {
     }
 
     loadUserData() {
-        const saved = localStorage.getItem('ieltsUserData');
-        if (saved) {
-            this.userData = JSON.parse(saved);
+        try {
+            const saved = localStorage.getItem('ieltsUserData');
+            if (saved) {
+                this.userData = JSON.parse(saved);
+            }
+        } catch (error) {
+            console.error('Unable to read saved IELTS progress:', error);
         }
     }
 
     saveUserData() {
-        localStorage.setItem('ieltsUserData', JSON.stringify(this.userData));
+        try {
+            localStorage.setItem('ieltsUserData', JSON.stringify(this.userData));
+        } catch (error) {
+            console.error('Unable to save IELTS progress:', error);
+        }
     }
 
     updateUI() {

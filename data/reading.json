@@ -1,0 +1,1051 @@
+[
+  {
+    "id": 1,
+    "title": "The Great Barrier Reef",
+    "topic": "Environment",
+    "difficulty": "intermediate",
+    "readingTime": "20",
+    "passage": "The Great Barrier Reef, stretching over 2,300 kilometres along the coast of Queensland, Australia, is the world's largest coral reef system. It covers an area of approximately 345,000 square kilometres and is visible from outer space. The reef is composed of billions of tiny organisms called polyps, which build and maintain the reef structure. This natural wonder is not only visually stunning but also plays a crucial role in maintaining marine biodiversity and supporting the global economy through tourism and fishing industries.\n\nHowever, the Great Barrier Reef faces unprecedented threats from climate change, particularly rising ocean temperatures and acidification. Coral bleaching, a phenomenon where corals expel the colourful algae living in their tissues, has become increasingly common. When water temperatures rise by just 1-2 degrees Celsius, corals become stressed and lose their symbiotic partners, turning white and eventually dying if conditions do not improve. Between 2016 and 2017, approximately two-thirds of the reef experienced significant bleaching, representing the most severe bleaching event ever recorded.\n\nConservation efforts are underway to protect this irreplaceable ecosystem. Scientists are developing heat-resistant coral varieties, implementing marine protection zones, and advocating for global action on climate change. Local communities and international organizations have pledged support for reef restoration projects. However, without significant reductions in global carbon emissions, experts warn that the reef may not survive the coming decades. The fate of the Great Barrier Reef serves as a critical indicator of our planet's health and our collective responsibility to protect natural ecosystems for future generations.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "The Great Barrier Reef is visible from outer space.",
+        "answer": true,
+        "explanation": "The passage states: 'is visible from outer space'"
+      },
+      {
+        "id": 2,
+        "questionType": "trueOrFalse",
+        "question": "Coral bleaching occurs when ocean temperatures rise by more than 5 degrees Celsius.",
+        "answer": false,
+        "explanation": "The passage states: 'When water temperatures rise by just 1-2 degrees Celsius, corals become stressed and lose their symbiotic partners'"
+      },
+      {
+        "id": 3,
+        "questionType": "multipleChoice",
+        "question": "What does the passage suggest about the relationship between the reef and the global economy?",
+        "options": [
+          "The reef provides 90% of global GDP",
+          "The reef supports the economy through tourism and fishing industries",
+          "The reef has no significant economic value",
+          "Only local Australian communities benefit economically"
+        ],
+        "correctOption": 1,
+        "explanation": "The passage states: 'supporting the global economy through tourism and fishing industries'"
+      },
+      {
+        "id": 4,
+        "questionType": "shortAnswer",
+        "question": "What percentage of the reef experienced bleaching between 2016 and 2017?",
+        "answer": "approximately two-thirds",
+        "explanation": "The passage states: 'Between 2016 and 2017, approximately two-thirds of the reef experienced significant bleaching'"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Artificial Intelligence and Education",
+    "topic": "Education",
+    "difficulty": "advanced",
+    "readingTime": "22",
+    "passage": "Artificial Intelligence (AI) has emerged as a transformative force in educational institutions worldwide. Rather than replacing teachers, AI technologies are being integrated into classrooms to enhance pedagogical effectiveness and personalize learning experiences. Machine learning algorithms can analyze individual student performance patterns, identifying knowledge gaps and recommending tailored learning pathways. This adaptive approach ensures that students progress at appropriate paces, maintaining engagement while building foundational competencies.\n\nOne particularly promising application of AI in education is intelligent tutoring systems (ITS). These systems provide real-time feedback and guidance, adapting content delivery based on student responses. Unlike traditional classroom instruction where teachers must address the needs of diverse learners simultaneously, ITS can offer individualized attention at scale. Research demonstrates that students using ITS demonstrate improved learning outcomes compared to conventional instruction, particularly in mathematics and science disciplines. Furthermore, these systems can identify misconceptions early, allowing intervention before problematic learning patterns become entrenched.\n\nDespite these advantages, concerns regarding AI implementation in education warrant careful consideration. Privacy and data security represent significant challenges, as educational AI systems collect extensive information about student behavior and performance. Additionally, the digital divide may be exacerbated if access to advanced AI learning tools remains concentrated in affluent regions and institutions. Educational stakeholders must ensure equitable access and establish robust safeguards to protect student data. As AI continues to evolve, educators must balance technological innovation with humanistic educational values, maintaining the irreplaceable role of educators in fostering critical thinking, creativity, and emotional development.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "According to the passage, AI is primarily being used to replace teachers in education.",
+        "answer": false,
+        "explanation": "The passage states: 'Rather than replacing teachers, AI technologies are being integrated into classrooms to enhance pedagogical effectiveness'"
+      },
+      {
+        "id": 2,
+        "questionType": "multipleChoice",
+        "question": "What advantage of intelligent tutoring systems is highlighted in the passage?",
+        "options": [
+          "They reduce the cost of education by 50%",
+          "They provide individualized attention at scale and adapt based on student responses",
+          "They eliminate the need for textbooks",
+          "They guarantee 100% student success"
+        ],
+        "correctOption": 1,
+        "explanation": "The passage states: 'ITS can offer individualized attention at scale'"
+      },
+      {
+        "id": 3,
+        "questionType": "shortAnswer",
+        "question": "What are two concerns mentioned regarding AI implementation in education?",
+        "answer": "Privacy and data security; the digital divide",
+        "explanation": "The passage states: 'Privacy and data security represent significant challenges'"
+      },
+      {
+        "id": 4,
+        "questionType": "trueOrFalse",
+        "question": "Students using intelligent tutoring systems show improved learning outcomes in all subjects equally.",
+        "answer": false,
+        "explanation": "The passage states: 'particularly in mathematics and science disciplines'"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Renewable Energy Revolution",
+    "topic": "Environment",
+    "difficulty": "intermediate",
+    "readingTime": "19",
+    "passage": "The global energy landscape is undergoing a dramatic transformation as renewable energy sources become increasingly competitive with traditional fossil fuels. Solar and wind power, once considered niche technologies, now represent the fastest-growing energy sectors worldwide. This transition is driven by multiple factors: rapidly declining costs, improved technology efficiency, environmental concerns, and supportive government policies. The cost of solar photovoltaic panels has decreased by more than 90 percent over the past decade, making solar energy accessible to both developed and developing nations.\n\nWind energy has demonstrated similar growth patterns, with modern wind turbines producing power with unprecedented efficiency. Offshore wind farms, capable of harnessing stronger and more consistent winds at sea, are becoming increasingly economically viable. Countries such as Denmark, Germany, and the United Kingdom have successfully integrated substantial quantities of wind energy into their electrical grids. This success demonstrates that renewable energy can reliably meet substantial portions of national electricity demands when properly implemented.\n\nHowever, the renewable energy transition faces significant challenges. Energy storage remains a critical bottleneck, as solar and wind generation fluctuates with weather conditions. Battery technology has improved dramatically, yet storage solutions must still expand considerably to enable full renewable energy systems. Additionally, the transition requires massive infrastructure investment and grid modernization. Workers in fossil fuel industries require support and retraining for alternative employment. Despite these obstacles, the renewable energy revolution represents humanity's most promising pathway toward sustainable development and climate change mitigation.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "multipleChoice",
+        "question": "According to the passage, what has caused the cost of solar panels to decrease significantly?",
+        "options": [
+          "Government subsidies alone",
+          "Rapidly improving technology and economies of scale",
+          "Decreased demand for electricity",
+          "International trade agreements exclusively"
+        ],
+        "correctOption": 1,
+        "explanation": "The passage states: 'rapidly declining costs, improved technology efficiency'"
+      },
+      {
+        "id": 2,
+        "questionType": "trueOrFalse",
+        "question": "The passage suggests that renewable energy is unreliable because it depends on weather conditions.",
+        "answer": false,
+        "explanation": "The passage states: 'renewable energy can reliably meet substantial portions of national electricity demands when properly implemented'"
+      },
+      {
+        "id": 3,
+        "questionType": "shortAnswer",
+        "question": "What is described as a 'critical bottleneck' in the renewable energy transition?",
+        "answer": "Energy storage",
+        "explanation": "The passage states: 'Energy storage remains a critical bottleneck'"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "The Rise of Online Learning",
+    "topic": "Education",
+    "difficulty": "intermediate",
+    "readingTime": "20",
+    "passage": "Online learning has expanded dramatically over the past two decades, transforming the way people acquire knowledge. Universities now offer entire degrees through the internet, while platforms providing short courses attract millions of learners who study in their spare time. The main advantage of this model is flexibility. Students can watch lectures at any hour, repeat difficult sections and progress at their own pace, which is particularly valuable for adults who combine study with full-time employment. Online courses are also usually cheaper than campus-based programmes because institutions do not need to maintain large buildings.\n\nNevertheless, critics point out several weaknesses. Completion rates for online courses are often much lower than for traditional classes, largely because learners lack the discipline and personal contact that a classroom provides. Without immediate feedback from a teacher, misunderstandings can go unnoticed for weeks. In addition, students in areas with poor internet connectivity may be excluded altogether, widening existing educational inequalities.\n\nMany educators therefore advocate a blended approach, in which online resources supplement rather than replace face-to-face teaching. Such a model combines the convenience of digital tools with the motivation that comes from interaction with teachers and classmates.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "Online courses are usually more expensive than campus-based programmes.",
+        "answer": false,
+        "explanation": "The passage states: 'Online courses are also usually cheaper than campus-based programmes because institutions do not need to maintain large buildings'"
+      },
+      {
+        "id": 2,
+        "questionType": "multipleChoice",
+        "question": "Why do completion rates tend to be lower for online courses?",
+        "options": [
+          "The courses are too short",
+          "Learners lack discipline and personal contact",
+          "Teachers are unqualified",
+          "Universities refuse to give certificates"
+        ],
+        "correctOption": 1,
+        "explanation": "The passage states: 'largely because learners lack the discipline and personal contact that a classroom provides'"
+      },
+      {
+        "id": 3,
+        "questionType": "shortAnswer",
+        "question": "What approach do many educators recommend?",
+        "answer": "A blended approach",
+        "explanation": "The passage states: 'Many educators therefore advocate a blended approach'"
+      },
+      {
+        "id": 4,
+        "questionType": "trueOrFalse",
+        "question": "Poor internet connectivity can exclude some students from online learning.",
+        "answer": true,
+        "explanation": "The passage states: 'students in areas with poor internet connectivity may be excluded altogether'"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Automation and the Future of Work",
+    "topic": "Technology",
+    "difficulty": "advanced",
+    "readingTime": "22",
+    "passage": "Automation has long been associated with factory production lines, but recent advances in artificial intelligence are extending it into occupations once considered immune to mechanisation. Software can now draft legal documents, analyse medical scans and handle routine customer enquiries, tasks that previously required years of professional training. Economists disagree about the consequences. Optimists argue that technological change has always created more jobs than it destroyed, because new industries emerge to replace those that decline. The invention of the personal computer, for instance, eliminated typing pools but generated millions of positions in software and design.\n\nPessimists, however, contend that the pace of current change is unprecedented, leaving little time for workers to retrain. They also warn that the benefits of automation may be concentrated among the owners of technology, thereby widening the income gap. Workers in routine, repetitive roles appear the most vulnerable, whereas jobs demanding creativity, empathy and complex judgement are considered relatively secure.\n\nMost analysts agree on one point: adaptability will be the defining skill of the coming decades. Governments are therefore urged to invest in lifelong learning programmes so that employees can move into new fields as the demand for particular skills shifts.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "Optimists believe technology has historically created more jobs than it destroyed.",
+        "answer": true,
+        "explanation": "The passage states: 'technological change has always created more jobs than it destroyed'"
+      },
+      {
+        "id": 2,
+        "questionType": "trueOrFalse",
+        "question": "According to the passage, jobs requiring creativity and empathy are the most vulnerable to automation.",
+        "answer": false,
+        "explanation": "The passage states: 'jobs demanding creativity, empathy and complex judgement are considered relatively secure'"
+      },
+      {
+        "id": 3,
+        "questionType": "multipleChoice",
+        "question": "What concern do pessimists raise?",
+        "options": [
+          "Machines will refuse to work",
+          "Change is too fast for workers to retrain, and the benefits may widen the income gap",
+          "New industries never emerge",
+          "Computers are too expensive for companies"
+        ],
+        "correctOption": 1,
+        "explanation": "The passage states: 'the pace of current change is unprecedented, leaving little time for workers to retrain'"
+      },
+      {
+        "id": 4,
+        "questionType": "shortAnswer",
+        "question": "Which skill will define the coming decades according to most analysts?",
+        "answer": "Adaptability",
+        "explanation": "The passage states: 'adaptability will be the defining skill of the coming decades'"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Smart Cities",
+    "topic": "Technology",
+    "difficulty": "intermediate",
+    "readingTime": "19",
+    "passage": "A smart city uses digital technology to manage its resources and services more efficiently. Thousands of sensors installed in roads, buildings and water pipes collect data continuously, which is then analysed to improve daily life. In some cities, traffic lights adjust automatically to reduce congestion, while street lamps dim when nobody is nearby, saving electricity. Waste bins that signal when they are full allow collection trucks to plan shorter, cheaper routes.\n\nSupporters claim that such systems cut costs, reduce pollution and make cities more pleasant places to live. Residents can also use mobile applications to report problems, check bus arrival times or pay for parking, which saves time and encourages public participation.\n\nHowever, smart cities raise important concerns. Because sensors and cameras record the movements of residents, critics fear that the technology could become a tool for mass surveillance. Data security is another worry, since a cyber attack on a city's network could disrupt transport, electricity and emergency services at the same time. Furthermore, the high cost of installing new systems means that poorer cities may be unable to benefit. Experts therefore recommend strong privacy laws and transparent rules about how data is stored and used.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "Street lamps in some smart cities dim when nobody is nearby.",
+        "answer": true,
+        "explanation": "The passage states: 'street lamps dim when nobody is nearby, saving electricity'"
+      },
+      {
+        "id": 2,
+        "questionType": "trueOrFalse",
+        "question": "The passage claims that smart city technology is affordable for every city.",
+        "answer": false,
+        "explanation": "The passage states: 'the high cost of installing new systems means that poorer cities may be unable to benefit'"
+      },
+      {
+        "id": 3,
+        "questionType": "shortAnswer",
+        "question": "What do waste bins that signal when they are full allow collection trucks to do?",
+        "answer": "Plan shorter, cheaper routes",
+        "explanation": "The passage states: 'allow collection trucks to plan shorter, cheaper routes'"
+      },
+      {
+        "id": 4,
+        "questionType": "multipleChoice",
+        "question": "What could a cyber attack on a city's network cause?",
+        "options": [
+          "Higher taxes",
+          "Disruption of transport, electricity and emergency services",
+          "Loss of mobile applications only",
+          "A reduction in the number of sensors"
+        ],
+        "correctOption": 1,
+        "explanation": "The passage states: 'could disrupt transport, electricity and emergency services at the same time'"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "The Science of Sleep",
+    "topic": "Health",
+    "difficulty": "intermediate",
+    "readingTime": "20",
+    "passage": "Sleep is essential for physical and mental health, yet millions of people regularly fail to get enough of it. Most adults need between seven and nine hours each night. During sleep, the brain organises memories, the body repairs damaged tissue and the immune system becomes stronger. Researchers have found that people who sleep poorly are more likely to develop heart disease, obesity and depression.\n\nModern lifestyles are partly responsible for the problem. Exposure to the bright screens of phones and laptops late at night suppresses the hormone that tells the body it is time to rest. Irregular working hours, caffeine and stress also interfere with natural sleep patterns. Teenagers are especially affected, as their body clocks naturally shift later, yet most schools start early in the morning.\n\nSome schools have responded by starting lessons later, and studies suggest that students in these schools achieve better results and report fewer health problems. Sleep specialists also recommend keeping a regular bedtime, avoiding screens for an hour before sleeping and keeping the bedroom dark and quiet. Although such advice appears simple, it can significantly improve quality of life.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "During sleep the immune system becomes weaker.",
+        "answer": false,
+        "explanation": "The passage states: 'the immune system becomes stronger'"
+      },
+      {
+        "id": 2,
+        "questionType": "multipleChoice",
+        "question": "Why are teenagers especially affected by lack of sleep?",
+        "options": [
+          "They drink more caffeine",
+          "Their body clocks shift later but schools start early",
+          "They need less sleep than adults",
+          "They have irregular working hours"
+        ],
+        "correctOption": 1,
+        "explanation": "The passage states: 'their body clocks naturally shift later, yet most schools start early in the morning'"
+      },
+      {
+        "id": 3,
+        "questionType": "shortAnswer",
+        "question": "How many hours of sleep do most adults need?",
+        "answer": "Between seven and nine hours each night",
+        "explanation": "The passage states: 'Most adults need between seven and nine hours each night'"
+      },
+      {
+        "id": 4,
+        "questionType": "trueOrFalse",
+        "question": "Screen light late at night suppresses the hormone that signals it is time to rest.",
+        "answer": true,
+        "explanation": "The passage states: 'suppresses the hormone that tells the body it is time to rest'"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Sugar and Public Health",
+    "topic": "Health",
+    "difficulty": "advanced",
+    "readingTime": "22",
+    "passage": "Over the past half-century, global sugar consumption has risen steeply, largely because manufacturers add it to a wide range of processed foods, including bread, sauces and drinks that few people would describe as sweet. Health authorities now link excessive sugar intake to obesity, tooth decay and type 2 diabetes, conditions that place an enormous burden on healthcare systems.\n\nIn response, several governments have introduced taxes on sugary drinks. Advocates argue that such measures discourage consumption and generate revenue that can be spent on public health programmes. Evidence from some countries suggests that the taxes have prompted manufacturers to reduce the sugar content of their products, an outcome that may be more significant than any change in consumer behaviour.\n\nOpponents counter that taxation is an unfair burden on low-income households, which spend a larger proportion of their income on food. They also maintain that individuals, rather than governments, should be responsible for their dietary choices. Furthermore, critics point out that focusing on a single ingredient may distract attention from other contributors to poor health, such as physical inactivity.\n\nPublic health experts generally favour a combination of strategies, including clearer food labelling, restrictions on advertising to children and education campaigns, rather than relying on any single policy.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "Sugar is added only to foods that people regard as sweet.",
+        "answer": false,
+        "explanation": "The passage states: 'bread, sauces and drinks that few people would describe as sweet'"
+      },
+      {
+        "id": 2,
+        "questionType": "multipleChoice",
+        "question": "Which outcome of sugar taxes may be more significant than changes in consumer behaviour?",
+        "options": [
+          "Manufacturers reducing the sugar content of products",
+          "Lower prices for fruit",
+          "A ban on processed food",
+          "Increased advertising to children"
+        ],
+        "correctOption": 0,
+        "explanation": "The passage states: 'prompted manufacturers to reduce the sugar content of their products'"
+      },
+      {
+        "id": 3,
+        "questionType": "shortAnswer",
+        "question": "Which group do opponents say is unfairly burdened by sugar taxes?",
+        "answer": "Low-income households",
+        "explanation": "The passage states: 'taxation is an unfair burden on low-income households'"
+      },
+      {
+        "id": 4,
+        "questionType": "trueOrFalse",
+        "question": "Public health experts generally prefer to rely on a single policy.",
+        "answer": false,
+        "explanation": "The passage states: 'rather than relying on any single policy'"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Ageing Populations",
+    "topic": "Society",
+    "difficulty": "advanced",
+    "readingTime": "22",
+    "passage": "Many countries are experiencing a demographic shift as people live longer and birth rates fall. In Japan and several European nations, the proportion of citizens over the age of sixty-five is rising rapidly, while the number of young workers is shrinking. This trend creates serious economic and social challenges.\n\nThe most immediate problem is financial. Pensions and healthcare are funded largely through taxes paid by the working population, so a smaller workforce must support a growing number of retirees. Governments have responded by raising the retirement age, encouraging private savings and, in some cases, attracting younger immigrants to fill labour shortages. Demand for medical care also increases with age, requiring more hospitals, nurses and specialised treatment for chronic conditions.\n\nHowever, an older population is not purely a burden. Many retirees remain healthy and active, contributing as volunteers, caring for grandchildren and passing on valuable experience. Some businesses have also identified opportunities, developing products ranging from mobility aids to leisure services designed for older consumers.\n\nSociologists suggest that the key to coping with ageing is to challenge outdated stereotypes, allowing older people to remain productive members of society for as long as they wish.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "Birth rates are rising in countries with ageing populations.",
+        "answer": false,
+        "explanation": "The passage states: 'people live longer and birth rates fall'"
+      },
+      {
+        "id": 2,
+        "questionType": "multipleChoice",
+        "question": "How have governments responded to the financial pressure?",
+        "options": [
+          "By lowering taxes",
+          "By raising the retirement age and encouraging private savings",
+          "By closing hospitals",
+          "By banning immigration"
+        ],
+        "correctOption": 1,
+        "explanation": "The passage states: 'raising the retirement age, encouraging private savings'"
+      },
+      {
+        "id": 3,
+        "questionType": "shortAnswer",
+        "question": "Name one way in which retirees contribute to society.",
+        "answer": "Volunteering / caring for grandchildren / passing on experience",
+        "explanation": "The passage states: 'contributing as volunteers, caring for grandchildren and passing on valuable experience'"
+      },
+      {
+        "id": 4,
+        "questionType": "trueOrFalse",
+        "question": "The passage states that an older population is purely a burden.",
+        "answer": false,
+        "explanation": "The passage states: 'an older population is not purely a burden'"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Volunteering and Community Life",
+    "topic": "Society",
+    "difficulty": "intermediate",
+    "readingTime": "19",
+    "passage": "Volunteering is an activity in which people give their time without payment to help others or to support a cause. Volunteers run food banks, coach youth sports teams, clean public spaces and assist in hospitals. Many charities could not operate without them.\n\nResearch suggests that volunteering benefits not only the community but also the volunteers themselves. People who help others often report greater life satisfaction and lower levels of loneliness. Young people can gain practical experience and develop teamwork and communication skills, which may improve their career prospects. For retired people, volunteering provides a sense of purpose and a way to remain socially connected.\n\nDespite these advantages, participation is not equally distributed. People working long hours or caring for relatives often lack the time to volunteer, and some potential volunteers are discouraged by a lack of information about opportunities. To address this, several governments and schools have introduced programmes that encourage young people to serve their communities, with some making a minimum amount of community service a graduation requirement.\n\nSupporters of such schemes argue that early experience builds lasting habits of civic responsibility, while critics claim that service which is compulsory loses its voluntary spirit.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "Volunteers are usually paid a small salary.",
+        "answer": false,
+        "explanation": "The passage states: 'give their time without payment'"
+      },
+      {
+        "id": 2,
+        "questionType": "shortAnswer",
+        "question": "What do people who help others often report lower levels of?",
+        "answer": "Loneliness",
+        "explanation": "The passage states: 'lower levels of loneliness'"
+      },
+      {
+        "id": 3,
+        "questionType": "multipleChoice",
+        "question": "Why do some people not volunteer?",
+        "options": [
+          "They dislike charities",
+          "They lack the time or information about opportunities",
+          "Volunteering is illegal",
+          "They are paid more elsewhere"
+        ],
+        "correctOption": 1,
+        "explanation": "The passage states: 'often lack the time to volunteer, and some potential volunteers are discouraged by a lack of information about opportunities'"
+      },
+      {
+        "id": 4,
+        "questionType": "trueOrFalse",
+        "question": "Critics say compulsory service loses its voluntary spirit.",
+        "answer": true,
+        "explanation": "The passage states: 'service which is compulsory loses its voluntary spirit'"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Microfinance and Poverty Reduction",
+    "topic": "Economy",
+    "difficulty": "intermediate",
+    "readingTime": "20",
+    "passage": "Microfinance refers to the provision of small loans to people who are too poor to qualify for traditional bank credit. The idea became widely known in the 1970s, when an economist in Bangladesh began lending tiny sums to village women so that they could buy materials for small businesses such as weaving or poultry farming. Borrowers were organised into groups, and members encouraged each other to repay on time.\n\nSupporters believe microfinance empowers poor families to start enterprises, earn a regular income and invest in their children's education. Because the majority of borrowers are women, it has also been credited with improving the status of women within households.\n\nNevertheless, recent studies have produced mixed results. While some borrowers do improve their living standards, others fall into a cycle of debt when their businesses fail or when they borrow from several lenders simultaneously. High interest rates, which lenders justify by the cost of administering small loans, have also attracted criticism.\n\nMany experts therefore argue that microfinance is most effective when combined with training, savings services and insurance, rather than treated as a complete solution to poverty.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "Microfinance provides large loans to wealthy businesses.",
+        "answer": false,
+        "explanation": "The passage states: 'small loans to people who are too poor to qualify for traditional bank credit'"
+      },
+      {
+        "id": 2,
+        "questionType": "shortAnswer",
+        "question": "What did group members encourage each other to do?",
+        "answer": "Repay on time",
+        "explanation": "The passage states: 'members encouraged each other to repay on time'"
+      },
+      {
+        "id": 3,
+        "questionType": "multipleChoice",
+        "question": "Why have some borrowers fallen into debt?",
+        "options": [
+          "Banks refused to lend to them",
+          "Their businesses failed or they borrowed from several lenders at once",
+          "Interest rates were too low",
+          "They were not organised into groups"
+        ],
+        "correctOption": 1,
+        "explanation": "The passage states: 'others fall into a cycle of debt when their businesses fail or when they borrow from several lenders simultaneously'"
+      },
+      {
+        "id": 4,
+        "questionType": "trueOrFalse",
+        "question": "Most borrowers are women.",
+        "answer": true,
+        "explanation": "The passage states: 'the majority of borrowers are women'"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Globalisation and Trade",
+    "topic": "Economy",
+    "difficulty": "advanced",
+    "readingTime": "22",
+    "passage": "Globalisation, the growing interconnection of national economies through trade, investment and migration, has reshaped the modern world. Falling transport costs and advances in communication allow companies to design a product in one country, manufacture it in another and sell it on every continent. Consumers benefit from lower prices and a wider choice of goods, while developing nations can gain employment and technology by joining international supply chains.\n\nCritics, however, argue that the benefits have been distributed unevenly. Industries in wealthier countries have relocated factories to regions where wages are lower, leaving communities that once depended on manufacturing with high unemployment. Meanwhile, workers in some developing countries endure poor conditions and receive minimal protection. There are also fears that a handful of multinational corporations have become so powerful that they can influence government policy and drive local businesses out of the market.\n\nEnvironmental concerns add to the debate, as the shipping of goods across the world contributes to greenhouse gas emissions. Some economists therefore advocate a more balanced approach, in which countries remain open to trade but also protect vulnerable industries and enforce labour and environmental standards.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "Globalisation has benefited all groups equally.",
+        "answer": false,
+        "explanation": "The passage states: 'the benefits have been distributed unevenly'"
+      },
+      {
+        "id": 2,
+        "questionType": "multipleChoice",
+        "question": "What happened in communities that once depended on manufacturing?",
+        "options": [
+          "They gained higher wages",
+          "They experienced high unemployment",
+          "They stopped using technology",
+          "They became multinational corporations"
+        ],
+        "correctOption": 1,
+        "explanation": "The passage states: 'leaving communities that once depended on manufacturing with high unemployment'"
+      },
+      {
+        "id": 3,
+        "questionType": "shortAnswer",
+        "question": "What environmental problem is linked to shipping goods across the world?",
+        "answer": "Greenhouse gas emissions",
+        "explanation": "The passage states: 'contributes to greenhouse gas emissions'"
+      },
+      {
+        "id": 4,
+        "questionType": "trueOrFalse",
+        "question": "Consumers benefit from lower prices under globalisation.",
+        "answer": true,
+        "explanation": "The passage states: 'Consumers benefit from lower prices and a wider choice of goods'"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Prison Reform and Rehabilitation",
+    "topic": "Government & Law",
+    "difficulty": "advanced",
+    "readingTime": "22",
+    "passage": "Debate about the purpose of prison has intensified in recent decades. Traditionally, imprisonment has been justified on three grounds: it punishes offenders, deters others from committing crimes and protects the public by removing dangerous individuals from society. A fourth objective, rehabilitation, has gained prominence, based on the idea that prisoners should leave custody better prepared to lead law-abiding lives.\n\nEvidence suggests that purely punitive systems often fail. In several countries, a large proportion of released prisoners reoffend within a few years, suggesting that harsh conditions alone do not change behaviour. By contrast, programmes that provide education, vocational training and psychological support have been associated with lower reoffending rates. Norway, which emphasises preparation for life after release, is frequently cited as an example, and its reoffending rate is among the lowest in Europe.\n\nOpponents of this approach argue that comfortable prisons undermine deterrence and offend the victims of crime. They also question whether limited public funds should be spent on offenders rather than on schools or hospitals. Supporters respond that reducing reoffending ultimately protects the public and saves money, since each prisoner who avoids returning to crime lowers the long-term cost to society.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "Rehabilitation has become more prominent as an objective of imprisonment.",
+        "answer": true,
+        "explanation": "The passage states: 'A fourth objective, rehabilitation, has gained prominence'"
+      },
+      {
+        "id": 2,
+        "questionType": "multipleChoice",
+        "question": "Which programmes are linked to lower reoffending rates?",
+        "options": [
+          "Harsher punishments",
+          "Education, vocational training and psychological support",
+          "Longer sentences",
+          "Isolation from other prisoners"
+        ],
+        "correctOption": 1,
+        "explanation": "The passage states: 'programmes that provide education, vocational training and psychological support have been associated with lower reoffending rates'"
+      },
+      {
+        "id": 3,
+        "questionType": "shortAnswer",
+        "question": "Which country is frequently cited as an example of preparation for life after release?",
+        "answer": "Norway",
+        "explanation": "The passage states: 'Norway, which emphasises preparation for life after release, is frequently cited as an example'"
+      },
+      {
+        "id": 4,
+        "questionType": "trueOrFalse",
+        "question": "Opponents argue that comfortable prisons strengthen deterrence.",
+        "answer": false,
+        "explanation": "The passage states: 'comfortable prisons undermine deterrence'"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Should Voting Be Compulsory?",
+    "topic": "Government & Law",
+    "difficulty": "intermediate",
+    "readingTime": "20",
+    "passage": "In a number of countries, including Australia and Belgium, citizens are legally required to vote in national elections and may be fined if they fail to do so. Supporters of compulsory voting argue that it ensures election results reflect the will of the entire population rather than only the most motivated groups. Turnout in such countries often approaches ninety per cent, compared with considerably lower figures where voting is optional.\n\nAdvocates also claim that compulsory voting reduces the influence of extreme views, because parties must appeal to the broad centre of society rather than concentrating on loyal supporters. In addition, they suggest that it encourages citizens to take an interest in politics, since everyone knows they must make a decision on polling day.\n\nOpponents, however, regard voting as a democratic right that includes the freedom not to participate. Forcing people to vote, they argue, may result in uninformed or random choices, and some voters may deliberately spoil their ballots in protest. Others note that the money spent on enforcing the law could be used to improve civic education.\n\nWhatever the system, most political scientists agree that high participation depends on public trust in the fairness of elections and in the honesty of politicians.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "In countries with compulsory voting, citizens may be fined for not voting.",
+        "answer": true,
+        "explanation": "The passage states: 'may be fined if they fail to do so'"
+      },
+      {
+        "id": 2,
+        "questionType": "multipleChoice",
+        "question": "What do advocates claim about extreme views?",
+        "options": [
+          "They become more influential",
+          "Their influence is reduced because parties must appeal to the broad centre",
+          "They are banned by law",
+          "They disappear completely"
+        ],
+        "correctOption": 1,
+        "explanation": "The passage states: 'compulsory voting reduces the influence of extreme views'"
+      },
+      {
+        "id": 3,
+        "questionType": "shortAnswer",
+        "question": "What might some voters do in protest?",
+        "answer": "Spoil their ballots",
+        "explanation": "The passage states: 'deliberately spoil their ballots in protest'"
+      },
+      {
+        "id": 4,
+        "questionType": "trueOrFalse",
+        "question": "Opponents suggest that enforcement money could be used to improve civic education.",
+        "answer": true,
+        "explanation": "The passage states: 'could be used to improve civic education'"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "The Power of Advertising",
+    "topic": "Media & Advertising",
+    "difficulty": "intermediate",
+    "readingTime": "19",
+    "passage": "Advertising is a powerful force in modern society. Companies spend enormous sums on promotional campaigns because they know that effective advertising can shape the way people think about products and brands. Advertisers use a range of techniques, including catchy slogans, attractive images and celebrity endorsements, to create positive associations in the minds of consumers.\n\nMany advertisements appeal to emotions rather than logic. A car commercial, for example, may show a happy family travelling through beautiful scenery, suggesting that the vehicle will bring freedom and happiness. Digital technology has made targeting even more precise, because online platforms collect data about users' interests and display personalised advertisements accordingly.\n\nCritics argue that advertising encourages people to buy things they do not need, fostering a culture of consumerism that wastes resources. Children are considered particularly vulnerable because they cannot always distinguish between entertainment and persuasion, and several countries have restricted advertising aimed at them.\n\nDefenders, on the other hand, point out that advertising provides valuable information about new products, supports free media content and stimulates competition, which can lead to lower prices and better quality.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "Many advertisements appeal to emotions rather than logic.",
+        "answer": true,
+        "explanation": "The passage states: 'Many advertisements appeal to emotions rather than logic'"
+      },
+      {
+        "id": 2,
+        "questionType": "multipleChoice",
+        "question": "Why are children considered particularly vulnerable to advertising?",
+        "options": [
+          "They have more money than adults",
+          "They cannot always distinguish between entertainment and persuasion",
+          "They dislike television",
+          "They see fewer advertisements"
+        ],
+        "correctOption": 1,
+        "explanation": "The passage states: 'they cannot always distinguish between entertainment and persuasion'"
+      },
+      {
+        "id": 3,
+        "questionType": "shortAnswer",
+        "question": "What do online platforms collect to personalise advertisements?",
+        "answer": "Data about users' interests",
+        "explanation": "The passage states: 'collect data about users' interests'"
+      },
+      {
+        "id": 4,
+        "questionType": "trueOrFalse",
+        "question": "According to defenders, advertising stimulates competition.",
+        "answer": true,
+        "explanation": "The passage states: 'stimulates competition'"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Fake News in the Digital Age",
+    "topic": "Media & Advertising",
+    "difficulty": "advanced",
+    "readingTime": "22",
+    "passage": "The term 'fake news' refers to deliberately false information presented as genuine reporting. Although propaganda and rumour have existed for centuries, social media has enabled misleading stories to spread faster and further than ever before. Algorithms that prioritise content likely to provoke strong reactions can amplify sensational claims, regardless of their accuracy.\n\nResearch indicates that false stories frequently attract more attention than corrections, partly because they are novel and emotionally charged. Furthermore, people tend to believe information that confirms their existing opinions, a tendency known as confirmation bias. As a result, individuals may share stories without verifying their source, inadvertently contributing to the spread of misinformation.\n\nThe consequences can be serious. False health advice has led people to reject vaccines, while fabricated political stories have undermined public trust in elections and institutions. Governments and technology companies have responded by introducing fact-checking services and labelling doubtful content. However, critics warn that excessive control risks censorship and the suppression of legitimate opinion.\n\nMany educators therefore emphasise media literacy: teaching people to check the credibility of sources, compare multiple reports and question headlines that seem designed to provoke outrage.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "Propaganda and rumour are new phenomena created by social media.",
+        "answer": false,
+        "explanation": "The passage states: 'propaganda and rumour have existed for centuries'"
+      },
+      {
+        "id": 2,
+        "questionType": "multipleChoice",
+        "question": "What is confirmation bias?",
+        "options": [
+          "A method of fact-checking",
+          "A type of social media algorithm",
+          "A tendency to believe information that confirms existing opinions",
+          "A government censorship policy"
+        ],
+        "correctOption": 2,
+        "explanation": "The passage states: 'people tend to believe information that confirms their existing opinions'"
+      },
+      {
+        "id": 3,
+        "questionType": "shortAnswer",
+        "question": "What do many educators emphasise to combat misinformation?",
+        "answer": "Media literacy",
+        "explanation": "The passage states: 'Many educators therefore emphasise media literacy'"
+      },
+      {
+        "id": 4,
+        "questionType": "trueOrFalse",
+        "question": "Critics warn that excessive control of content may lead to censorship.",
+        "answer": true,
+        "explanation": "The passage states: 'excessive control risks censorship'"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "The Gig Economy",
+    "topic": "Work & Careers",
+    "difficulty": "intermediate",
+    "readingTime": "20",
+    "passage": "The gig economy describes a labour market in which workers take short-term jobs or freelance tasks rather than permanent positions. Drivers who use ride-hailing applications, couriers who deliver meals and designers who find clients online are typical examples. Digital platforms connect workers directly with customers, allowing people to earn money whenever they choose.\n\nFor many workers, the main attraction is flexibility. Students, parents and retirees can fit paid work around other commitments, and people can combine several sources of income. Businesses also benefit, since they can hire labour only when it is needed and avoid the cost of full-time contracts.\n\nHowever, critics highlight significant disadvantages. Gig workers are usually classified as self-employed, meaning they often receive no sick pay, paid holiday or pension contributions. Income can be unpredictable, and workers may be removed from a platform without warning. Some governments have therefore debated whether these workers should be granted the rights of regular employees.\n\nThe debate illustrates a broader challenge: how to retain the advantages of flexibility while protecting workers from insecurity.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "Gig workers are usually classified as full-time employees.",
+        "answer": false,
+        "explanation": "The passage states: 'Gig workers are usually classified as self-employed'"
+      },
+      {
+        "id": 2,
+        "questionType": "multipleChoice",
+        "question": "What is the main attraction of gig work for many workers?",
+        "options": [
+          "Flexibility",
+          "Job security",
+          "Pension contributions",
+          "Paid holiday"
+        ],
+        "correctOption": 0,
+        "explanation": "The passage states: 'the main attraction is flexibility'"
+      },
+      {
+        "id": 3,
+        "questionType": "shortAnswer",
+        "question": "Name one example of a gig worker mentioned in the passage.",
+        "answer": "Drivers using ride-hailing apps / couriers delivering meals / designers finding clients online",
+        "explanation": "The passage states: 'Drivers who use ride-hailing applications, couriers who deliver meals and designers who find clients online are typical examples'"
+      },
+      {
+        "id": 4,
+        "questionType": "trueOrFalse",
+        "question": "Businesses benefit because they can hire labour only when it is needed.",
+        "answer": true,
+        "explanation": "The passage states: 'hire labour only when it is needed'"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "The Four-Day Working Week",
+    "topic": "Work & Careers",
+    "difficulty": "advanced",
+    "readingTime": "22",
+    "passage": "The traditional five-day working week, introduced during the industrial era, is increasingly being questioned. Several companies and governments have trialled a four-day week in which employees work fewer hours but receive the same pay. Participants in some trials reported lower stress, better health and improved work-life balance, while many employers observed that productivity remained stable or even increased.\n\nAdvocates propose that shorter weeks encourage workers to concentrate more intensely and to eliminate unnecessary meetings. They also suggest that the policy could reduce commuting, lowering both traffic congestion and carbon emissions, and that it may help companies attract and retain talented staff in a competitive labour market.\n\nSceptics, however, caution that the model may not suit every sector. Hospitals, restaurants and emergency services require continuous coverage, so reducing hours may simply mean hiring additional staff at greater expense. Moreover, some employees in demanding professions may end up compressing five days of work into four, increasing pressure rather than relieving it.\n\nBecause the available evidence comes mainly from small-scale trials in particular industries, researchers recommend further studies before the approach is adopted on a wide scale.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "In the trials mentioned, employees worked fewer hours for reduced pay.",
+        "answer": false,
+        "explanation": "The passage states: 'work fewer hours but receive the same pay'"
+      },
+      {
+        "id": 2,
+        "questionType": "multipleChoice",
+        "question": "Why might a four-day week not suit hospitals?",
+        "options": [
+          "Hospitals are closed at weekends",
+          "Doctors dislike short weeks",
+          "They require continuous coverage, so more staff may be needed",
+          "Patients prefer five-day schedules"
+        ],
+        "correctOption": 2,
+        "explanation": "The passage states: 'Hospitals, restaurants and emergency services require continuous coverage, so reducing hours may simply mean hiring additional staff at greater expense'"
+      },
+      {
+        "id": 3,
+        "questionType": "shortAnswer",
+        "question": "What do researchers recommend before the approach is widely adopted?",
+        "answer": "Further studies",
+        "explanation": "The passage states: 'researchers recommend further studies'"
+      },
+      {
+        "id": 4,
+        "questionType": "trueOrFalse",
+        "question": "Advocates say shorter weeks could reduce commuting and carbon emissions.",
+        "answer": true,
+        "explanation": "The passage states: 'reduce commuting, lowering both traffic congestion and carbon emissions'"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "The Mystery of Bird Migration",
+    "topic": "Science & Research",
+    "difficulty": "intermediate",
+    "readingTime": "20",
+    "passage": "Every year, billions of birds travel thousands of kilometres between their breeding grounds and their winter habitats. Some species, such as the Arctic tern, undertake journeys that span almost the entire globe, while smaller songbirds may cross deserts and oceans without stopping. For centuries, people were baffled by how birds find their way.\n\nScientists now know that migrating birds use several navigational tools at once. During the day, many species follow the position of the sun, and at night they use patterns of stars. Experiments have also shown that birds can sense the Earth's magnetic field, which acts like a built-in compass. In addition, they memorise landmarks such as coastlines, rivers and mountain ranges, and some are able to recognise familiar smells.\n\nThe timing of migration is controlled mainly by changes in day length, which trigger hormonal changes that prepare birds for flight. However, climate change is altering seasonal patterns, and researchers have observed that some species now arrive at their destinations before the insects they feed on have emerged. Conservationists fear that such mismatches could threaten populations that are already in decline.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "Birds use only the sun to find their way during migration.",
+        "answer": false,
+        "explanation": "The passage states: 'migrating birds use several navigational tools at once'"
+      },
+      {
+        "id": 2,
+        "questionType": "multipleChoice",
+        "question": "What triggers the hormonal changes that prepare birds for flight?",
+        "options": [
+          "Changes in temperature",
+          "Changes in day length",
+          "Changes in food supply",
+          "Changes in wind direction"
+        ],
+        "correctOption": 1,
+        "explanation": "The passage states: 'changes in day length, which trigger hormonal changes that prepare birds for flight'"
+      },
+      {
+        "id": 3,
+        "questionType": "shortAnswer",
+        "question": "What acts like a built-in compass for birds?",
+        "answer": "The Earth's magnetic field",
+        "explanation": "The passage states: 'birds can sense the Earth's magnetic field, which acts like a built-in compass'"
+      },
+      {
+        "id": 4,
+        "questionType": "trueOrFalse",
+        "question": "Some species now arrive before the insects they feed on have emerged.",
+        "answer": true,
+        "explanation": "The passage states: 'some species now arrive at their destinations before the insects they feed on have emerged'"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Gene Editing: Promise and Risk",
+    "topic": "Science & Research",
+    "difficulty": "advanced",
+    "readingTime": "22",
+    "passage": "Advances in gene-editing technology have opened new possibilities in medicine and agriculture. Techniques such as CRISPR enable scientists to make precise changes to the DNA of living organisms, in effect cutting out faulty sections and replacing them with healthy ones. Researchers hope that the technology can eventually cure inherited disorders such as sickle cell disease, and early clinical trials have produced encouraging results.\n\nIn agriculture, gene editing may produce crops that resist drought, pests or disease, reducing the need for chemical pesticides. Supporters emphasise that, unlike older genetic modification methods, editing often involves altering a plant's own genes rather than introducing foreign ones.\n\nNevertheless, the technology provokes intense ethical debate. The most controversial issue concerns changes to human embryos, because alterations would be inherited by future generations. Critics fear that the technique could be used not only to treat disease but also to select traits such as intelligence or appearance, creating new forms of inequality between those who can afford enhancement and those who cannot.\n\nMost scientific organisations call for strict regulation, transparent research and wide public discussion before any application affecting human heredity is permitted.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "Gene editing could produce crops that resist drought.",
+        "answer": true,
+        "explanation": "The passage states: 'crops that resist drought, pests or disease'"
+      },
+      {
+        "id": 2,
+        "questionType": "multipleChoice",
+        "question": "Why are changes to human embryos so controversial?",
+        "options": [
+          "They are very cheap",
+          "The alterations would be inherited by future generations",
+          "They always fail",
+          "They damage crops"
+        ],
+        "correctOption": 1,
+        "explanation": "The passage states: 'alterations would be inherited by future generations'"
+      },
+      {
+        "id": 3,
+        "questionType": "shortAnswer",
+        "question": "Which inherited disorder do researchers hope gene editing could cure?",
+        "answer": "Sickle cell disease",
+        "explanation": "The passage states: 'inherited disorders such as sickle cell disease'"
+      },
+      {
+        "id": 4,
+        "questionType": "trueOrFalse",
+        "question": "Most scientific organisations oppose any form of regulation.",
+        "answer": false,
+        "explanation": "The passage states: 'call for strict regulation'"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Traffic Congestion in Big Cities",
+    "topic": "Urban Life & Transport",
+    "difficulty": "intermediate",
+    "readingTime": "19",
+    "passage": "Traffic congestion is a daily frustration for residents of large cities around the world. As urban populations grow and more households buy cars, roads become overcrowded, journey times lengthen and air quality deteriorates. Studies estimate that drivers in some cities spend several days each year stuck in traffic.\n\nAuthorities have tried various solutions. Building new roads may seem logical, yet it often attracts more vehicles, so congestion soon returns. More successful policies discourage private car use directly. London and Singapore, for example, charge drivers a fee for entering busy central zones, which has reduced traffic and raised money for public transport.\n\nImproving buses, trams and metro systems is another priority, as people will leave their cars at home only if alternatives are fast, reliable and affordable. Some cities have also created cycle lanes and pedestrian zones, while employers are encouraged to offer flexible hours so that fewer people travel at the same time.\n\nUrban planners increasingly argue that the most effective long-term strategy is to design cities so that homes, workplaces and shops are located close together, reducing the need for long journeys.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "Building new roads is described as a lasting solution to congestion.",
+        "answer": false,
+        "explanation": "The passage states: 'it often attracts more vehicles, so congestion soon returns'"
+      },
+      {
+        "id": 2,
+        "questionType": "multipleChoice",
+        "question": "What have London and Singapore done to reduce traffic?",
+        "options": [
+          "Charged drivers a fee to enter busy central zones",
+          "Banned all private cars",
+          "Built more motorways",
+          "Made buses free"
+        ],
+        "correctOption": 0,
+        "explanation": "The passage states: 'charge drivers a fee for entering busy central zones'"
+      },
+      {
+        "id": 3,
+        "questionType": "shortAnswer",
+        "question": "What must alternatives to cars be like for people to leave their cars at home?",
+        "answer": "Fast, reliable and affordable",
+        "explanation": "The passage states: 'fast, reliable and affordable'"
+      },
+      {
+        "id": 4,
+        "questionType": "trueOrFalse",
+        "question": "Urban planners suggest locating homes, workplaces and shops close together.",
+        "answer": true,
+        "explanation": "The passage states: 'homes, workplaces and shops are located close together'"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "title": "The Problem of Overtourism",
+    "topic": "Urban Life & Transport",
+    "difficulty": "advanced",
+    "readingTime": "22",
+    "passage": "Tourism is one of the world's largest industries, providing jobs and foreign income for millions of people. Yet in popular destinations such as Venice and Barcelona, the sheer volume of visitors has provoked resentment among local residents. The term 'overtourism' describes a situation in which the number of tourists exceeds what a place can sustain, harming both the quality of life of inhabitants and the experience of visitors.\n\nThe effects are wide-ranging. Short-term holiday rentals reduce the supply of homes available to residents, pushing up rents and forcing long-term inhabitants to move away. Crowded streets, noise and litter disrupt daily routines, while fragile historic sites suffer physical damage from heavy foot traffic. In natural areas, large numbers of visitors can disturb wildlife and erode trails.\n\nAuthorities have introduced a variety of measures. Some cities charge entry fees or limit the number of daily visitors, others restrict holiday rentals and a few promote lesser-known destinations to spread tourists more evenly. Tour operators are also encouraged to offer visits outside peak seasons.\n\nCritics note that such controls risk making travel accessible only to the wealthy, and they argue that the key challenge is balancing economic benefits against the long-term well-being of host communities.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "Overtourism occurs when the number of tourists exceeds what a place can sustain.",
+        "answer": true,
+        "explanation": "The passage states: 'the number of tourists exceeds what a place can sustain'"
+      },
+      {
+        "id": 2,
+        "questionType": "multipleChoice",
+        "question": "How do short-term holiday rentals affect residents?",
+        "options": [
+          "They lower rents",
+          "They reduce the supply of homes and push up rents",
+          "They create more local jobs only",
+          "They have no effect"
+        ],
+        "correctOption": 1,
+        "explanation": "The passage states: 'reduce the supply of homes available to residents, pushing up rents'"
+      },
+      {
+        "id": 3,
+        "questionType": "shortAnswer",
+        "question": "Name one measure that authorities have introduced.",
+        "answer": "Entry fees / limits on daily visitors / restrictions on holiday rentals / promoting lesser-known destinations",
+        "explanation": "The passage states: 'Some cities charge entry fees or limit the number of daily visitors'"
+      },
+      {
+        "id": 4,
+        "questionType": "trueOrFalse",
+        "question": "Critics say that controls could make travel accessible only to the wealthy.",
+        "answer": true,
+        "explanation": "The passage states: 'making travel accessible only to the wealthy'"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Preserving Endangered Languages",
+    "topic": "History & Culture",
+    "difficulty": "advanced",
+    "readingTime": "22",
+    "passage": "Linguists estimate that around seven thousand languages are spoken in the world today, yet a large proportion of them are at risk of disappearing within a few generations. A language is typically considered endangered when children no longer learn it as their mother tongue. Many of these languages are spoken by small indigenous communities and have never been written down.\n\nThe reasons for decline are complex. Economic pressures encourage families to adopt dominant languages such as English or Spanish, which offer access to education and employment. Urbanisation also separates younger people from elders who speak the traditional language, while schools and media often neglect minority languages altogether.\n\nThe loss of a language is more than the loss of words. Each language embodies a unique way of understanding the world, containing knowledge about local plants, animals and history that may exist nowhere else. When the last speaker dies, this cultural heritage can vanish permanently.\n\nRevitalisation efforts have achieved notable success in some places. Welsh and Maori, for example, are now taught in schools and used in broadcasting, and digital tools such as dictionaries and mobile applications are helping new learners. Specialists stress, however, that a language survives only when people have genuine opportunities to use it in daily life.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "A language is considered endangered when children stop learning it as their mother tongue.",
+        "answer": true,
+        "explanation": "The passage states: 'children no longer learn it as their mother tongue'"
+      },
+      {
+        "id": 2,
+        "questionType": "multipleChoice",
+        "question": "Why do economic pressures contribute to language decline?",
+        "options": [
+          "Families adopt dominant languages that offer access to education and employment",
+          "Governments ban minority languages",
+          "Dictionaries are too expensive",
+          "Teachers refuse to teach in local languages"
+        ],
+        "correctOption": 0,
+        "explanation": "The passage states: 'Economic pressures encourage families to adopt dominant languages such as English or Spanish, which offer access to education and employment'"
+      },
+      {
+        "id": 3,
+        "questionType": "shortAnswer",
+        "question": "Which two languages are given as examples of successful revitalisation?",
+        "answer": "Welsh and Maori",
+        "explanation": "The passage states: 'Welsh and Maori, for example, are now taught in schools and used in broadcasting'"
+      },
+      {
+        "id": 4,
+        "questionType": "trueOrFalse",
+        "question": "The passage says a language survives simply because it is recorded in dictionaries.",
+        "answer": false,
+        "explanation": "The passage states: 'a language survives only when people have genuine opportunities to use it in daily life'"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Archaeology in the Digital Age",
+    "topic": "History & Culture",
+    "difficulty": "intermediate",
+    "readingTime": "20",
+    "passage": "Archaeology has traditionally relied on slow, careful digging, but modern technology is transforming the way researchers discover and study the past. One of the most important tools is LiDAR, a laser-scanning method that can be used from aircraft to map the ground surface beneath dense forest. Using this technique, researchers have identified previously unknown cities and road networks in tropical regions in a fraction of the time that traditional surveys would require.\n\nOther technologies are equally valuable. Satellite images reveal buried structures through subtle changes in vegetation, and ground-penetrating radar allows archaeologists to see below the surface without disturbing it. Once artefacts are found, three-dimensional scanning creates digital copies that can be studied by experts anywhere in the world, while also protecting fragile originals from handling.\n\nDigital methods also help to preserve sites threatened by conflict, looting or climate change. By recording a monument in detail, specialists can monitor its condition or even reconstruct it if it is destroyed.\n\nNevertheless, archaeologists emphasise that technology cannot replace fieldwork and careful interpretation. Machines can locate and measure, but understanding how past societies lived still depends on human expertise.",
+    "questions": [
+      {
+        "id": 1,
+        "questionType": "trueOrFalse",
+        "question": "LiDAR can map the ground surface beneath dense forest.",
+        "answer": true,
+        "explanation": "The passage states: 'map the ground surface beneath dense forest'"
+      },
+      {
+        "id": 2,
+        "questionType": "multipleChoice",
+        "question": "What does ground-penetrating radar allow archaeologists to do?",
+        "options": [
+          "Dig faster",
+          "See below the surface without disturbing it",
+          "Translate ancient texts",
+          "Date artefacts exactly"
+        ],
+        "correctOption": 1,
+        "explanation": "The passage states: 'see below the surface without disturbing it'"
+      },
+      {
+        "id": 3,
+        "questionType": "shortAnswer",
+        "question": "What does three-dimensional scanning create?",
+        "answer": "Digital copies of artefacts",
+        "explanation": "The passage states: 'three-dimensional scanning creates digital copies'"
+      },
+      {
+        "id": 4,
+        "questionType": "trueOrFalse",
+        "question": "Archaeologists believe technology can fully replace fieldwork.",
+        "answer": false,
+        "explanation": "The passage states: 'technology cannot replace fieldwork and careful interpretation'"
+      }
+    ]
+  }
+]

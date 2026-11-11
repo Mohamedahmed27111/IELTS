@@ -1,0 +1,3352 @@
+[
+  {
+    "id": 1,
+    "word": "curriculum",
+    "pronunciation": "/kəˈrɪkjələm/",
+    "topic": "Education",
+    "definition": "The subjects and content taught in a school or course",
+    "arabicTranslation": "منهج دراسي",
+    "example": "The government plans to reform the national curriculum to place more emphasis on practical skills.",
+    "level": "intermediate"
+  },
+  {
+    "id": 2,
+    "word": "literacy",
+    "pronunciation": "/ˈlɪtərəsi/",
+    "topic": "Education",
+    "definition": "The ability to read and write",
+    "arabicTranslation": "القدرة على القراءة والكتابة",
+    "example": "Improving adult literacy is a priority in many developing countries.",
+    "level": "intermediate"
+  },
+  {
+    "id": 3,
+    "word": "vocational",
+    "pronunciation": "/vəʊˈkeɪʃənəl/",
+    "topic": "Education",
+    "definition": "Relating to the skills needed for a particular job or trade",
+    "arabicTranslation": "مهني، حرفي",
+    "example": "Vocational training equips young people with practical skills that employers value.",
+    "level": "intermediate"
+  },
+  {
+    "id": 4,
+    "word": "tuition",
+    "pronunciation": "/tjuˈɪʃən/",
+    "topic": "Education",
+    "definition": "The fees paid for teaching, especially at a university",
+    "arabicTranslation": "رسوم دراسية",
+    "example": "Rising tuition fees discourage many talented students from attending university.",
+    "level": "intermediate"
+  },
+  {
+    "id": 5,
+    "word": "pedagogy",
+    "pronunciation": "/ˈpedəɡɒdʒi/",
+    "topic": "Education",
+    "definition": "The method and practice of teaching",
+    "arabicTranslation": "أصول التدريس",
+    "example": "Modern pedagogy encourages students to participate actively rather than listen passively.",
+    "level": "advanced"
+  },
+  {
+    "id": 6,
+    "word": "enrolment",
+    "pronunciation": "/ɪnˈrəʊlmənt/",
+    "topic": "Education",
+    "definition": "The act of officially registering as a student",
+    "arabicTranslation": "التسجيل، الالتحاق",
+    "example": "Female enrolment in secondary schools has increased significantly over the past decade.",
+    "level": "intermediate"
+  },
+  {
+    "id": 7,
+    "word": "compulsory",
+    "pronunciation": "/kəmˈpʌlsəri/",
+    "topic": "Education",
+    "definition": "Required by law or by a rule; obligatory",
+    "arabicTranslation": "إلزامي",
+    "example": "Education is compulsory for all children up to the age of sixteen.",
+    "level": "intermediate"
+  },
+  {
+    "id": 8,
+    "word": "extracurricular",
+    "pronunciation": "/ˌekstrəkəˈrɪkjələ/",
+    "topic": "Education",
+    "definition": "Activities done outside the normal school curriculum",
+    "arabicTranslation": "أنشطة لا صفية",
+    "example": "Extracurricular activities such as sport and music help students develop teamwork skills.",
+    "level": "intermediate"
+  },
+  {
+    "id": 9,
+    "word": "scholarship",
+    "pronunciation": "/ˈskɒləʃɪp/",
+    "topic": "Education",
+    "definition": "Money awarded to a student to pay for their studies",
+    "arabicTranslation": "منحة دراسية",
+    "example": "She won a full scholarship to study engineering abroad.",
+    "level": "intermediate"
+  },
+  {
+    "id": 10,
+    "word": "proficiency",
+    "pronunciation": "/prəˈfɪʃənsi/",
+    "topic": "Education",
+    "definition": "A high degree of skill or competence",
+    "arabicTranslation": "إجادة، كفاءة",
+    "example": "Employers often require proof of English proficiency from international applicants.",
+    "level": "intermediate"
+  },
+  {
+    "id": 11,
+    "word": "dropout",
+    "pronunciation": "/ˈdrɒpaʊt/",
+    "topic": "Education",
+    "definition": "A student who leaves school or university before finishing",
+    "arabicTranslation": "متسرب من الدراسة",
+    "example": "The dropout rate is highest among students from low-income families.",
+    "level": "intermediate"
+  },
+  {
+    "id": 12,
+    "word": "undergraduate",
+    "pronunciation": "/ˌʌndəˈɡrædʒuət/",
+    "topic": "Education",
+    "definition": "A university student studying for a first degree",
+    "arabicTranslation": "طالب جامعي (بكالوريوس)",
+    "example": "Most undergraduates complete their degree in three or four years.",
+    "level": "intermediate"
+  },
+  {
+    "id": 13,
+    "word": "postgraduate",
+    "pronunciation": "/ˌpəʊstˈɡrædʒuət/",
+    "topic": "Education",
+    "definition": "A student studying for a higher degree after a first degree",
+    "arabicTranslation": "دراسات عليا",
+    "example": "Postgraduate study allows students to specialise in a narrow field of research.",
+    "level": "intermediate"
+  },
+  {
+    "id": 14,
+    "word": "plagiarism",
+    "pronunciation": "/ˈpleɪdʒərɪzəm/",
+    "topic": "Education",
+    "definition": "Copying someone else's work and presenting it as your own",
+    "arabicTranslation": "انتحال، سرقة أدبية",
+    "example": "Universities treat plagiarism as a serious offence that can lead to expulsion.",
+    "level": "advanced"
+  },
+  {
+    "id": 15,
+    "word": "rote learning",
+    "pronunciation": "/rəʊt ˈlɜːnɪŋ/",
+    "topic": "Education",
+    "definition": "Learning by memorising through repetition without understanding",
+    "arabicTranslation": "التعلم بالحفظ والتلقين",
+    "example": "Critics argue that rote learning discourages creativity and independent thinking.",
+    "level": "advanced"
+  },
+  {
+    "id": 16,
+    "word": "truancy",
+    "pronunciation": "/ˈtruːənsi/",
+    "topic": "Education",
+    "definition": "The act of staying away from school without permission",
+    "arabicTranslation": "التغيب عن المدرسة بلا إذن",
+    "example": "Persistent truancy is often linked to problems at home or a lack of motivation.",
+    "level": "advanced"
+  },
+  {
+    "id": 17,
+    "word": "apprenticeship",
+    "pronunciation": "/əˈprentɪʃɪp/",
+    "topic": "Education",
+    "definition": "A period of paid training in a skilled trade",
+    "arabicTranslation": "تدريب مهني (تلمذة صناعية)",
+    "example": "An apprenticeship offers young people a direct route into skilled employment.",
+    "level": "intermediate"
+  },
+  {
+    "id": 18,
+    "word": "attainment",
+    "pronunciation": "/əˈteɪnmənt/",
+    "topic": "Education",
+    "definition": "The achievement of a particular level or standard",
+    "arabicTranslation": "تحصيل، بلوغ مستوى",
+    "example": "Educational attainment is closely related to future earnings.",
+    "level": "advanced"
+  },
+  {
+    "id": 19,
+    "word": "discipline",
+    "pronunciation": "/ˈdɪsəplɪn/",
+    "topic": "Education",
+    "definition": "A branch of knowledge; or training that produces self-control",
+    "arabicTranslation": "تخصص علمي؛ انضباط",
+    "example": "Medicine is a demanding discipline that requires years of study.",
+    "level": "intermediate"
+  },
+  {
+    "id": 20,
+    "word": "remedial",
+    "pronunciation": "/rɪˈmiːdiəl/",
+    "topic": "Education",
+    "definition": "Intended to correct or improve a weakness, especially in learning",
+    "arabicTranslation": "علاجي (تقوية)",
+    "example": "Remedial classes help struggling students catch up with their peers.",
+    "level": "advanced"
+  },
+  {
+    "id": 21,
+    "word": "mentor",
+    "pronunciation": "/ˈmentɔː/",
+    "topic": "Education",
+    "definition": "An experienced person who advises and guides a less experienced one",
+    "arabicTranslation": "مرشد، موجّه",
+    "example": "A good mentor can make a major difference to a young graduate's career.",
+    "level": "intermediate"
+  },
+  {
+    "id": 22,
+    "word": "interdisciplinary",
+    "pronunciation": "/ˌɪntədɪsəˈplɪnəri/",
+    "topic": "Education",
+    "definition": "Involving two or more academic subjects",
+    "arabicTranslation": "متعدد التخصصات",
+    "example": "Interdisciplinary courses combine fields such as biology and computer science.",
+    "level": "advanced"
+  },
+  {
+    "id": 23,
+    "word": "accreditation",
+    "pronunciation": "/əˌkredɪˈteɪʃən/",
+    "topic": "Education",
+    "definition": "Official approval that an institution meets required standards",
+    "arabicTranslation": "اعتماد رسمي",
+    "example": "Without accreditation, a university's degrees may not be recognised abroad.",
+    "level": "advanced"
+  },
+  {
+    "id": 24,
+    "word": "lifelong learning",
+    "pronunciation": "/ˌlaɪflɒŋ ˈlɜːnɪŋ/",
+    "topic": "Education",
+    "definition": "The continuing pursuit of knowledge throughout a person's life",
+    "arabicTranslation": "التعلم مدى الحياة",
+    "example": "Lifelong learning is essential in a world where job skills change rapidly.",
+    "level": "intermediate"
+  },
+  {
+    "id": 25,
+    "word": "cognitive",
+    "pronunciation": "/ˈkɒɡnətɪv/",
+    "topic": "Education",
+    "definition": "Relating to thinking, understanding and remembering",
+    "arabicTranslation": "معرفي، إدراكي",
+    "example": "Early childhood education plays a vital role in cognitive development.",
+    "level": "advanced"
+  },
+  {
+    "id": 26,
+    "word": "disparity",
+    "pronunciation": "/dɪˈspærəti/",
+    "topic": "Education",
+    "definition": "A noticeable and often unfair difference",
+    "arabicTranslation": "تفاوت، فجوة",
+    "example": "There is a clear disparity in educational resources between rural and urban schools.",
+    "level": "advanced"
+  },
+  {
+    "id": 27,
+    "word": "stimulate",
+    "pronunciation": "/ˈstɪmjuleɪt/",
+    "topic": "Education",
+    "definition": "To encourage interest, activity or development",
+    "arabicTranslation": "يحفّز، ينشّط",
+    "example": "Interactive lessons stimulate curiosity and improve students' engagement.",
+    "level": "intermediate"
+  },
+  {
+    "id": 28,
+    "word": "tertiary",
+    "pronunciation": "/ˈtɜːʃəri/",
+    "topic": "Education",
+    "definition": "Relating to the third stage of education, such as university",
+    "arabicTranslation": "(تعليم) عالٍ، جامعي",
+    "example": "Tertiary education should be accessible to students from all social backgrounds.",
+    "level": "advanced"
+  },
+  {
+    "id": 29,
+    "word": "ubiquitous",
+    "pronunciation": "/juːˈbɪkwɪtəs/",
+    "topic": "Technology",
+    "definition": "Present, appearing, or found everywhere; widespread",
+    "arabicTranslation": "موجود في كل مكان، منتشر بكثرة",
+    "example": "Technology has become ubiquitous in modern education, with nearly every classroom now equipped with computers and internet access.",
+    "level": "advanced"
+  },
+  {
+    "id": 30,
+    "word": "automation",
+    "pronunciation": "/ˌɔːtəˈmeɪʃən/",
+    "topic": "Technology",
+    "definition": "The use of machines to do work previously done by people",
+    "arabicTranslation": "الأتمتة، التشغيل الآلي",
+    "example": "Automation has reduced the need for manual labour in factories.",
+    "level": "intermediate"
+  },
+  {
+    "id": 31,
+    "word": "algorithm",
+    "pronunciation": "/ˈælɡərɪðəm/",
+    "topic": "Technology",
+    "definition": "A set of rules a computer follows to solve a problem",
+    "arabicTranslation": "خوارزمية",
+    "example": "Social media algorithms decide which posts appear at the top of our feeds.",
+    "level": "intermediate"
+  },
+  {
+    "id": 32,
+    "word": "cybersecurity",
+    "pronunciation": "/ˌsaɪbəsɪˈkjʊərəti/",
+    "topic": "Technology",
+    "definition": "Protection of computer systems and data from attack",
+    "arabicTranslation": "الأمن السيبراني",
+    "example": "Governments are investing heavily in cybersecurity to protect national infrastructure.",
+    "level": "intermediate"
+  },
+  {
+    "id": 33,
+    "word": "encryption",
+    "pronunciation": "/ɪnˈkrɪpʃən/",
+    "topic": "Technology",
+    "definition": "Converting data into a code to prevent unauthorised access",
+    "arabicTranslation": "التشفير",
+    "example": "Strong encryption keeps personal information safe when shopping online.",
+    "level": "advanced"
+  },
+  {
+    "id": 34,
+    "word": "innovation",
+    "pronunciation": "/ˌɪnəˈveɪʃən/",
+    "topic": "Technology",
+    "definition": "A new idea, method or device",
+    "arabicTranslation": "ابتكار",
+    "example": "Innovation drives economic growth in the technology sector.",
+    "level": "intermediate"
+  },
+  {
+    "id": 35,
+    "word": "obsolete",
+    "pronunciation": "/ˈɒbsəliːt/",
+    "topic": "Technology",
+    "definition": "No longer used because something newer has replaced it",
+    "arabicTranslation": "عفا عليه الزمن، متقادم",
+    "example": "Many traditional skills have become obsolete due to rapid technological change.",
+    "level": "advanced"
+  },
+  {
+    "id": 36,
+    "word": "breakthrough",
+    "pronunciation": "/ˈbreɪkθruː/",
+    "topic": "Technology",
+    "definition": "An important discovery or development that solves a problem",
+    "arabicTranslation": "اختراق علمي، إنجاز كبير",
+    "example": "The breakthrough in battery technology could transform electric transport.",
+    "level": "intermediate"
+  },
+  {
+    "id": 37,
+    "word": "surveillance",
+    "pronunciation": "/səˈveɪləns/",
+    "topic": "Technology",
+    "definition": "Close observation, especially of a suspected person or group",
+    "arabicTranslation": "مراقبة",
+    "example": "Widespread surveillance raises serious concerns about personal privacy.",
+    "level": "advanced"
+  },
+  {
+    "id": 38,
+    "word": "prototype",
+    "pronunciation": "/ˈprəʊtətaɪp/",
+    "topic": "Technology",
+    "definition": "A first model of something from which later versions are developed",
+    "arabicTranslation": "نموذج أولي",
+    "example": "Engineers tested the prototype before starting mass production.",
+    "level": "intermediate"
+  },
+  {
+    "id": 39,
+    "word": "interface",
+    "pronunciation": "/ˈɪntəfeɪs/",
+    "topic": "Technology",
+    "definition": "The way a user interacts with a computer or system",
+    "arabicTranslation": "واجهة (تفاعل)",
+    "example": "A simple, intuitive interface makes software easier for older people to use.",
+    "level": "intermediate"
+  },
+  {
+    "id": 40,
+    "word": "cutting-edge",
+    "pronunciation": "/ˌkʌtɪŋ ˈedʒ/",
+    "topic": "Technology",
+    "definition": "Very modern and advanced",
+    "arabicTranslation": "حديث ومتطور للغاية",
+    "example": "The hospital uses cutting-edge technology to diagnose diseases earlier.",
+    "level": "intermediate"
+  },
+  {
+    "id": 41,
+    "word": "connectivity",
+    "pronunciation": "/ˌkɒnekˈtɪvəti/",
+    "topic": "Technology",
+    "definition": "The state of being connected, especially to the internet",
+    "arabicTranslation": "الاتصال، الترابط",
+    "example": "Poor connectivity in rural areas limits access to online services.",
+    "level": "intermediate"
+  },
+  {
+    "id": 42,
+    "word": "wearable",
+    "pronunciation": "/ˈweərəbəl/",
+    "topic": "Technology",
+    "definition": "A device worn on the body, such as a smartwatch",
+    "arabicTranslation": "جهاز يمكن ارتداؤه",
+    "example": "Wearable devices track heart rate and sleep patterns throughout the day.",
+    "level": "intermediate"
+  },
+  {
+    "id": 43,
+    "word": "sophisticated",
+    "pronunciation": "/səˈfɪstɪkeɪtɪd/",
+    "topic": "Technology",
+    "definition": "Highly developed and complex",
+    "arabicTranslation": "متطور، معقّد",
+    "example": "Criminals now use sophisticated methods to steal financial data.",
+    "level": "intermediate"
+  },
+  {
+    "id": 44,
+    "word": "pervasive",
+    "pronunciation": "/pəˈveɪsɪv/",
+    "topic": "Technology",
+    "definition": "Spreading widely throughout an area or group",
+    "arabicTranslation": "منتشر، متغلغل",
+    "example": "The pervasive influence of smartphones has changed how people communicate.",
+    "level": "advanced"
+  },
+  {
+    "id": 45,
+    "word": "disruptive",
+    "pronunciation": "/dɪsˈrʌptɪv/",
+    "topic": "Technology",
+    "definition": "Causing major change to an existing industry or system",
+    "arabicTranslation": "مُحدث لاضطراب كبير (ثوري)",
+    "example": "Disruptive technologies such as streaming have transformed the entertainment industry.",
+    "level": "advanced"
+  },
+  {
+    "id": 46,
+    "word": "proliferation",
+    "pronunciation": "/prəˌlɪfəˈreɪʃən/",
+    "topic": "Technology",
+    "definition": "A rapid increase in the number or amount of something",
+    "arabicTranslation": "تكاثر، انتشار سريع",
+    "example": "The proliferation of mobile apps has created new business opportunities.",
+    "level": "advanced"
+  },
+  {
+    "id": 47,
+    "word": "rudimentary",
+    "pronunciation": "/ˌruːdɪˈmentəri/",
+    "topic": "Technology",
+    "definition": "Basic and not highly developed",
+    "arabicTranslation": "بدائي، أولي",
+    "example": "Early computers were rudimentary compared with today's devices.",
+    "level": "advanced"
+  },
+  {
+    "id": 48,
+    "word": "malfunction",
+    "pronunciation": "/mælˈfʌŋkʃən/",
+    "topic": "Technology",
+    "definition": "A failure to work properly",
+    "arabicTranslation": "عطل، خلل",
+    "example": "A software malfunction caused the airline's systems to shut down for hours.",
+    "level": "intermediate"
+  },
+  {
+    "id": 49,
+    "word": "scalable",
+    "pronunciation": "/ˈskeɪləbəl/",
+    "topic": "Technology",
+    "definition": "Able to be expanded easily to handle more users or work",
+    "arabicTranslation": "قابل للتوسع",
+    "example": "The company needs a scalable system that can serve millions of customers.",
+    "level": "advanced"
+  },
+  {
+    "id": 50,
+    "word": "virtual",
+    "pronunciation": "/ˈvɜːtʃuəl/",
+    "topic": "Technology",
+    "definition": "Existing or taking place online rather than physically",
+    "arabicTranslation": "افتراضي",
+    "example": "Virtual classrooms allow students to attend lessons from anywhere in the world.",
+    "level": "intermediate"
+  },
+  {
+    "id": 51,
+    "word": "implement",
+    "pronunciation": "/ˈɪmplɪment/",
+    "topic": "Technology",
+    "definition": "To put a plan, system or decision into effect",
+    "arabicTranslation": "ينفّذ، يطبّق",
+    "example": "The school plans to implement a new digital attendance system next year.",
+    "level": "intermediate"
+  },
+  {
+    "id": 52,
+    "word": "integrate",
+    "pronunciation": "/ˈɪntɪɡreɪt/",
+    "topic": "Technology",
+    "definition": "To combine two or more things into a single effective whole",
+    "arabicTranslation": "يدمج، يكامل",
+    "example": "Hospitals are integrating artificial intelligence into their diagnostic tools.",
+    "level": "intermediate"
+  },
+  {
+    "id": 53,
+    "word": "dependence",
+    "pronunciation": "/dɪˈpendəns/",
+    "topic": "Technology",
+    "definition": "The state of relying on something or someone",
+    "arabicTranslation": "اعتماد، اتكال",
+    "example": "Over-dependence on technology may weaken people's problem-solving abilities.",
+    "level": "intermediate"
+  },
+  {
+    "id": 54,
+    "word": "anonymity",
+    "pronunciation": "/ˌænəˈnɪməti/",
+    "topic": "Technology",
+    "definition": "The condition of being unidentified or unnamed",
+    "arabicTranslation": "إخفاء الهوية",
+    "example": "Online anonymity can encourage people to behave more aggressively.",
+    "level": "advanced"
+  },
+  {
+    "id": 55,
+    "word": "data breach",
+    "pronunciation": "/ˈdeɪtə briːtʃ/",
+    "topic": "Technology",
+    "definition": "An incident in which private information is accessed without permission",
+    "arabicTranslation": "اختراق البيانات",
+    "example": "A major data breach exposed the personal details of millions of customers.",
+    "level": "advanced"
+  },
+  {
+    "id": 56,
+    "word": "sustainable",
+    "pronunciation": "/səˈsteɪnəbəl/",
+    "topic": "Environment",
+    "definition": "Able to continue without harming the environment or using up resources",
+    "arabicTranslation": "مستدام",
+    "example": "Sustainable farming methods protect soil quality for future generations.",
+    "level": "intermediate"
+  },
+  {
+    "id": 57,
+    "word": "biodiversity",
+    "pronunciation": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+    "topic": "Environment",
+    "definition": "The variety of plant and animal life in a habitat or on Earth",
+    "arabicTranslation": "التنوع البيولوجي",
+    "example": "Deforestation is the main cause of biodiversity loss in tropical regions.",
+    "level": "intermediate"
+  },
+  {
+    "id": 58,
+    "word": "deforestation",
+    "pronunciation": "/diːˌfɒrɪˈsteɪʃən/",
+    "topic": "Environment",
+    "definition": "The clearing of forests on a large scale",
+    "arabicTranslation": "إزالة الغابات",
+    "example": "Deforestation destroys the habitats of countless species.",
+    "level": "intermediate"
+  },
+  {
+    "id": 59,
+    "word": "emissions",
+    "pronunciation": "/ɪˈmɪʃənz/",
+    "topic": "Environment",
+    "definition": "Gases or substances released into the air",
+    "arabicTranslation": "انبعاثات",
+    "example": "Tighter controls are needed to reduce carbon emissions from heavy industry.",
+    "level": "intermediate"
+  },
+  {
+    "id": 60,
+    "word": "mitigate",
+    "pronunciation": "/ˈmɪtɪɡeɪt/",
+    "topic": "Environment",
+    "definition": "To make something less severe, harmful or serious",
+    "arabicTranslation": "يخفّف، يحدّ من",
+    "example": "Planting trees can help mitigate the effects of climate change.",
+    "level": "advanced"
+  },
+  {
+    "id": 61,
+    "word": "conservation",
+    "pronunciation": "/ˌkɒnsəˈveɪʃən/",
+    "topic": "Environment",
+    "definition": "The protection of nature and natural resources",
+    "arabicTranslation": "الحفاظ على البيئة، صون",
+    "example": "Wildlife conservation requires cooperation between governments and local communities.",
+    "level": "intermediate"
+  },
+  {
+    "id": 62,
+    "word": "ecosystem",
+    "pronunciation": "/ˈiːkəʊsɪstəm/",
+    "topic": "Environment",
+    "definition": "A community of living things and their physical environment",
+    "arabicTranslation": "نظام بيئي",
+    "example": "Coral reefs are among the most fragile ecosystems on the planet.",
+    "level": "intermediate"
+  },
+  {
+    "id": 63,
+    "word": "habitat",
+    "pronunciation": "/ˈhæbɪtæt/",
+    "topic": "Environment",
+    "definition": "The natural home of an animal or plant",
+    "arabicTranslation": "موطن طبيعي",
+    "example": "Urban expansion has destroyed the natural habitat of many bird species.",
+    "level": "intermediate"
+  },
+  {
+    "id": 64,
+    "word": "pollutant",
+    "pronunciation": "/pəˈluːtənt/",
+    "topic": "Environment",
+    "definition": "A substance that makes air, water or soil dirty and harmful",
+    "arabicTranslation": "ملوِّث",
+    "example": "Factories must filter pollutants before releasing waste into rivers.",
+    "level": "intermediate"
+  },
+  {
+    "id": 65,
+    "word": "carbon footprint",
+    "pronunciation": "/ˌkɑːbən ˈfʊtprɪnt/",
+    "topic": "Environment",
+    "definition": "The total amount of carbon dioxide produced by a person or activity",
+    "arabicTranslation": "البصمة الكربونية",
+    "example": "Flying less is one of the easiest ways to reduce your carbon footprint.",
+    "level": "intermediate"
+  },
+  {
+    "id": 66,
+    "word": "fossil fuel",
+    "pronunciation": "/ˈfɒsəl ˌfjuːəl/",
+    "topic": "Environment",
+    "definition": "Coal, oil or gas formed from ancient organisms",
+    "arabicTranslation": "وقود أحفوري",
+    "example": "Many countries aim to phase out fossil fuels by the middle of the century.",
+    "level": "intermediate"
+  },
+  {
+    "id": 67,
+    "word": "greenhouse gas",
+    "pronunciation": "/ˈɡriːnhaʊs ɡæs/",
+    "topic": "Environment",
+    "definition": "A gas that traps heat in the atmosphere",
+    "arabicTranslation": "غاز دفيئة (غاز الاحتباس الحراري)",
+    "example": "Methane is a powerful greenhouse gas released by livestock and landfills.",
+    "level": "intermediate"
+  },
+  {
+    "id": 68,
+    "word": "adaptation",
+    "pronunciation": "/ˌædæpˈteɪʃən/",
+    "topic": "Environment",
+    "definition": "A change made to cope with new conditions",
+    "arabicTranslation": "تكيّف",
+    "example": "Climate adaptation includes building stronger flood defences in coastal cities.",
+    "level": "advanced"
+  },
+  {
+    "id": 69,
+    "word": "drought",
+    "pronunciation": "/draʊt/",
+    "topic": "Environment",
+    "definition": "A long period with little or no rainfall",
+    "arabicTranslation": "جفاف",
+    "example": "Prolonged drought has devastated crops across the region.",
+    "level": "intermediate"
+  },
+  {
+    "id": 70,
+    "word": "erosion",
+    "pronunciation": "/ɪˈrəʊʒən/",
+    "topic": "Environment",
+    "definition": "The gradual wearing away of soil or rock by wind or water",
+    "arabicTranslation": "تآكل (التربة)",
+    "example": "Planting vegetation on slopes helps prevent soil erosion.",
+    "level": "advanced"
+  },
+  {
+    "id": 71,
+    "word": "extinction",
+    "pronunciation": "/ɪkˈstɪŋkʃən/",
+    "topic": "Environment",
+    "definition": "The permanent disappearance of a species",
+    "arabicTranslation": "انقراض",
+    "example": "Hunting and habitat loss have pushed many animals towards extinction.",
+    "level": "intermediate"
+  },
+  {
+    "id": 72,
+    "word": "endangered",
+    "pronunciation": "/ɪnˈdeɪndʒəd/",
+    "topic": "Environment",
+    "definition": "At risk of becoming extinct",
+    "arabicTranslation": "مهدَّد بالانقراض",
+    "example": "The giant panda remains an endangered species despite recent progress.",
+    "level": "intermediate"
+  },
+  {
+    "id": 73,
+    "word": "landfill",
+    "pronunciation": "/ˈlændfɪl/",
+    "topic": "Environment",
+    "definition": "A site where waste is buried in the ground",
+    "arabicTranslation": "مكب نفايات",
+    "example": "Reducing packaging would send far less waste to landfill.",
+    "level": "intermediate"
+  },
+  {
+    "id": 74,
+    "word": "degradation",
+    "pronunciation": "/ˌdeɡrəˈdeɪʃən/",
+    "topic": "Environment",
+    "definition": "The process of becoming worse in quality or condition",
+    "arabicTranslation": "تدهور",
+    "example": "Land degradation threatens food security in dry regions.",
+    "level": "advanced"
+  },
+  {
+    "id": 75,
+    "word": "contamination",
+    "pronunciation": "/kənˌtæmɪˈneɪʃən/",
+    "topic": "Environment",
+    "definition": "The state of being made impure by a harmful substance",
+    "arabicTranslation": "تلوّث",
+    "example": "Chemical contamination of drinking water poses a serious health risk.",
+    "level": "advanced"
+  },
+  {
+    "id": 76,
+    "word": "irreversible",
+    "pronunciation": "/ˌɪrɪˈvɜːsəbəl/",
+    "topic": "Environment",
+    "definition": "Impossible to change back to a previous state",
+    "arabicTranslation": "لا رجعة فيه، غير قابل للعكس",
+    "example": "Scientists warn that some damage to polar ice may soon become irreversible.",
+    "level": "advanced"
+  },
+  {
+    "id": 77,
+    "word": "depletion",
+    "pronunciation": "/dɪˈpliːʃən/",
+    "topic": "Environment",
+    "definition": "A serious reduction in the amount of something available",
+    "arabicTranslation": "استنزاف، نضوب",
+    "example": "The depletion of fish stocks threatens coastal communities.",
+    "level": "advanced"
+  },
+  {
+    "id": 78,
+    "word": "preservation",
+    "pronunciation": "/ˌprezəˈveɪʃən/",
+    "topic": "Environment",
+    "definition": "The act of keeping something in its original or good condition",
+    "arabicTranslation": "حفظ، صون",
+    "example": "The preservation of ancient forests is vital for the global climate.",
+    "level": "intermediate"
+  },
+  {
+    "id": 79,
+    "word": "eco-friendly",
+    "pronunciation": "/ˌiːkəʊ ˈfrendli/",
+    "topic": "Environment",
+    "definition": "Not harmful to the environment",
+    "arabicTranslation": "صديق للبيئة",
+    "example": "More consumers are choosing eco-friendly products with minimal packaging.",
+    "level": "intermediate"
+  },
+  {
+    "id": 80,
+    "word": "overexploitation",
+    "pronunciation": "/ˌəʊvərˌeksplɔɪˈteɪʃən/",
+    "topic": "Environment",
+    "definition": "Using a natural resource so heavily that it cannot recover",
+    "arabicTranslation": "الاستغلال المفرط",
+    "example": "Overexploitation of groundwater has caused water tables to fall dramatically.",
+    "level": "advanced"
+  },
+  {
+    "id": 81,
+    "word": "desertification",
+    "pronunciation": "/dɪˌzɜːtɪfɪˈkeɪʃən/",
+    "topic": "Environment",
+    "definition": "The process by which fertile land becomes desert",
+    "arabicTranslation": "التصحّر",
+    "example": "Desertification is spreading across parts of Africa and Central Asia.",
+    "level": "advanced"
+  },
+  {
+    "id": 82,
+    "word": "acidification",
+    "pronunciation": "/əˌsɪdɪfɪˈkeɪʃən/",
+    "topic": "Environment",
+    "definition": "An increase in acidity, such as in the oceans",
+    "arabicTranslation": "التحمّض",
+    "example": "Ocean acidification makes it harder for shellfish to build their shells.",
+    "level": "advanced"
+  },
+  {
+    "id": 83,
+    "word": "poaching",
+    "pronunciation": "/ˈpəʊtʃɪŋ/",
+    "topic": "Environment",
+    "definition": "Illegal hunting or capturing of wild animals",
+    "arabicTranslation": "الصيد الجائر غير القانوني",
+    "example": "Strict penalties are needed to combat the poaching of elephants.",
+    "level": "advanced"
+  },
+  {
+    "id": 84,
+    "word": "obesity",
+    "pronunciation": "/əʊˈbiːsəti/",
+    "topic": "Health",
+    "definition": "A medical condition of having too much body fat",
+    "arabicTranslation": "السمنة",
+    "example": "Childhood obesity has risen sharply as people eat more processed food.",
+    "level": "intermediate"
+  },
+  {
+    "id": 85,
+    "word": "sedentary",
+    "pronunciation": "/ˈsedəntri/",
+    "topic": "Health",
+    "definition": "Involving much sitting and little physical exercise",
+    "arabicTranslation": "خامل، قليل الحركة",
+    "example": "A sedentary lifestyle increases the risk of heart disease.",
+    "level": "advanced"
+  },
+  {
+    "id": 86,
+    "word": "epidemic",
+    "pronunciation": "/ˌepɪˈdemɪk/",
+    "topic": "Health",
+    "definition": "A widespread outbreak of a disease in a community",
+    "arabicTranslation": "وباء (منتشر محليًا)",
+    "example": "Health officials acted quickly to prevent the epidemic from spreading.",
+    "level": "intermediate"
+  },
+  {
+    "id": 87,
+    "word": "pandemic",
+    "pronunciation": "/pænˈdemɪk/",
+    "topic": "Health",
+    "definition": "A disease outbreak that spreads across many countries",
+    "arabicTranslation": "جائحة",
+    "example": "The pandemic forced millions of people to work and study from home.",
+    "level": "intermediate"
+  },
+  {
+    "id": 88,
+    "word": "immunity",
+    "pronunciation": "/ɪˈmjuːnəti/",
+    "topic": "Health",
+    "definition": "The body's ability to resist a particular infection",
+    "arabicTranslation": "مناعة",
+    "example": "Vaccination gives children immunity against several serious diseases.",
+    "level": "intermediate"
+  },
+  {
+    "id": 89,
+    "word": "vaccination",
+    "pronunciation": "/ˌvæksɪˈneɪʃən/",
+    "topic": "Health",
+    "definition": "Treatment that protects the body against a disease",
+    "arabicTranslation": "تطعيم",
+    "example": "Mass vaccination programmes have eliminated smallpox worldwide.",
+    "level": "intermediate"
+  },
+  {
+    "id": 90,
+    "word": "chronic",
+    "pronunciation": "/ˈkrɒnɪk/",
+    "topic": "Health",
+    "definition": "Lasting a long time or constantly recurring",
+    "arabicTranslation": "مزمن",
+    "example": "Chronic illnesses place a heavy burden on healthcare systems.",
+    "level": "advanced"
+  },
+  {
+    "id": 91,
+    "word": "nutrition",
+    "pronunciation": "/njuˈtrɪʃən/",
+    "topic": "Health",
+    "definition": "The process of providing or obtaining food necessary for health",
+    "arabicTranslation": "التغذية",
+    "example": "Good nutrition in early childhood supports healthy growth and learning.",
+    "level": "intermediate"
+  },
+  {
+    "id": 92,
+    "word": "malnutrition",
+    "pronunciation": "/ˌmælnjuˈtrɪʃən/",
+    "topic": "Health",
+    "definition": "A condition caused by a lack of proper food or nutrients",
+    "arabicTranslation": "سوء التغذية",
+    "example": "Malnutrition remains a major problem in the poorest regions of the world.",
+    "level": "advanced"
+  },
+  {
+    "id": 93,
+    "word": "diagnosis",
+    "pronunciation": "/ˌdaɪəɡˈnəʊsɪs/",
+    "topic": "Health",
+    "definition": "The identification of an illness by examining symptoms",
+    "arabicTranslation": "تشخيص",
+    "example": "An early diagnosis greatly improves the chances of successful treatment.",
+    "level": "intermediate"
+  },
+  {
+    "id": 94,
+    "word": "preventive",
+    "pronunciation": "/prɪˈventɪv/",
+    "topic": "Health",
+    "definition": "Intended to stop something bad from happening",
+    "arabicTranslation": "وقائي",
+    "example": "Preventive healthcare is cheaper than treating advanced disease.",
+    "level": "intermediate"
+  },
+  {
+    "id": 95,
+    "word": "longevity",
+    "pronunciation": "/lɒnˈdʒevəti/",
+    "topic": "Health",
+    "definition": "Long life or long duration",
+    "arabicTranslation": "طول العمر",
+    "example": "Diet and exercise both contribute to longevity.",
+    "level": "advanced"
+  },
+  {
+    "id": 96,
+    "word": "well-being",
+    "pronunciation": "/ˌwel ˈbiːɪŋ/",
+    "topic": "Health",
+    "definition": "The state of being comfortable, healthy and happy",
+    "arabicTranslation": "الرفاهية، الصحة العامة",
+    "example": "Regular exercise improves both physical and mental well-being.",
+    "level": "intermediate"
+  },
+  {
+    "id": 97,
+    "word": "outbreak",
+    "pronunciation": "/ˈaʊtbreɪk/",
+    "topic": "Health",
+    "definition": "A sudden occurrence of a disease or conflict",
+    "arabicTranslation": "تفشٍّ (مرض)",
+    "example": "An outbreak of food poisoning was traced to a local restaurant.",
+    "level": "intermediate"
+  },
+  {
+    "id": 98,
+    "word": "life expectancy",
+    "pronunciation": "/ˈlaɪf ɪkˌspektənsi/",
+    "topic": "Health",
+    "definition": "The average number of years a person is expected to live",
+    "arabicTranslation": "متوسط العمر المتوقع",
+    "example": "Life expectancy has increased steadily thanks to better medicine and sanitation.",
+    "level": "intermediate"
+  },
+  {
+    "id": 99,
+    "word": "sanitation",
+    "pronunciation": "/ˌsænɪˈteɪʃən/",
+    "topic": "Health",
+    "definition": "Systems for keeping places clean, especially water and waste disposal",
+    "arabicTranslation": "الصرف الصحي والنظافة العامة",
+    "example": "Poor sanitation is a leading cause of disease in crowded slums.",
+    "level": "advanced"
+  },
+  {
+    "id": 100,
+    "word": "prescription",
+    "pronunciation": "/prɪˈskrɪpʃən/",
+    "topic": "Health",
+    "definition": "A doctor's written instruction for a medicine",
+    "arabicTranslation": "وصفة طبية",
+    "example": "Antibiotics are only available with a doctor's prescription.",
+    "level": "intermediate"
+  },
+  {
+    "id": 101,
+    "word": "addiction",
+    "pronunciation": "/əˈdɪkʃən/",
+    "topic": "Health",
+    "definition": "The inability to stop using a harmful substance or habit",
+    "arabicTranslation": "إدمان",
+    "example": "Smartphone addiction is becoming a concern among teenagers.",
+    "level": "intermediate"
+  },
+  {
+    "id": 102,
+    "word": "burnout",
+    "pronunciation": "/ˈbɜːnaʊt/",
+    "topic": "Health",
+    "definition": "Extreme exhaustion caused by long-term stress",
+    "arabicTranslation": "الإنهاك الوظيفي",
+    "example": "Long working hours and constant pressure can lead to burnout.",
+    "level": "advanced"
+  },
+  {
+    "id": 103,
+    "word": "rehabilitation",
+    "pronunciation": "/ˌriːəˌbɪlɪˈteɪʃən/",
+    "topic": "Health",
+    "definition": "Treatment to help someone return to normal life after illness or injury",
+    "arabicTranslation": "إعادة تأهيل",
+    "example": "Physical rehabilitation helped him walk again after the accident.",
+    "level": "advanced"
+  },
+  {
+    "id": 104,
+    "word": "contagious",
+    "pronunciation": "/kənˈteɪdʒəs/",
+    "topic": "Health",
+    "definition": "Able to be spread from one person to another",
+    "arabicTranslation": "معدٍ",
+    "example": "Measles is highly contagious and spreads quickly in schools.",
+    "level": "intermediate"
+  },
+  {
+    "id": 105,
+    "word": "mortality",
+    "pronunciation": "/mɔːˈtæləti/",
+    "topic": "Health",
+    "definition": "The number of deaths in a particular group or period",
+    "arabicTranslation": "الوفيات، معدل الوفاة",
+    "example": "Infant mortality has fallen dramatically in the last fifty years.",
+    "level": "advanced"
+  },
+  {
+    "id": 106,
+    "word": "ageing",
+    "pronunciation": "/ˈeɪdʒɪŋ/",
+    "topic": "Health",
+    "definition": "The process of becoming older",
+    "arabicTranslation": "الشيخوخة، التقدّم في العمر",
+    "example": "An ageing population puts pressure on pensions and hospitals.",
+    "level": "intermediate"
+  },
+  {
+    "id": 107,
+    "word": "processed food",
+    "pronunciation": "/ˈprəʊsest fuːd/",
+    "topic": "Health",
+    "definition": "Food that has been changed by industrial methods before sale",
+    "arabicTranslation": "أغذية مصنّعة",
+    "example": "Processed food is often high in sugar, salt and unhealthy fats.",
+    "level": "intermediate"
+  },
+  {
+    "id": 108,
+    "word": "hygiene",
+    "pronunciation": "/ˈhaɪdʒiːn/",
+    "topic": "Health",
+    "definition": "Practices that keep people clean and prevent disease",
+    "arabicTranslation": "النظافة الصحية",
+    "example": "Good hand hygiene reduces the spread of infection.",
+    "level": "intermediate"
+  },
+  {
+    "id": 109,
+    "word": "therapy",
+    "pronunciation": "/ˈθerəpi/",
+    "topic": "Health",
+    "definition": "Treatment intended to heal a physical or mental problem",
+    "arabicTranslation": "علاج",
+    "example": "Cognitive therapy has proved effective for people suffering from anxiety.",
+    "level": "intermediate"
+  },
+  {
+    "id": 110,
+    "word": "deteriorate",
+    "pronunciation": "/dɪˈtɪəriəreɪt/",
+    "topic": "Health",
+    "definition": "To become progressively worse",
+    "arabicTranslation": "يتدهور (الحالة)",
+    "example": "Without treatment, the patient's condition may deteriorate rapidly.",
+    "level": "advanced"
+  },
+  {
+    "id": 111,
+    "word": "alleviate",
+    "pronunciation": "/əˈliːvieɪt/",
+    "topic": "Health",
+    "definition": "To make pain or a problem less severe",
+    "arabicTranslation": "يخفّف (الألم)",
+    "example": "Painkillers can alleviate symptoms but do not cure the disease.",
+    "level": "advanced"
+  },
+  {
+    "id": 112,
+    "word": "inequality",
+    "pronunciation": "/ˌɪnɪˈkwɒləti/",
+    "topic": "Society",
+    "definition": "An unfair difference in wealth, status or opportunity",
+    "arabicTranslation": "عدم المساواة",
+    "example": "Income inequality has widened in many developed countries.",
+    "level": "intermediate"
+  },
+  {
+    "id": 113,
+    "word": "poverty",
+    "pronunciation": "/ˈpɒvəti/",
+    "topic": "Society",
+    "definition": "The state of being extremely poor",
+    "arabicTranslation": "الفقر",
+    "example": "Education is one of the most effective ways to break the cycle of poverty.",
+    "level": "intermediate"
+  },
+  {
+    "id": 114,
+    "word": "demographic",
+    "pronunciation": "/ˌdeməˈɡræfɪk/",
+    "topic": "Society",
+    "definition": "Relating to the structure of a population, such as age or gender",
+    "arabicTranslation": "ديموغرافي، سكاني",
+    "example": "Demographic change is forcing governments to rethink pension systems.",
+    "level": "advanced"
+  },
+  {
+    "id": 115,
+    "word": "migration",
+    "pronunciation": "/maɪˈɡreɪʃən/",
+    "topic": "Society",
+    "definition": "The movement of people from one place to another",
+    "arabicTranslation": "هجرة، انتقال",
+    "example": "Rural-to-urban migration has led to overcrowded cities.",
+    "level": "intermediate"
+  },
+  {
+    "id": 116,
+    "word": "integration",
+    "pronunciation": "/ˌɪntɪˈɡreɪʃən/",
+    "topic": "Society",
+    "definition": "The process of becoming a full part of a society or group",
+    "arabicTranslation": "اندماج",
+    "example": "Language courses help immigrants achieve integration into the community.",
+    "level": "intermediate"
+  },
+  {
+    "id": 117,
+    "word": "discrimination",
+    "pronunciation": "/dɪˌskrɪmɪˈneɪʃən/",
+    "topic": "Society",
+    "definition": "Unfair treatment of people because of their group or characteristics",
+    "arabicTranslation": "تمييز",
+    "example": "Laws against discrimination protect workers from unfair dismissal.",
+    "level": "intermediate"
+  },
+  {
+    "id": 118,
+    "word": "stereotype",
+    "pronunciation": "/ˈsteriətaɪp/",
+    "topic": "Society",
+    "definition": "A fixed and oversimplified idea about a type of person",
+    "arabicTranslation": "صورة نمطية",
+    "example": "Television often reinforces negative stereotypes about young people.",
+    "level": "intermediate"
+  },
+  {
+    "id": 119,
+    "word": "diversity",
+    "pronunciation": "/daɪˈvɜːsəti/",
+    "topic": "Society",
+    "definition": "The presence of a wide range of different people or things",
+    "arabicTranslation": "تنوّع",
+    "example": "Cultural diversity enriches cities with new food, music and ideas.",
+    "level": "intermediate"
+  },
+  {
+    "id": 120,
+    "word": "social cohesion",
+    "pronunciation": "/ˌsəʊʃəl kəʊˈhiːʒən/",
+    "topic": "Society",
+    "definition": "The sense of unity and shared purpose within a society",
+    "arabicTranslation": "التماسك الاجتماعي",
+    "example": "Shared public spaces can strengthen social cohesion.",
+    "level": "advanced"
+  },
+  {
+    "id": 121,
+    "word": "gender gap",
+    "pronunciation": "/ˈdʒendə ɡæp/",
+    "topic": "Society",
+    "definition": "The difference in status or pay between men and women",
+    "arabicTranslation": "الفجوة بين الجنسين",
+    "example": "The gender gap in pay persists in many industries.",
+    "level": "intermediate"
+  },
+  {
+    "id": 122,
+    "word": "generation gap",
+    "pronunciation": "/ˌdʒenəˈreɪʃən ɡæp/",
+    "topic": "Society",
+    "definition": "A difference in attitudes between younger and older people",
+    "arabicTranslation": "فجوة الأجيال",
+    "example": "Technology has widened the generation gap within many families.",
+    "level": "intermediate"
+  },
+  {
+    "id": 123,
+    "word": "upbringing",
+    "pronunciation": "/ˈʌpbrɪŋɪŋ/",
+    "topic": "Society",
+    "definition": "The way a child is raised and taught to behave",
+    "arabicTranslation": "التنشئة، التربية",
+    "example": "A person's upbringing strongly shapes their values and beliefs.",
+    "level": "intermediate"
+  },
+  {
+    "id": 124,
+    "word": "juvenile delinquency",
+    "pronunciation": "/ˌdʒuːvənaɪl dɪˈlɪŋkwənsi/",
+    "topic": "Society",
+    "definition": "Criminal or antisocial behaviour by young people",
+    "arabicTranslation": "جنوح الأحداث",
+    "example": "Juvenile delinquency is often linked to poverty and lack of supervision.",
+    "level": "advanced"
+  },
+  {
+    "id": 125,
+    "word": "deterrent",
+    "pronunciation": "/dɪˈterənt/",
+    "topic": "Society",
+    "definition": "Something that discourages people from doing something",
+    "arabicTranslation": "رادع",
+    "example": "Heavy fines act as a deterrent against dropping litter.",
+    "level": "advanced"
+  },
+  {
+    "id": 126,
+    "word": "marginalised",
+    "pronunciation": "/ˈmɑːdʒɪnəlaɪzd/",
+    "topic": "Society",
+    "definition": "Treated as unimportant and pushed to the edge of society",
+    "arabicTranslation": "مهمَّش",
+    "example": "Marginalised groups often lack access to quality healthcare and education.",
+    "level": "advanced"
+  },
+  {
+    "id": 127,
+    "word": "welfare",
+    "pronunciation": "/ˈwelfeə/",
+    "topic": "Society",
+    "definition": "Support provided by the state to people in need; general well-being",
+    "arabicTranslation": "الرعاية الاجتماعية",
+    "example": "The welfare system supports families who lose their income.",
+    "level": "intermediate"
+  },
+  {
+    "id": 128,
+    "word": "homelessness",
+    "pronunciation": "/ˈhəʊmləsnəs/",
+    "topic": "Society",
+    "definition": "The condition of having no place to live",
+    "arabicTranslation": "التشرد",
+    "example": "Rising rents have contributed to increased homelessness in big cities.",
+    "level": "intermediate"
+  },
+  {
+    "id": 129,
+    "word": "tolerance",
+    "pronunciation": "/ˈtɒlərəns/",
+    "topic": "Society",
+    "definition": "Willingness to accept behaviour or beliefs different from your own",
+    "arabicTranslation": "تسامح",
+    "example": "Schools should teach tolerance and respect for other cultures.",
+    "level": "intermediate"
+  },
+  {
+    "id": 130,
+    "word": "solidarity",
+    "pronunciation": "/ˌsɒlɪˈdærəti/",
+    "topic": "Society",
+    "definition": "Unity and mutual support among people with shared interests",
+    "arabicTranslation": "تضامن",
+    "example": "Communities showed great solidarity after the earthquake.",
+    "level": "advanced"
+  },
+  {
+    "id": 131,
+    "word": "stigma",
+    "pronunciation": "/ˈstɪɡmə/",
+    "topic": "Society",
+    "definition": "A mark of shame linked to a particular condition or group",
+    "arabicTranslation": "وصمة عار",
+    "example": "There is still a stigma attached to mental illness in many societies.",
+    "level": "advanced"
+  },
+  {
+    "id": 132,
+    "word": "conformity",
+    "pronunciation": "/kənˈfɔːməti/",
+    "topic": "Society",
+    "definition": "Behaviour that follows accepted rules or standards",
+    "arabicTranslation": "الامتثال، التوافق مع السائد",
+    "example": "Peer pressure encourages conformity among teenagers.",
+    "level": "advanced"
+  },
+  {
+    "id": 133,
+    "word": "individualism",
+    "pronunciation": "/ˌɪndɪˈvɪdʒuəlɪzəm/",
+    "topic": "Society",
+    "definition": "The belief that personal independence is more important than group goals",
+    "arabicTranslation": "الفردية",
+    "example": "Individualism is more common in Western cultures than in collectivist ones.",
+    "level": "advanced"
+  },
+  {
+    "id": 134,
+    "word": "norms",
+    "pronunciation": "/nɔːmz/",
+    "topic": "Society",
+    "definition": "Standards of behaviour accepted by a society",
+    "arabicTranslation": "أعراف، معايير سلوكية",
+    "example": "Social norms about marriage and family are changing rapidly.",
+    "level": "intermediate"
+  },
+  {
+    "id": 135,
+    "word": "volunteer",
+    "pronunciation": "/ˌvɒlənˈtɪə/",
+    "topic": "Society",
+    "definition": "A person who works without payment to help others",
+    "arabicTranslation": "متطوع",
+    "example": "Volunteers play an essential role in running local charities.",
+    "level": "intermediate"
+  },
+  {
+    "id": 136,
+    "word": "societal",
+    "pronunciation": "/səˈsaɪətəl/",
+    "topic": "Society",
+    "definition": "Relating to society and its organisation",
+    "arabicTranslation": "مجتمعي",
+    "example": "Technological progress brings both economic and societal changes.",
+    "level": "advanced"
+  },
+  {
+    "id": 137,
+    "word": "social mobility",
+    "pronunciation": "/ˌsəʊʃəl məʊˈbɪləti/",
+    "topic": "Society",
+    "definition": "The ability to move to a higher social or economic position",
+    "arabicTranslation": "الحراك الاجتماعي",
+    "example": "Good schools improve social mobility for children from poor backgrounds.",
+    "level": "advanced"
+  },
+  {
+    "id": 138,
+    "word": "disadvantaged",
+    "pronunciation": "/ˌdɪsədˈvɑːntɪdʒd/",
+    "topic": "Society",
+    "definition": "Lacking the normal conditions or resources for a decent life",
+    "arabicTranslation": "محروم، ذو ظروف غير مواتية",
+    "example": "Free meals are provided to disadvantaged pupils.",
+    "level": "intermediate"
+  },
+  {
+    "id": 139,
+    "word": "extended family",
+    "pronunciation": "/ɪkˈstendɪd ˈfæməli/",
+    "topic": "Society",
+    "definition": "A family that includes relatives beyond parents and children",
+    "arabicTranslation": "الأسرة الممتدة",
+    "example": "In many cultures, grandparents live with the extended family.",
+    "level": "intermediate"
+  },
+  {
+    "id": 140,
+    "word": "inflation",
+    "pronunciation": "/ɪnˈfleɪʃən/",
+    "topic": "Economy",
+    "definition": "A general rise in prices over time",
+    "arabicTranslation": "التضخم",
+    "example": "High inflation reduces the purchasing power of ordinary families.",
+    "level": "intermediate"
+  },
+  {
+    "id": 141,
+    "word": "recession",
+    "pronunciation": "/rɪˈseʃən/",
+    "topic": "Economy",
+    "definition": "A period of economic decline with falling output and rising unemployment",
+    "arabicTranslation": "ركود اقتصادي",
+    "example": "The recession forced many small businesses to close.",
+    "level": "intermediate"
+  },
+  {
+    "id": 142,
+    "word": "GDP",
+    "pronunciation": "/ˌdʒiː diː ˈpiː/",
+    "topic": "Economy",
+    "definition": "The total value of goods and services produced in a country in a year",
+    "arabicTranslation": "الناتج المحلي الإجمالي",
+    "example": "The country's GDP grew by three per cent last year.",
+    "level": "intermediate"
+  },
+  {
+    "id": 143,
+    "word": "globalisation",
+    "pronunciation": "/ˌɡləʊbəlaɪˈzeɪʃən/",
+    "topic": "Economy",
+    "definition": "The increasing connection of economies and cultures worldwide",
+    "arabicTranslation": "العولمة",
+    "example": "Globalisation has allowed companies to sell products in markets across the world.",
+    "level": "intermediate"
+  },
+  {
+    "id": 144,
+    "word": "entrepreneur",
+    "pronunciation": "/ˌɒntrəprəˈnɜː/",
+    "topic": "Economy",
+    "definition": "A person who starts and runs a business, taking financial risks",
+    "arabicTranslation": "رائد أعمال",
+    "example": "Young entrepreneurs are launching start-ups with very little capital.",
+    "level": "intermediate"
+  },
+  {
+    "id": 145,
+    "word": "subsidy",
+    "pronunciation": "/ˈsʌbsɪdi/",
+    "topic": "Economy",
+    "definition": "Money given by the government to help an industry or reduce prices",
+    "arabicTranslation": "دعم حكومي",
+    "example": "Farmers receive a subsidy to keep food prices affordable.",
+    "level": "advanced"
+  },
+  {
+    "id": 146,
+    "word": "tariff",
+    "pronunciation": "/ˈtærɪf/",
+    "topic": "Economy",
+    "definition": "A tax on imported or exported goods",
+    "arabicTranslation": "رسوم جمركية",
+    "example": "New tariffs on steel made imported products more expensive.",
+    "level": "advanced"
+  },
+  {
+    "id": 147,
+    "word": "consumption",
+    "pronunciation": "/kənˈsʌmpʃən/",
+    "topic": "Economy",
+    "definition": "The use of goods, energy or resources",
+    "arabicTranslation": "الاستهلاك",
+    "example": "Energy consumption rises sharply during the summer months.",
+    "level": "intermediate"
+  },
+  {
+    "id": 148,
+    "word": "productivity",
+    "pronunciation": "/ˌprɒdʌkˈtɪvəti/",
+    "topic": "Economy",
+    "definition": "The rate at which goods or work are produced",
+    "arabicTranslation": "الإنتاجية",
+    "example": "Better training can raise productivity in the workplace.",
+    "level": "intermediate"
+  },
+  {
+    "id": 149,
+    "word": "revenue",
+    "pronunciation": "/ˈrevənjuː/",
+    "topic": "Economy",
+    "definition": "Income received by a business or government",
+    "arabicTranslation": "إيرادات",
+    "example": "Tourism generates substantial revenue for the national economy.",
+    "level": "intermediate"
+  },
+  {
+    "id": 150,
+    "word": "investment",
+    "pronunciation": "/ɪnˈvestmənt/",
+    "topic": "Economy",
+    "definition": "Money put into something to make a profit or benefit",
+    "arabicTranslation": "استثمار",
+    "example": "Foreign investment created thousands of new jobs in the region.",
+    "level": "intermediate"
+  },
+  {
+    "id": 151,
+    "word": "income gap",
+    "pronunciation": "/ˈɪnkʌm ɡæp/",
+    "topic": "Economy",
+    "definition": "The difference in earnings between rich and poor",
+    "arabicTranslation": "فجوة الدخل",
+    "example": "The income gap between top earners and ordinary workers keeps growing.",
+    "level": "intermediate"
+  },
+  {
+    "id": 152,
+    "word": "austerity",
+    "pronunciation": "/ɔˈsterəti/",
+    "topic": "Economy",
+    "definition": "Government policy of cutting spending to reduce debt",
+    "arabicTranslation": "التقشف",
+    "example": "Austerity measures led to cuts in public services.",
+    "level": "advanced"
+  },
+  {
+    "id": 153,
+    "word": "monopoly",
+    "pronunciation": "/məˈnɒpəli/",
+    "topic": "Economy",
+    "definition": "Control of a market by a single company",
+    "arabicTranslation": "احتكار",
+    "example": "A monopoly allows a company to raise prices without fear of competition.",
+    "level": "advanced"
+  },
+  {
+    "id": 154,
+    "word": "affordable",
+    "pronunciation": "/əˈfɔːdəbəl/",
+    "topic": "Economy",
+    "definition": "Cheap enough for most people to buy",
+    "arabicTranslation": "بسعر معقول، في المتناول",
+    "example": "Affordable housing is a major concern for young families.",
+    "level": "intermediate"
+  },
+  {
+    "id": 155,
+    "word": "commodity",
+    "pronunciation": "/kəˈmɒdəti/",
+    "topic": "Economy",
+    "definition": "A raw material or product that can be bought and sold",
+    "arabicTranslation": "سلعة أساسية",
+    "example": "Oil is the world's most heavily traded commodity.",
+    "level": "advanced"
+  },
+  {
+    "id": 156,
+    "word": "labour market",
+    "pronunciation": "/ˈleɪbə ˌmɑːkɪt/",
+    "topic": "Economy",
+    "definition": "The supply of workers and the demand for jobs in an economy",
+    "arabicTranslation": "سوق العمل",
+    "example": "Graduates face a competitive labour market.",
+    "level": "intermediate"
+  },
+  {
+    "id": 157,
+    "word": "disposable income",
+    "pronunciation": "/dɪˌspəʊzəbəl ˈɪnkʌm/",
+    "topic": "Economy",
+    "definition": "Money left to spend after tax and essential costs",
+    "arabicTranslation": "الدخل المتاح للإنفاق",
+    "example": "Rising rents have reduced young people's disposable income.",
+    "level": "advanced"
+  },
+  {
+    "id": 158,
+    "word": "cost of living",
+    "pronunciation": "/ˌkɒst əv ˈlɪvɪŋ/",
+    "topic": "Economy",
+    "definition": "The amount of money needed to pay for basic needs",
+    "arabicTranslation": "تكلفة المعيشة",
+    "example": "The cost of living in big cities is much higher than in rural areas.",
+    "level": "intermediate"
+  },
+  {
+    "id": 159,
+    "word": "bankruptcy",
+    "pronunciation": "/ˈbæŋkrʌptsi/",
+    "topic": "Economy",
+    "definition": "The legal state of being unable to pay one's debts",
+    "arabicTranslation": "إفلاس",
+    "example": "Sudden falls in demand pushed several retailers into bankruptcy.",
+    "level": "advanced"
+  },
+  {
+    "id": 160,
+    "word": "trade deficit",
+    "pronunciation": "/ˈtreɪd ˌdefɪsɪt/",
+    "topic": "Economy",
+    "definition": "A situation where imports exceed exports",
+    "arabicTranslation": "عجز تجاري",
+    "example": "A growing trade deficit can weaken a country's currency.",
+    "level": "advanced"
+  },
+  {
+    "id": 161,
+    "word": "economic growth",
+    "pronunciation": "/ˌiːkəˈnɒmɪk ɡrəʊθ/",
+    "topic": "Economy",
+    "definition": "An increase in the production of goods and services",
+    "arabicTranslation": "نمو اقتصادي",
+    "example": "Economic growth should not come at the expense of the environment.",
+    "level": "intermediate"
+  },
+  {
+    "id": 162,
+    "word": "stakeholder",
+    "pronunciation": "/ˈsteɪkhəʊldə/",
+    "topic": "Economy",
+    "definition": "A person or group with an interest in a business or project",
+    "arabicTranslation": "صاحب مصلحة",
+    "example": "All stakeholders were consulted before the factory was approved.",
+    "level": "advanced"
+  },
+  {
+    "id": 163,
+    "word": "outsourcing",
+    "pronunciation": "/ˈaʊtsɔːsɪŋ/",
+    "topic": "Economy",
+    "definition": "Hiring outside companies or countries to do work",
+    "arabicTranslation": "الاستعانة بمصادر خارجية",
+    "example": "Outsourcing customer service to other countries lowers company costs.",
+    "level": "advanced"
+  },
+  {
+    "id": 164,
+    "word": "fluctuate",
+    "pronunciation": "/ˈflʌktʃueɪt/",
+    "topic": "Economy",
+    "definition": "To rise and fall irregularly",
+    "arabicTranslation": "يتذبذب",
+    "example": "Oil prices fluctuate according to global supply and demand.",
+    "level": "advanced"
+  },
+  {
+    "id": 165,
+    "word": "prosperity",
+    "pronunciation": "/prɒˈsperəti/",
+    "topic": "Economy",
+    "definition": "The state of being successful and financially secure",
+    "arabicTranslation": "ازدهار",
+    "example": "Trade has brought prosperity to many coastal cities.",
+    "level": "intermediate"
+  },
+  {
+    "id": 166,
+    "word": "exploit",
+    "pronunciation": "/ɪkˈsplɔɪt/",
+    "topic": "Economy",
+    "definition": "To use something fully; or to treat someone unfairly for profit",
+    "arabicTranslation": "يستغل",
+    "example": "Some companies exploit cheap labour in developing countries.",
+    "level": "intermediate"
+  },
+  {
+    "id": 167,
+    "word": "downturn",
+    "pronunciation": "/ˈdaʊntɜːn/",
+    "topic": "Economy",
+    "definition": "A decline in economic activity",
+    "arabicTranslation": "تراجع اقتصادي",
+    "example": "The downturn in construction led to large-scale job losses.",
+    "level": "advanced"
+  },
+  {
+    "id": 168,
+    "word": "thrive",
+    "pronunciation": "/θraɪv/",
+    "topic": "Economy",
+    "definition": "To grow and develop successfully",
+    "arabicTranslation": "يزدهر",
+    "example": "Small businesses thrive when banks offer low-interest loans.",
+    "level": "intermediate"
+  },
+  {
+    "id": 169,
+    "word": "legislation",
+    "pronunciation": "/ˌledʒɪˈsleɪʃən/",
+    "topic": "Government & Law",
+    "definition": "Laws considered collectively, or the process of making laws",
+    "arabicTranslation": "تشريعات",
+    "example": "New legislation requires companies to report their carbon emissions.",
+    "level": "advanced"
+  },
+  {
+    "id": 170,
+    "word": "regulation",
+    "pronunciation": "/ˌreɡjuˈleɪʃən/",
+    "topic": "Government & Law",
+    "definition": "An official rule made by an authority",
+    "arabicTranslation": "لائحة، تنظيم",
+    "example": "Stricter regulation of food labelling helps consumers make healthier choices.",
+    "level": "intermediate"
+  },
+  {
+    "id": 171,
+    "word": "policy",
+    "pronunciation": "/ˈpɒləsi/",
+    "topic": "Government & Law",
+    "definition": "A plan of action adopted by a government or organisation",
+    "arabicTranslation": "سياسة (خطة عمل)",
+    "example": "The government introduced a policy to encourage the use of public transport.",
+    "level": "intermediate"
+  },
+  {
+    "id": 172,
+    "word": "enforce",
+    "pronunciation": "/ɪnˈfɔːs/",
+    "topic": "Government & Law",
+    "definition": "To make sure a law or rule is obeyed",
+    "arabicTranslation": "يطبّق (القانون) بالقوة",
+    "example": "Police must enforce speed limits to reduce road accidents.",
+    "level": "intermediate"
+  },
+  {
+    "id": 173,
+    "word": "penalty",
+    "pronunciation": "/ˈpenəlti/",
+    "topic": "Government & Law",
+    "definition": "A punishment for breaking a law or rule",
+    "arabicTranslation": "عقوبة، غرامة",
+    "example": "The penalty for illegal dumping is a heavy fine.",
+    "level": "intermediate"
+  },
+  {
+    "id": 174,
+    "word": "imprisonment",
+    "pronunciation": "/ɪmˈprɪzənmənt/",
+    "topic": "Government & Law",
+    "definition": "The state of being held in prison",
+    "arabicTranslation": "السجن",
+    "example": "Imprisonment is not always the most effective punishment for minor crimes.",
+    "level": "advanced"
+  },
+  {
+    "id": 175,
+    "word": "legitimate",
+    "pronunciation": "/lɪˈdʒɪtɪmət/",
+    "topic": "Government & Law",
+    "definition": "Allowed by law; reasonable and justified",
+    "arabicTranslation": "شرعي، مشروع",
+    "example": "Citizens have a legitimate right to peaceful protest.",
+    "level": "advanced"
+  },
+  {
+    "id": 176,
+    "word": "jurisdiction",
+    "pronunciation": "/ˌdʒʊərɪsˈdɪkʃən/",
+    "topic": "Government & Law",
+    "definition": "The official power to make legal decisions in an area",
+    "arabicTranslation": "اختصاص قضائي",
+    "example": "Each state has jurisdiction over its own education system.",
+    "level": "advanced"
+  },
+  {
+    "id": 177,
+    "word": "bureaucracy",
+    "pronunciation": "/bjʊəˈrɒkrəsi/",
+    "topic": "Government & Law",
+    "definition": "A system of administration with many rules and officials",
+    "arabicTranslation": "بيروقراطية",
+    "example": "Excessive bureaucracy slows down new business projects.",
+    "level": "advanced"
+  },
+  {
+    "id": 178,
+    "word": "taxation",
+    "pronunciation": "/tækˈseɪʃən/",
+    "topic": "Government & Law",
+    "definition": "The system of collecting money from citizens for public spending",
+    "arabicTranslation": "الضرائب، فرض الضرائب",
+    "example": "Higher taxation on tobacco discourages smoking.",
+    "level": "intermediate"
+  },
+  {
+    "id": 179,
+    "word": "public expenditure",
+    "pronunciation": "/ˌpʌblɪk ɪkˈspendɪtʃə/",
+    "topic": "Government & Law",
+    "definition": "Money spent by the government on public services",
+    "arabicTranslation": "الإنفاق العام",
+    "example": "Public expenditure on healthcare has risen sharply.",
+    "level": "advanced"
+  },
+  {
+    "id": 180,
+    "word": "sanction",
+    "pronunciation": "/ˈsæŋkʃən/",
+    "topic": "Government & Law",
+    "definition": "A penalty imposed on a country or person, or official approval",
+    "arabicTranslation": "عقوبة اقتصادية؛ موافقة رسمية",
+    "example": "International sanctions were imposed after the country broke the treaty.",
+    "level": "advanced"
+  },
+  {
+    "id": 181,
+    "word": "treaty",
+    "pronunciation": "/ˈtriːti/",
+    "topic": "Government & Law",
+    "definition": "A formal agreement between countries",
+    "arabicTranslation": "معاهدة",
+    "example": "The two nations signed a treaty to protect shared rivers.",
+    "level": "intermediate"
+  },
+  {
+    "id": 182,
+    "word": "diplomacy",
+    "pronunciation": "/dɪˈpləʊməsi/",
+    "topic": "Government & Law",
+    "definition": "The management of relations between countries",
+    "arabicTranslation": "دبلوماسية",
+    "example": "Diplomacy is often more effective than military action.",
+    "level": "advanced"
+  },
+  {
+    "id": 183,
+    "word": "sovereignty",
+    "pronunciation": "/ˈsɒvrənti/",
+    "topic": "Government & Law",
+    "definition": "The authority of a state to govern itself",
+    "arabicTranslation": "سيادة",
+    "example": "Some citizens fear that joining the union will reduce national sovereignty.",
+    "level": "advanced"
+  },
+  {
+    "id": 184,
+    "word": "authoritarian",
+    "pronunciation": "/ɔːˌθɒrɪˈteəriən/",
+    "topic": "Government & Law",
+    "definition": "Demanding strict obedience to authority at the expense of freedom",
+    "arabicTranslation": "سلطوي، استبدادي",
+    "example": "Authoritarian governments often restrict freedom of speech.",
+    "level": "advanced"
+  },
+  {
+    "id": 185,
+    "word": "corruption",
+    "pronunciation": "/kəˈrʌpʃən/",
+    "topic": "Government & Law",
+    "definition": "Dishonest behaviour by people in power, such as taking bribes",
+    "arabicTranslation": "فساد",
+    "example": "Corruption weakens public trust in political institutions.",
+    "level": "intermediate"
+  },
+  {
+    "id": 186,
+    "word": "transparency",
+    "pronunciation": "/trænsˈpærənsi/",
+    "topic": "Government & Law",
+    "definition": "Openness in the way decisions and information are shared",
+    "arabicTranslation": "شفافية",
+    "example": "Greater transparency in government spending builds public confidence.",
+    "level": "advanced"
+  },
+  {
+    "id": 187,
+    "word": "accountability",
+    "pronunciation": "/əˌkaʊntəˈbɪləti/",
+    "topic": "Government & Law",
+    "definition": "Being responsible for one's actions and having to explain them",
+    "arabicTranslation": "المساءلة",
+    "example": "Elected officials should be held to account for their decisions.",
+    "level": "advanced"
+  },
+  {
+    "id": 188,
+    "word": "mandatory",
+    "pronunciation": "/ˈmændətəri/",
+    "topic": "Government & Law",
+    "definition": "Required by law or rules",
+    "arabicTranslation": "إلزامي",
+    "example": "Seat belts are mandatory in most countries.",
+    "level": "intermediate"
+  },
+  {
+    "id": 189,
+    "word": "referendum",
+    "pronunciation": "/ˌrefəˈrendəm/",
+    "topic": "Government & Law",
+    "definition": "A direct public vote on a single political question",
+    "arabicTranslation": "استفتاء",
+    "example": "A referendum was held to decide whether to change the constitution.",
+    "level": "advanced"
+  },
+  {
+    "id": 190,
+    "word": "amend",
+    "pronunciation": "/əˈmend/",
+    "topic": "Government & Law",
+    "definition": "To change a law or document in order to improve it",
+    "arabicTranslation": "يعدّل (قانونًا)",
+    "example": "Parliament voted to amend the law on data protection.",
+    "level": "advanced"
+  },
+  {
+    "id": 191,
+    "word": "prohibit",
+    "pronunciation": "/prəˈhɪbɪt/",
+    "topic": "Government & Law",
+    "definition": "To officially forbid something",
+    "arabicTranslation": "يحظر، يمنع",
+    "example": "The law prohibits smoking in all public buildings.",
+    "level": "intermediate"
+  },
+  {
+    "id": 192,
+    "word": "offender",
+    "pronunciation": "/əˈfendə/",
+    "topic": "Government & Law",
+    "definition": "A person who commits a crime",
+    "arabicTranslation": "مجرم، مخالف للقانون",
+    "example": "First-time offenders are often given community service instead of prison.",
+    "level": "intermediate"
+  },
+  {
+    "id": 193,
+    "word": "deterrence",
+    "pronunciation": "/dɪˈterəns/",
+    "topic": "Government & Law",
+    "definition": "The action of discouraging crime through fear of punishment",
+    "arabicTranslation": "الردع",
+    "example": "Supporters of tough sentences argue that deterrence reduces crime.",
+    "level": "advanced"
+  },
+  {
+    "id": 194,
+    "word": "community service",
+    "pronunciation": "/kəˌmjuːnəti ˈsɜːvɪs/",
+    "topic": "Government & Law",
+    "definition": "Unpaid work done for society as a punishment",
+    "arabicTranslation": "خدمة مجتمعية (كعقوبة)",
+    "example": "Community service allows offenders to repay society without going to prison.",
+    "level": "intermediate"
+  },
+  {
+    "id": 195,
+    "word": "legal framework",
+    "pronunciation": "/ˈliːɡəl ˈfreɪmwɜːk/",
+    "topic": "Government & Law",
+    "definition": "The system of laws that governs a particular area",
+    "arabicTranslation": "إطار قانوني",
+    "example": "A clear legal framework is needed to regulate artificial intelligence.",
+    "level": "advanced"
+  },
+  {
+    "id": 196,
+    "word": "reform",
+    "pronunciation": "/rɪˈfɔːm/",
+    "topic": "Government & Law",
+    "definition": "To change an institution or system in order to improve it",
+    "arabicTranslation": "يصلح، إصلاح",
+    "example": "The government promised to reform the prison system.",
+    "level": "intermediate"
+  },
+  {
+    "id": 197,
+    "word": "advertising",
+    "pronunciation": "/ˈædvətaɪzɪŋ/",
+    "topic": "Media & Advertising",
+    "definition": "The business of promoting products or services to the public",
+    "arabicTranslation": "الإعلان",
+    "example": "Advertising aimed at children should be strictly controlled.",
+    "level": "intermediate"
+  },
+  {
+    "id": 198,
+    "word": "consumerism",
+    "pronunciation": "/kənˈsjuːmərɪzəm/",
+    "topic": "Media & Advertising",
+    "definition": "The belief that buying more goods is beneficial to society",
+    "arabicTranslation": "النزعة الاستهلاكية",
+    "example": "Consumerism encourages people to buy things they do not need.",
+    "level": "advanced"
+  },
+  {
+    "id": 199,
+    "word": "propaganda",
+    "pronunciation": "/ˌprɒpəˈɡændə/",
+    "topic": "Media & Advertising",
+    "definition": "Biased information used to promote a political cause",
+    "arabicTranslation": "دعاية (موجَّهة)",
+    "example": "Governments have long used propaganda to influence public opinion.",
+    "level": "advanced"
+  },
+  {
+    "id": 200,
+    "word": "censorship",
+    "pronunciation": "/ˈsensəʃɪp/",
+    "topic": "Media & Advertising",
+    "definition": "The suppression of material considered offensive or harmful",
+    "arabicTranslation": "الرقابة",
+    "example": "Strict censorship limits citizens' access to independent news.",
+    "level": "advanced"
+  },
+  {
+    "id": 201,
+    "word": "misinformation",
+    "pronunciation": "/ˌmɪsɪnfəˈmeɪʃən/",
+    "topic": "Media & Advertising",
+    "definition": "False or inaccurate information spread, often unintentionally",
+    "arabicTranslation": "معلومات مضلِّلة",
+    "example": "Misinformation spreads rapidly on social media platforms.",
+    "level": "advanced"
+  },
+  {
+    "id": 202,
+    "word": "bias",
+    "pronunciation": "/ˈbaɪəs/",
+    "topic": "Media & Advertising",
+    "definition": "An unfair preference for or against something",
+    "arabicTranslation": "تحيّز",
+    "example": "Readers should be aware of political bias in newspaper reports.",
+    "level": "intermediate"
+  },
+  {
+    "id": 203,
+    "word": "sensationalism",
+    "pronunciation": "/senˈseɪʃənəlɪzəm/",
+    "topic": "Media & Advertising",
+    "definition": "Presenting news in a shocking way to attract attention",
+    "arabicTranslation": "الإثارة الإعلامية",
+    "example": "Sensationalism in the tabloid press often distorts the truth.",
+    "level": "advanced"
+  },
+  {
+    "id": 204,
+    "word": "broadcast",
+    "pronunciation": "/ˈbrɔːdkɑːst/",
+    "topic": "Media & Advertising",
+    "definition": "To transmit a programme on television or radio",
+    "arabicTranslation": "يبثّ، بثّ",
+    "example": "The match will be broadcast live in more than a hundred countries.",
+    "level": "intermediate"
+  },
+  {
+    "id": 205,
+    "word": "circulation",
+    "pronunciation": "/ˌsɜːkjəˈleɪʃən/",
+    "topic": "Media & Advertising",
+    "definition": "The number of copies of a newspaper or magazine sold",
+    "arabicTranslation": "عدد النسخ المبيعة (توزيع)",
+    "example": "The newspaper's circulation has fallen as readers move online.",
+    "level": "advanced"
+  },
+  {
+    "id": 206,
+    "word": "endorsement",
+    "pronunciation": "/ɪnˈdɔːsmənt/",
+    "topic": "Media & Advertising",
+    "definition": "Public support for a product or person, often by a celebrity",
+    "arabicTranslation": "تأييد، ترويج",
+    "example": "Celebrity endorsement can greatly increase sales of a product.",
+    "level": "advanced"
+  },
+  {
+    "id": 207,
+    "word": "target audience",
+    "pronunciation": "/ˈtɑːɡɪt ˈɔːdiəns/",
+    "topic": "Media & Advertising",
+    "definition": "The specific group of people an advertisement is aimed at",
+    "arabicTranslation": "الجمهور المستهدف",
+    "example": "Advertisers choose platforms where their target audience spends time.",
+    "level": "intermediate"
+  },
+  {
+    "id": 208,
+    "word": "viral",
+    "pronunciation": "/ˈvaɪrəl/",
+    "topic": "Media & Advertising",
+    "definition": "Spreading very quickly across the internet",
+    "arabicTranslation": "منتشر كالنار في الهشيم",
+    "example": "The video went viral and was viewed millions of times in a day.",
+    "level": "intermediate"
+  },
+  {
+    "id": 209,
+    "word": "media outlet",
+    "pronunciation": "/ˈmiːdiə ˈaʊtlet/",
+    "topic": "Media & Advertising",
+    "definition": "A company or channel that publishes news",
+    "arabicTranslation": "وسيلة إعلامية",
+    "example": "Several media outlets reported the story within minutes.",
+    "level": "intermediate"
+  },
+  {
+    "id": 210,
+    "word": "credibility",
+    "pronunciation": "/ˌkredəˈbɪləti/",
+    "topic": "Media & Advertising",
+    "definition": "The quality of being trusted and believed",
+    "arabicTranslation": "مصداقية",
+    "example": "A newspaper loses credibility if it publishes false stories.",
+    "level": "advanced"
+  },
+  {
+    "id": 211,
+    "word": "tabloid",
+    "pronunciation": "/ˈtæblɔɪd/",
+    "topic": "Media & Advertising",
+    "definition": "A newspaper with small pages and a focus on sensational stories",
+    "arabicTranslation": "صحيفة شعبية (مثيرة)",
+    "example": "Tabloids often focus on celebrity gossip rather than serious news.",
+    "level": "advanced"
+  },
+  {
+    "id": 212,
+    "word": "persuade",
+    "pronunciation": "/pəˈsweɪd/",
+    "topic": "Media & Advertising",
+    "definition": "To convince someone to do or believe something",
+    "arabicTranslation": "يقنع",
+    "example": "Advertisements are designed to persuade people to buy products.",
+    "level": "intermediate"
+  },
+  {
+    "id": 213,
+    "word": "manipulate",
+    "pronunciation": "/məˈnɪpjuleɪt/",
+    "topic": "Media & Advertising",
+    "definition": "To control or influence someone in a clever or unfair way",
+    "arabicTranslation": "يتلاعب بـ",
+    "example": "Some adverts manipulate emotions to increase sales.",
+    "level": "advanced"
+  },
+  {
+    "id": 214,
+    "word": "brand loyalty",
+    "pronunciation": "/ˌbrænd ˈlɔɪəlti/",
+    "topic": "Media & Advertising",
+    "definition": "A customer's tendency to keep buying the same brand",
+    "arabicTranslation": "الولاء للعلامة التجارية",
+    "example": "Brand loyalty is strongest among young consumers of sportswear.",
+    "level": "advanced"
+  },
+  {
+    "id": 215,
+    "word": "impulse buying",
+    "pronunciation": "/ˈɪmpʌls ˌbaɪɪŋ/",
+    "topic": "Media & Advertising",
+    "definition": "Purchasing something suddenly without planning",
+    "arabicTranslation": "الشراء الاندفاعي",
+    "example": "Supermarkets place sweets near the till to encourage impulse buying.",
+    "level": "advanced"
+  },
+  {
+    "id": 216,
+    "word": "exposure",
+    "pronunciation": "/ɪkˈspəʊʒə/",
+    "topic": "Media & Advertising",
+    "definition": "The state of being subject to something, such as media content",
+    "arabicTranslation": "التعرّض",
+    "example": "Excessive exposure to violent content may affect children's behaviour.",
+    "level": "intermediate"
+  },
+  {
+    "id": 217,
+    "word": "digital footprint",
+    "pronunciation": "/ˌdɪdʒɪtəl ˈfʊtprɪnt/",
+    "topic": "Media & Advertising",
+    "definition": "The trail of data left by a person's online activity",
+    "arabicTranslation": "البصمة الرقمية",
+    "example": "Employers often check candidates' digital footprint before hiring.",
+    "level": "advanced"
+  },
+  {
+    "id": 218,
+    "word": "clickbait",
+    "pronunciation": "/ˈklɪkbeɪt/",
+    "topic": "Media & Advertising",
+    "definition": "Online content designed to attract clicks, often misleading",
+    "arabicTranslation": "محتوى جاذب للنقرات (مضلل)",
+    "example": "Clickbait headlines promise exciting stories but rarely deliver.",
+    "level": "advanced"
+  },
+  {
+    "id": 219,
+    "word": "mainstream",
+    "pronunciation": "/ˈmeɪnstriːm/",
+    "topic": "Media & Advertising",
+    "definition": "Normal, conventional and accepted by most people",
+    "arabicTranslation": "التيار السائد",
+    "example": "Mainstream media tend to cover the same major stories.",
+    "level": "intermediate"
+  },
+  {
+    "id": 220,
+    "word": "freedom of the press",
+    "pronunciation": "/ˌfriːdəm əv ðə ˈpres/",
+    "topic": "Media & Advertising",
+    "definition": "The right of media to report without government control",
+    "arabicTranslation": "حرية الصحافة",
+    "example": "Freedom of the press is essential for a healthy democracy.",
+    "level": "advanced"
+  },
+  {
+    "id": 221,
+    "word": "commercial",
+    "pronunciation": "/kəˈmɜːʃəl/",
+    "topic": "Media & Advertising",
+    "definition": "Relating to buying and selling; or a paid advertisement",
+    "arabicTranslation": "تجاري؛ إعلان تجاري",
+    "example": "Television channels earn most of their money from commercial breaks.",
+    "level": "intermediate"
+  },
+  {
+    "id": 222,
+    "word": "influential",
+    "pronunciation": "/ˌɪnfluˈenʃəl/",
+    "topic": "Media & Advertising",
+    "definition": "Having a strong effect on people's beliefs or actions",
+    "arabicTranslation": "مؤثر",
+    "example": "Influential bloggers can shape consumer opinion.",
+    "level": "intermediate"
+  },
+  {
+    "id": 223,
+    "word": "scrutinise",
+    "pronunciation": "/ˈskruːtənaɪz/",
+    "topic": "Media & Advertising",
+    "definition": "To examine something very carefully",
+    "arabicTranslation": "يدقّق، يمحّص",
+    "example": "Journalists must scrutinise official statements before publishing them.",
+    "level": "advanced"
+  },
+  {
+    "id": 224,
+    "word": "workforce",
+    "pronunciation": "/ˈwɜːkfɔːs/",
+    "topic": "Work & Careers",
+    "definition": "All the people working in a company, industry or country",
+    "arabicTranslation": "القوى العاملة",
+    "example": "The country's workforce is becoming more highly educated.",
+    "level": "intermediate"
+  },
+  {
+    "id": 225,
+    "word": "redundancy",
+    "pronunciation": "/rɪˈdʌndənsi/",
+    "topic": "Work & Careers",
+    "definition": "Loss of a job because it is no longer needed",
+    "arabicTranslation": "تسريح من العمل (فائض)",
+    "example": "Hundreds of workers faced redundancy when the factory closed.",
+    "level": "advanced"
+  },
+  {
+    "id": 226,
+    "word": "flexible working",
+    "pronunciation": "/ˌfleksəbəl ˈwɜːkɪŋ/",
+    "topic": "Work & Careers",
+    "definition": "An arrangement allowing employees to choose when or where to work",
+    "arabicTranslation": "العمل المرن",
+    "example": "Flexible working helps parents balance work and family life.",
+    "level": "intermediate"
+  },
+  {
+    "id": 227,
+    "word": "telecommuting",
+    "pronunciation": "/ˌtelikəˈmjuːtɪŋ/",
+    "topic": "Work & Careers",
+    "definition": "Working from home using the internet",
+    "arabicTranslation": "العمل عن بُعد",
+    "example": "Telecommuting reduces traffic and saves employees' travel time.",
+    "level": "advanced"
+  },
+  {
+    "id": 228,
+    "word": "work-life balance",
+    "pronunciation": "/ˌwɜːk laɪf ˈbæləns/",
+    "topic": "Work & Careers",
+    "definition": "A healthy division of time between work and personal life",
+    "arabicTranslation": "التوازن بين العمل والحياة",
+    "example": "A good work-life balance improves employees' health and motivation.",
+    "level": "intermediate"
+  },
+  {
+    "id": 229,
+    "word": "promotion",
+    "pronunciation": "/prəˈməʊʃən/",
+    "topic": "Work & Careers",
+    "definition": "Advancement to a higher position at work",
+    "arabicTranslation": "ترقية",
+    "example": "She worked hard for years to win a promotion to manager.",
+    "level": "intermediate"
+  },
+  {
+    "id": 230,
+    "word": "qualification",
+    "pronunciation": "/ˌkwɒlɪfɪˈkeɪʃən/",
+    "topic": "Work & Careers",
+    "definition": "A degree, certificate or skill that makes you suitable for a job",
+    "arabicTranslation": "مؤهل",
+    "example": "A relevant qualification is essential for most professional jobs.",
+    "level": "intermediate"
+  },
+  {
+    "id": 231,
+    "word": "expertise",
+    "pronunciation": "/ˌekspɜːˈtiːz/",
+    "topic": "Work & Careers",
+    "definition": "Expert skill or knowledge in a particular area",
+    "arabicTranslation": "خبرة متخصصة",
+    "example": "The firm hired a consultant with expertise in renewable energy.",
+    "level": "advanced"
+  },
+  {
+    "id": 232,
+    "word": "recruit",
+    "pronunciation": "/rɪˈkruːt/",
+    "topic": "Work & Careers",
+    "definition": "To find and hire new employees",
+    "arabicTranslation": "يوظّف، يستقطب",
+    "example": "Companies struggle to recruit skilled engineers.",
+    "level": "intermediate"
+  },
+  {
+    "id": 233,
+    "word": "job security",
+    "pronunciation": "/ˈdʒɒb sɪˌkjʊərəti/",
+    "topic": "Work & Careers",
+    "definition": "The likelihood of keeping one's job",
+    "arabicTranslation": "الأمان الوظيفي",
+    "example": "Many graduates value job security over a high salary.",
+    "level": "intermediate"
+  },
+  {
+    "id": 234,
+    "word": "overtime",
+    "pronunciation": "/ˈəʊvətaɪm/",
+    "topic": "Work & Careers",
+    "definition": "Extra hours worked beyond normal working time",
+    "arabicTranslation": "العمل الإضافي",
+    "example": "Nurses often work overtime during busy periods.",
+    "level": "intermediate"
+  },
+  {
+    "id": 235,
+    "word": "freelance",
+    "pronunciation": "/ˈfriːlɑːns/",
+    "topic": "Work & Careers",
+    "definition": "Working for different companies on short-term tasks rather than one employer",
+    "arabicTranslation": "عمل حر (مستقل)",
+    "example": "More designers are choosing to work freelance.",
+    "level": "intermediate"
+  },
+  {
+    "id": 236,
+    "word": "gig economy",
+    "pronunciation": "/ˈɡɪɡ ɪˌkɒnəmi/",
+    "topic": "Work & Careers",
+    "definition": "A labour market based on short-term contracts and freelance work",
+    "arabicTranslation": "اقتصاد العمل المؤقت",
+    "example": "The gig economy offers flexibility but little job security.",
+    "level": "advanced"
+  },
+  {
+    "id": 237,
+    "word": "skilled labour",
+    "pronunciation": "/ˌskɪld ˈleɪbə/",
+    "topic": "Work & Careers",
+    "definition": "Workers with specialised training or abilities",
+    "arabicTranslation": "عمالة ماهرة",
+    "example": "There is a shortage of skilled labour in the construction industry.",
+    "level": "intermediate"
+  },
+  {
+    "id": 238,
+    "word": "retirement",
+    "pronunciation": "/rɪˈtaɪəmənt/",
+    "topic": "Work & Careers",
+    "definition": "The time of life when a person stops working",
+    "arabicTranslation": "التقاعد",
+    "example": "Many people now work beyond the traditional age of retirement.",
+    "level": "intermediate"
+  },
+  {
+    "id": 239,
+    "word": "pension",
+    "pronunciation": "/ˈpenʃən/",
+    "topic": "Work & Careers",
+    "definition": "Regular payments made to a person who has retired",
+    "arabicTranslation": "معاش تقاعدي",
+    "example": "A state pension may not be enough to live comfortably.",
+    "level": "intermediate"
+  },
+  {
+    "id": 240,
+    "word": "dismissal",
+    "pronunciation": "/dɪsˈmɪsəl/",
+    "topic": "Work & Careers",
+    "definition": "The act of being sacked from a job",
+    "arabicTranslation": "فصل من العمل",
+    "example": "Unfair dismissal is illegal in many countries.",
+    "level": "advanced"
+  },
+  {
+    "id": 241,
+    "word": "incentive",
+    "pronunciation": "/ɪnˈsentɪv/",
+    "topic": "Work & Careers",
+    "definition": "Something that motivates a person to act",
+    "arabicTranslation": "حافز",
+    "example": "Bonuses are an effective incentive for employees to work harder.",
+    "level": "intermediate"
+  },
+  {
+    "id": 242,
+    "word": "motivation",
+    "pronunciation": "/ˌməʊtɪˈveɪʃən/",
+    "topic": "Work & Careers",
+    "definition": "The reason or enthusiasm that drives someone to act",
+    "arabicTranslation": "دافع، تحفيز",
+    "example": "Lack of motivation is a common cause of poor performance at work.",
+    "level": "intermediate"
+  },
+  {
+    "id": 243,
+    "word": "labour-intensive",
+    "pronunciation": "/ˈleɪbər ɪnˌtensɪv/",
+    "topic": "Work & Careers",
+    "definition": "Requiring a large amount of human work",
+    "arabicTranslation": "كثيف العمالة",
+    "example": "Farming in many regions remains labour-intensive.",
+    "level": "advanced"
+  },
+  {
+    "id": 244,
+    "word": "versatile",
+    "pronunciation": "/ˈvɜːsətaɪl/",
+    "topic": "Work & Careers",
+    "definition": "Able to adapt to many different functions or tasks",
+    "arabicTranslation": "متعدد المهارات، مرن",
+    "example": "Employers prefer versatile candidates who can learn quickly.",
+    "level": "advanced"
+  },
+  {
+    "id": 245,
+    "word": "collaborate",
+    "pronunciation": "/kəˈlæbəreɪt/",
+    "topic": "Work & Careers",
+    "definition": "To work together with others on a shared task",
+    "arabicTranslation": "يتعاون",
+    "example": "Scientists from different countries collaborate on climate research.",
+    "level": "intermediate"
+  },
+  {
+    "id": 246,
+    "word": "competent",
+    "pronunciation": "/ˈkɒmpɪtənt/",
+    "topic": "Work & Careers",
+    "definition": "Having the necessary ability or knowledge",
+    "arabicTranslation": "كفؤ، مؤهل",
+    "example": "A competent manager knows how to motivate a team.",
+    "level": "intermediate"
+  },
+  {
+    "id": 247,
+    "word": "ambition",
+    "pronunciation": "/æmˈbɪʃən/",
+    "topic": "Work & Careers",
+    "definition": "A strong desire to achieve success",
+    "arabicTranslation": "طموح",
+    "example": "Ambition drives many young people to start their own companies.",
+    "level": "intermediate"
+  },
+  {
+    "id": 248,
+    "word": "staff turnover",
+    "pronunciation": "/ˈstɑːf ˌtɜːnəʊvə/",
+    "topic": "Work & Careers",
+    "definition": "The rate at which employees leave and are replaced",
+    "arabicTranslation": "معدل دوران الموظفين",
+    "example": "High staff turnover is costly because new workers must be trained.",
+    "level": "advanced"
+  },
+  {
+    "id": 249,
+    "word": "career prospects",
+    "pronunciation": "/kəˈrɪə ˌprɒspekts/",
+    "topic": "Work & Careers",
+    "definition": "The chances of future success in a profession",
+    "arabicTranslation": "آفاق مهنية",
+    "example": "A degree improves career prospects in most industries.",
+    "level": "intermediate"
+  },
+  {
+    "id": 250,
+    "word": "entrepreneurship",
+    "pronunciation": "/ˌɒntrəprəˈnɜːʃɪp/",
+    "topic": "Work & Careers",
+    "definition": "The activity of setting up and running new businesses",
+    "arabicTranslation": "ريادة الأعمال",
+    "example": "Entrepreneurship creates jobs and stimulates innovation.",
+    "level": "advanced"
+  },
+  {
+    "id": 251,
+    "word": "hypothesis",
+    "pronunciation": "/haɪˈpɒθəsɪs/",
+    "topic": "Science & Research",
+    "definition": "A proposed explanation that can be tested by research",
+    "arabicTranslation": "فرضية",
+    "example": "The researchers tested their hypothesis through a series of controlled experiments.",
+    "level": "intermediate"
+  },
+  {
+    "id": 252,
+    "word": "empirical",
+    "pronunciation": "/ɪmˈpɪrɪkəl/",
+    "topic": "Science & Research",
+    "definition": "Based on observation or experiment rather than theory",
+    "arabicTranslation": "تجريبي، قائم على الملاحظة",
+    "example": "There is strong empirical evidence that exercise improves mental health.",
+    "level": "advanced"
+  },
+  {
+    "id": 253,
+    "word": "methodology",
+    "pronunciation": "/ˌmeθəˈdɒlədʒi/",
+    "topic": "Science & Research",
+    "definition": "The system of methods used in a particular study",
+    "arabicTranslation": "منهجية البحث",
+    "example": "The study was criticised for its flawed methodology.",
+    "level": "advanced"
+  },
+  {
+    "id": 254,
+    "word": "correlation",
+    "pronunciation": "/ˌkɒrəˈleɪʃən/",
+    "topic": "Science & Research",
+    "definition": "A relationship in which two things change together",
+    "arabicTranslation": "ارتباط، علاقة تلازمية",
+    "example": "A correlation between sleep and exam results does not prove one causes the other.",
+    "level": "advanced"
+  },
+  {
+    "id": 255,
+    "word": "phenomenon",
+    "pronunciation": "/fəˈnɒmɪnən/",
+    "topic": "Science & Research",
+    "definition": "A fact or event that can be observed, especially one that is unusual",
+    "arabicTranslation": "ظاهرة",
+    "example": "Global warming is a phenomenon that affects every country.",
+    "level": "intermediate"
+  },
+  {
+    "id": 256,
+    "word": "substantiate",
+    "pronunciation": "/səbˈstænʃieɪt/",
+    "topic": "Science & Research",
+    "definition": "To provide evidence to support a claim",
+    "arabicTranslation": "يدعم بالأدلة، يثبت",
+    "example": "The company could not substantiate its claims about the product.",
+    "level": "advanced"
+  },
+  {
+    "id": 257,
+    "word": "validate",
+    "pronunciation": "/ˈvælɪdeɪt/",
+    "topic": "Science & Research",
+    "definition": "To check or prove that something is correct",
+    "arabicTranslation": "يتحقق من صحة، يؤكد",
+    "example": "Independent tests are needed to validate the results.",
+    "level": "advanced"
+  },
+  {
+    "id": 258,
+    "word": "variable",
+    "pronunciation": "/ˈveəriəbəl/",
+    "topic": "Science & Research",
+    "definition": "A factor that can change in an experiment",
+    "arabicTranslation": "متغيّر",
+    "example": "Scientists must control every variable that might affect the outcome.",
+    "level": "intermediate"
+  },
+  {
+    "id": 259,
+    "word": "replicate",
+    "pronunciation": "/ˈreplɪkeɪt/",
+    "topic": "Science & Research",
+    "definition": "To repeat an experiment and obtain the same results",
+    "arabicTranslation": "يكرّر (تجربة)، يستنسخ",
+    "example": "Other laboratories were unable to replicate the findings.",
+    "level": "advanced"
+  },
+  {
+    "id": 260,
+    "word": "peer review",
+    "pronunciation": "/ˈpɪə rɪˌvjuː/",
+    "topic": "Science & Research",
+    "definition": "Evaluation of research by other experts before publication",
+    "arabicTranslation": "مراجعة الأقران",
+    "example": "Peer review helps ensure that published research is reliable.",
+    "level": "advanced"
+  },
+  {
+    "id": 261,
+    "word": "anomaly",
+    "pronunciation": "/əˈnɒməli/",
+    "topic": "Science & Research",
+    "definition": "Something that differs from what is normal or expected",
+    "arabicTranslation": "شذوذ، حالة غير طبيعية",
+    "example": "The unusual result was treated as an anomaly and tested again.",
+    "level": "advanced"
+  },
+  {
+    "id": 262,
+    "word": "evidence",
+    "pronunciation": "/ˈevɪdəns/",
+    "topic": "Science & Research",
+    "definition": "Facts or signs showing whether something is true",
+    "arabicTranslation": "دليل، أدلة",
+    "example": "There is little evidence that the treatment works for adults.",
+    "level": "intermediate"
+  },
+  {
+    "id": 263,
+    "word": "demonstrate",
+    "pronunciation": "/ˈdemənstreɪt/",
+    "topic": "Science & Research",
+    "definition": "To clearly show the existence or truth of something by giving proof or evidence",
+    "arabicTranslation": "يوضح، يثبت",
+    "example": "The experiment demonstrated that plants grow faster when exposed to specific wavelengths of light.",
+    "level": "intermediate"
+  },
+  {
+    "id": 264,
+    "word": "hypothesise",
+    "pronunciation": "/haɪˈpɒθəsaɪz/",
+    "topic": "Science & Research",
+    "definition": "To suggest an explanation on the basis of limited evidence",
+    "arabicTranslation": "يفترض (علميًا)",
+    "example": "Scientists hypothesise that the species migrated across a frozen strait.",
+    "level": "advanced"
+  },
+  {
+    "id": 265,
+    "word": "simulation",
+    "pronunciation": "/ˌsɪmjuˈleɪʃən/",
+    "topic": "Science & Research",
+    "definition": "A computer model that imitates a real process",
+    "arabicTranslation": "محاكاة",
+    "example": "Pilots train using flight simulation before flying real aircraft.",
+    "level": "intermediate"
+  },
+  {
+    "id": 266,
+    "word": "findings",
+    "pronunciation": "/ˈfaɪndɪŋz/",
+    "topic": "Science & Research",
+    "definition": "The results or conclusions of a piece of research",
+    "arabicTranslation": "نتائج البحث",
+    "example": "The findings were published in a leading scientific journal.",
+    "level": "intermediate"
+  },
+  {
+    "id": 267,
+    "word": "speculation",
+    "pronunciation": "/ˌspekjuˈleɪʃən/",
+    "topic": "Science & Research",
+    "definition": "Guessing without firm evidence",
+    "arabicTranslation": "تخمين، مضاربة",
+    "example": "Without data, any explanation remains pure speculation.",
+    "level": "advanced"
+  },
+  {
+    "id": 268,
+    "word": "deduce",
+    "pronunciation": "/dɪˈdjuːs/",
+    "topic": "Science & Research",
+    "definition": "To reach a conclusion by reasoning from known facts",
+    "arabicTranslation": "يستنتج",
+    "example": "Archaeologists deduced the age of the site from the pottery.",
+    "level": "advanced"
+  },
+  {
+    "id": 269,
+    "word": "infer",
+    "pronunciation": "/ɪnˈfɜː/",
+    "topic": "Science & Research",
+    "definition": "To form a conclusion from evidence rather than direct statement",
+    "arabicTranslation": "يستدل، يستنتج ضمنًا",
+    "example": "Readers can infer the writer's attitude from the tone of the passage.",
+    "level": "advanced"
+  },
+  {
+    "id": 270,
+    "word": "inconclusive",
+    "pronunciation": "/ˌɪnkənˈkluːsɪv/",
+    "topic": "Science & Research",
+    "definition": "Not leading to a firm result or conclusion",
+    "arabicTranslation": "غير حاسم",
+    "example": "The results were inconclusive, so further trials are needed.",
+    "level": "advanced"
+  },
+  {
+    "id": 271,
+    "word": "pioneering",
+    "pronunciation": "/ˌpaɪəˈnɪərɪŋ/",
+    "topic": "Science & Research",
+    "definition": "Introducing new ideas or methods for the first time",
+    "arabicTranslation": "رائد، ريادي",
+    "example": "Her pioneering research changed the way doctors treat heart disease.",
+    "level": "advanced"
+  },
+  {
+    "id": 272,
+    "word": "scrutiny",
+    "pronunciation": "/ˈskruːtəni/",
+    "topic": "Science & Research",
+    "definition": "Careful and critical examination",
+    "arabicTranslation": "تدقيق، فحص دقيق",
+    "example": "Scientific claims must survive intense scrutiny from other experts.",
+    "level": "advanced"
+  },
+  {
+    "id": 273,
+    "word": "quantitative",
+    "pronunciation": "/ˈkwɒntɪtətɪv/",
+    "topic": "Science & Research",
+    "definition": "Relating to numbers and measurable amounts",
+    "arabicTranslation": "كمّي",
+    "example": "Quantitative data allows researchers to compare results statistically.",
+    "level": "advanced"
+  },
+  {
+    "id": 274,
+    "word": "qualitative",
+    "pronunciation": "/ˈkwɒlɪtətɪv/",
+    "topic": "Science & Research",
+    "definition": "Relating to qualities such as opinions rather than numbers",
+    "arabicTranslation": "نوعي",
+    "example": "Interviews provide qualitative insight into people's attitudes.",
+    "level": "advanced"
+  },
+  {
+    "id": 275,
+    "word": "fieldwork",
+    "pronunciation": "/ˈfiːldwɜːk/",
+    "topic": "Science & Research",
+    "definition": "Research carried out in a real setting rather than in a laboratory",
+    "arabicTranslation": "عمل ميداني",
+    "example": "The team spent six months doing fieldwork in the rainforest.",
+    "level": "intermediate"
+  },
+  {
+    "id": 276,
+    "word": "genetic",
+    "pronunciation": "/dʒəˈnetɪk/",
+    "topic": "Science & Research",
+    "definition": "Relating to genes and inherited characteristics",
+    "arabicTranslation": "وراثي، جيني",
+    "example": "Genetic research may lead to treatments for inherited diseases.",
+    "level": "intermediate"
+  },
+  {
+    "id": 277,
+    "word": "controversial",
+    "pronunciation": "/ˌkɒntrəˈvɜːʃəl/",
+    "topic": "Science & Research",
+    "definition": "Causing strong disagreement among people",
+    "arabicTranslation": "مثير للجدل",
+    "example": "Genetic modification of crops remains a controversial subject.",
+    "level": "intermediate"
+  },
+  {
+    "id": 278,
+    "word": "observation",
+    "pronunciation": "/ˌɒbzəˈveɪʃən/",
+    "topic": "Science & Research",
+    "definition": "The careful watching of something to gain information",
+    "arabicTranslation": "ملاحظة، رصد",
+    "example": "Careful observation of animal behaviour revealed a complex social structure.",
+    "level": "intermediate"
+  },
+  {
+    "id": 279,
+    "word": "analyse",
+    "pronunciation": "/ˈænəlaɪz/",
+    "topic": "Science & Research",
+    "definition": "To examine something in detail to understand it",
+    "arabicTranslation": "يحلّل",
+    "example": "Researchers analysed data from over ten thousand participants.",
+    "level": "intermediate"
+  },
+  {
+    "id": 280,
+    "word": "congestion",
+    "pronunciation": "/kənˈdʒestʃən/",
+    "topic": "Urban Life & Transport",
+    "definition": "The condition of being overcrowded, especially with traffic",
+    "arabicTranslation": "ازدحام مروري",
+    "example": "Congestion in the city centre wastes hours of commuters' time every week.",
+    "level": "intermediate"
+  },
+  {
+    "id": 281,
+    "word": "infrastructure",
+    "pronunciation": "/ˈɪnfrəstrʌktʃə/",
+    "topic": "Urban Life & Transport",
+    "definition": "The basic systems of a country, such as roads, power and water",
+    "arabicTranslation": "بنية تحتية",
+    "example": "Investment in infrastructure is essential for economic development.",
+    "level": "intermediate"
+  },
+  {
+    "id": 282,
+    "word": "commuter",
+    "pronunciation": "/kəˈmjuːtə/",
+    "topic": "Urban Life & Transport",
+    "definition": "A person who travels regularly between home and work",
+    "arabicTranslation": "مسافر يومي إلى العمل",
+    "example": "Thousands of commuters rely on the train network every morning.",
+    "level": "intermediate"
+  },
+  {
+    "id": 283,
+    "word": "public transport",
+    "pronunciation": "/ˌpʌblɪk ˈtrænspɔːt/",
+    "topic": "Urban Life & Transport",
+    "definition": "Buses, trains and other shared transport services",
+    "arabicTranslation": "المواصلات العامة",
+    "example": "Cheap public transport can persuade people to leave their cars at home.",
+    "level": "intermediate"
+  },
+  {
+    "id": 284,
+    "word": "pedestrian",
+    "pronunciation": "/pəˈdestriən/",
+    "topic": "Urban Life & Transport",
+    "definition": "A person who travels on foot",
+    "arabicTranslation": "مشاة",
+    "example": "Pedestrian zones make city centres safer and more pleasant.",
+    "level": "intermediate"
+  },
+  {
+    "id": 285,
+    "word": "overcrowding",
+    "pronunciation": "/ˌəʊvəˈkraʊdɪŋ/",
+    "topic": "Urban Life & Transport",
+    "definition": "The state of having too many people in a place",
+    "arabicTranslation": "اكتظاظ",
+    "example": "Overcrowding on buses is a daily problem in large cities.",
+    "level": "intermediate"
+  },
+  {
+    "id": 286,
+    "word": "urban sprawl",
+    "pronunciation": "/ˌɜːbən ˈsprɔːl/",
+    "topic": "Urban Life & Transport",
+    "definition": "The uncontrolled spread of cities into surrounding countryside",
+    "arabicTranslation": "التمدد العمراني العشوائي",
+    "example": "Urban sprawl destroys farmland and increases dependence on cars.",
+    "level": "advanced"
+  },
+  {
+    "id": 287,
+    "word": "suburb",
+    "pronunciation": "/ˈsʌbɜːb/",
+    "topic": "Urban Life & Transport",
+    "definition": "A residential area on the edge of a city",
+    "arabicTranslation": "ضاحية",
+    "example": "Many families move to the suburbs in search of larger homes.",
+    "level": "intermediate"
+  },
+  {
+    "id": 288,
+    "word": "residential",
+    "pronunciation": "/ˌrezɪˈdenʃəl/",
+    "topic": "Urban Life & Transport",
+    "definition": "Relating to areas where people live",
+    "arabicTranslation": "سكني",
+    "example": "The council banned heavy traffic from residential streets.",
+    "level": "intermediate"
+  },
+  {
+    "id": 289,
+    "word": "gentrification",
+    "pronunciation": "/ˌdʒentrɪfɪˈkeɪʃən/",
+    "topic": "Urban Life & Transport",
+    "definition": "Wealthier people moving into a poor area, raising prices",
+    "arabicTranslation": "التحسين العمراني (ارتفاع قيمة الحي)",
+    "example": "Gentrification has forced many long-term residents to leave the area.",
+    "level": "advanced"
+  },
+  {
+    "id": 290,
+    "word": "rush hour",
+    "pronunciation": "/ˈrʌʃ ˌaʊə/",
+    "topic": "Urban Life & Transport",
+    "definition": "The busiest time of day for traffic",
+    "arabicTranslation": "ساعة الذروة",
+    "example": "Trains are packed with passengers during the rush hour.",
+    "level": "intermediate"
+  },
+  {
+    "id": 291,
+    "word": "carpooling",
+    "pronunciation": "/ˈkɑːpuːlɪŋ/",
+    "topic": "Urban Life & Transport",
+    "definition": "Sharing a car journey with others to save money and reduce traffic",
+    "arabicTranslation": "مشاركة السيارة (التوصيل المشترك)",
+    "example": "Carpooling can cut both fuel costs and traffic jams.",
+    "level": "intermediate"
+  },
+  {
+    "id": 292,
+    "word": "metropolis",
+    "pronunciation": "/məˈtrɒpəlɪs/",
+    "topic": "Urban Life & Transport",
+    "definition": "A very large and important city",
+    "arabicTranslation": "مدينة كبرى (متروبوليس)",
+    "example": "The metropolis is home to more than twenty million people.",
+    "level": "advanced"
+  },
+  {
+    "id": 293,
+    "word": "high-rise",
+    "pronunciation": "/ˈhaɪ raɪz/",
+    "topic": "Urban Life & Transport",
+    "definition": "A tall building with many floors",
+    "arabicTranslation": "برج سكني، مبنى شاهق",
+    "example": "High-rise apartments offer a solution to housing shortages in dense cities.",
+    "level": "intermediate"
+  },
+  {
+    "id": 294,
+    "word": "slum",
+    "pronunciation": "/slʌm/",
+    "topic": "Urban Life & Transport",
+    "definition": "A crowded area of poor-quality housing",
+    "arabicTranslation": "حيّ فقير (عشوائيات)",
+    "example": "Millions of people live in slums without clean water or sanitation.",
+    "level": "intermediate"
+  },
+  {
+    "id": 295,
+    "word": "municipal",
+    "pronunciation": "/mjuːˈnɪsɪpəl/",
+    "topic": "Urban Life & Transport",
+    "definition": "Relating to a city or town government",
+    "arabicTranslation": "بلدي",
+    "example": "The municipal authorities are responsible for rubbish collection.",
+    "level": "advanced"
+  },
+  {
+    "id": 296,
+    "word": "zoning",
+    "pronunciation": "/ˈzəʊnɪŋ/",
+    "topic": "Urban Life & Transport",
+    "definition": "Dividing land into areas for specific uses",
+    "arabicTranslation": "تقسيم المناطق (التخطيط العمراني)",
+    "example": "Strict zoning laws prevent factories from being built near homes.",
+    "level": "advanced"
+  },
+  {
+    "id": 297,
+    "word": "mass transit",
+    "pronunciation": "/ˌmæs ˈtrænzɪt/",
+    "topic": "Urban Life & Transport",
+    "definition": "Public transport systems that carry large numbers of people",
+    "arabicTranslation": "النقل الجماعي",
+    "example": "Mass transit systems such as metros reduce traffic in crowded cities.",
+    "level": "advanced"
+  },
+  {
+    "id": 298,
+    "word": "urban planning",
+    "pronunciation": "/ˌɜːbən ˈplænɪŋ/",
+    "topic": "Urban Life & Transport",
+    "definition": "The design and organisation of cities",
+    "arabicTranslation": "التخطيط العمراني",
+    "example": "Good urban planning provides green spaces and efficient transport.",
+    "level": "intermediate"
+  },
+  {
+    "id": 299,
+    "word": "affordable housing",
+    "pronunciation": "/əˌfɔːdəbəl ˈhaʊzɪŋ/",
+    "topic": "Urban Life & Transport",
+    "definition": "Homes priced within reach of people on average incomes",
+    "arabicTranslation": "سكن بأسعار معقولة",
+    "example": "Cities must build more affordable housing for low-income workers.",
+    "level": "intermediate"
+  },
+  {
+    "id": 300,
+    "word": "rural exodus",
+    "pronunciation": "/ˌrʊərəl ˈeksədəs/",
+    "topic": "Urban Life & Transport",
+    "definition": "Mass movement of people from the countryside to cities",
+    "arabicTranslation": "النزوح من الريف إلى المدن",
+    "example": "Rural exodus has left many villages with only elderly residents.",
+    "level": "advanced"
+  },
+  {
+    "id": 301,
+    "word": "logistics",
+    "pronunciation": "/ləˈdʒɪstɪks/",
+    "topic": "Urban Life & Transport",
+    "definition": "The organisation of moving goods and supplies",
+    "arabicTranslation": "الخدمات اللوجستية",
+    "example": "Efficient logistics are vital for online shopping companies.",
+    "level": "advanced"
+  },
+  {
+    "id": 302,
+    "word": "tourism",
+    "pronunciation": "/ˈtʊərɪzəm/",
+    "topic": "Urban Life & Transport",
+    "definition": "The business of providing services for visitors",
+    "arabicTranslation": "السياحة",
+    "example": "Tourism is the main source of income for many island nations.",
+    "level": "intermediate"
+  },
+  {
+    "id": 303,
+    "word": "mass tourism",
+    "pronunciation": "/ˌmæs ˈtʊərɪzəm/",
+    "topic": "Urban Life & Transport",
+    "definition": "Large-scale tourism involving huge numbers of visitors",
+    "arabicTranslation": "السياحة الجماعية",
+    "example": "Mass tourism can damage fragile historic sites.",
+    "level": "advanced"
+  },
+  {
+    "id": 304,
+    "word": "accommodation",
+    "pronunciation": "/əˌkɒməˈdeɪʃən/",
+    "topic": "Urban Life & Transport",
+    "definition": "A place to stay, such as a hotel or flat",
+    "arabicTranslation": "إقامة، سكن",
+    "example": "Accommodation prices rise sharply during the tourist season.",
+    "level": "intermediate"
+  },
+  {
+    "id": 305,
+    "word": "hospitality",
+    "pronunciation": "/ˌhɒspɪˈtæləti/",
+    "topic": "Urban Life & Transport",
+    "definition": "The industry of hotels, restaurants and services for guests",
+    "arabicTranslation": "الضيافة",
+    "example": "The hospitality industry employs millions of people worldwide.",
+    "level": "intermediate"
+  },
+  {
+    "id": 306,
+    "word": "ecotourism",
+    "pronunciation": "/ˈiːkəʊˌtʊərɪzəm/",
+    "topic": "Urban Life & Transport",
+    "definition": "Tourism that protects the environment and benefits local people",
+    "arabicTranslation": "السياحة البيئية",
+    "example": "Ecotourism provides income while protecting natural habitats.",
+    "level": "advanced"
+  },
+  {
+    "id": 307,
+    "word": "itinerary",
+    "pronunciation": "/aɪˈtɪnərəri/",
+    "topic": "Urban Life & Transport",
+    "definition": "A planned route or schedule for a journey",
+    "arabicTranslation": "مسار الرحلة، برنامج السفر",
+    "example": "The itinerary includes visits to three historic cities.",
+    "level": "intermediate"
+  },
+  {
+    "id": 308,
+    "word": "heritage",
+    "pronunciation": "/ˈherɪtɪdʒ/",
+    "topic": "History & Culture",
+    "definition": "Traditions, buildings and values passed down from the past",
+    "arabicTranslation": "تراث",
+    "example": "Governments should protect their cultural heritage for future generations.",
+    "level": "intermediate"
+  },
+  {
+    "id": 309,
+    "word": "artefact",
+    "pronunciation": "/ˈɑːtɪfækt/",
+    "topic": "History & Culture",
+    "definition": "An object made by people in the past, of historical interest",
+    "arabicTranslation": "قطعة أثرية",
+    "example": "Museums display artefacts that are thousands of years old.",
+    "level": "advanced"
+  },
+  {
+    "id": 310,
+    "word": "civilisation",
+    "pronunciation": "/ˌsɪvəlaɪˈzeɪʃən/",
+    "topic": "History & Culture",
+    "definition": "An advanced human society with its own culture and government",
+    "arabicTranslation": "حضارة",
+    "example": "The ancient Egyptian civilisation developed along the Nile.",
+    "level": "intermediate"
+  },
+  {
+    "id": 311,
+    "word": "ancestor",
+    "pronunciation": "/ˈænsestə/",
+    "topic": "History & Culture",
+    "definition": "A person from whom one is descended",
+    "arabicTranslation": "سلف، جدّ أعلى",
+    "example": "Many festivals honour the memory of ancestors.",
+    "level": "intermediate"
+  },
+  {
+    "id": 312,
+    "word": "tradition",
+    "pronunciation": "/trəˈdɪʃən/",
+    "topic": "History & Culture",
+    "definition": "A custom or belief passed from generation to generation",
+    "arabicTranslation": "تقليد",
+    "example": "Family meals are an important tradition in many cultures.",
+    "level": "intermediate"
+  },
+  {
+    "id": 313,
+    "word": "archaeological",
+    "pronunciation": "/ˌɑːkiəˈlɒdʒɪkəl/",
+    "topic": "History & Culture",
+    "definition": "Relating to the study of the past through its physical remains",
+    "arabicTranslation": "أثري",
+    "example": "An archaeological survey revealed the remains of a Roman town.",
+    "level": "advanced"
+  },
+  {
+    "id": 314,
+    "word": "excavation",
+    "pronunciation": "/ˌekskəˈveɪʃən/",
+    "topic": "History & Culture",
+    "definition": "The digging up of an area to find historical remains",
+    "arabicTranslation": "تنقيب، حفريات",
+    "example": "The excavation uncovered tools used over four thousand years ago.",
+    "level": "advanced"
+  },
+  {
+    "id": 315,
+    "word": "dynasty",
+    "pronunciation": "/ˈdɪnəsti/",
+    "topic": "History & Culture",
+    "definition": "A series of rulers from the same family",
+    "arabicTranslation": "سلالة حاكمة",
+    "example": "The dynasty ruled the region for nearly three centuries.",
+    "level": "advanced"
+  },
+  {
+    "id": 316,
+    "word": "indigenous",
+    "pronunciation": "/ɪnˈdɪdʒɪnəs/",
+    "topic": "History & Culture",
+    "definition": "Originally living in or belonging to a particular place",
+    "arabicTranslation": "أصلي، من السكان الأصليين",
+    "example": "Indigenous communities hold valuable knowledge about local ecosystems.",
+    "level": "advanced"
+  },
+  {
+    "id": 317,
+    "word": "colonial",
+    "pronunciation": "/kəˈləʊniəl/",
+    "topic": "History & Culture",
+    "definition": "Relating to the control of one country by another",
+    "arabicTranslation": "استعماري",
+    "example": "Many cities still contain buildings from the colonial period.",
+    "level": "advanced"
+  },
+  {
+    "id": 318,
+    "word": "relic",
+    "pronunciation": "/ˈrelɪk/",
+    "topic": "History & Culture",
+    "definition": "An object or custom that survives from the past",
+    "arabicTranslation": "أثر، بقايا من الماضي",
+    "example": "The temple is a relic of an ancient religion.",
+    "level": "advanced"
+  },
+  {
+    "id": 319,
+    "word": "folklore",
+    "pronunciation": "/ˈfəʊklɔː/",
+    "topic": "History & Culture",
+    "definition": "Traditional stories, beliefs and customs of a community",
+    "arabicTranslation": "الفلكلور، التراث الشعبي",
+    "example": "Folklore often explains natural events through legends.",
+    "level": "advanced"
+  },
+  {
+    "id": 320,
+    "word": "customs",
+    "pronunciation": "/ˈkʌstəmz/",
+    "topic": "History & Culture",
+    "definition": "Traditional ways of behaving in a society",
+    "arabicTranslation": "عادات",
+    "example": "Visitors should learn local customs before travelling abroad.",
+    "level": "intermediate"
+  },
+  {
+    "id": 321,
+    "word": "ritual",
+    "pronunciation": "/ˈrɪtʃuəl/",
+    "topic": "History & Culture",
+    "definition": "A set of actions performed in a fixed way, often religious",
+    "arabicTranslation": "طقس، شعيرة",
+    "example": "The wedding ritual has remained unchanged for centuries.",
+    "level": "advanced"
+  },
+  {
+    "id": 322,
+    "word": "cultural identity",
+    "pronunciation": "/ˌkʌltʃərəl aɪˈdentəti/",
+    "topic": "History & Culture",
+    "definition": "The sense of belonging to a particular culture",
+    "arabicTranslation": "الهوية الثقافية",
+    "example": "Language is a key part of cultural identity.",
+    "level": "advanced"
+  },
+  {
+    "id": 323,
+    "word": "assimilation",
+    "pronunciation": "/əˌsɪməˈleɪʃən/",
+    "topic": "History & Culture",
+    "definition": "The process of fully adopting the culture of another group",
+    "arabicTranslation": "استيعاب، اندماج ثقافي",
+    "example": "Rapid assimilation may cause minority languages to disappear.",
+    "level": "advanced"
+  },
+  {
+    "id": 324,
+    "word": "ancient",
+    "pronunciation": "/ˈeɪnʃənt/",
+    "topic": "History & Culture",
+    "definition": "Belonging to the very distant past",
+    "arabicTranslation": "قديم، عريق",
+    "example": "Ancient irrigation systems are still used in some regions.",
+    "level": "intermediate"
+  },
+  {
+    "id": 325,
+    "word": "monument",
+    "pronunciation": "/ˈmɒnjumənt/",
+    "topic": "History & Culture",
+    "definition": "A statue or building that commemorates a person or event",
+    "arabicTranslation": "نصب تذكاري، معلم",
+    "example": "The monument attracts thousands of visitors every year.",
+    "level": "intermediate"
+  },
+  {
+    "id": 326,
+    "word": "empire",
+    "pronunciation": "/ˈempaɪə/",
+    "topic": "History & Culture",
+    "definition": "A group of countries ruled by a single authority",
+    "arabicTranslation": "إمبراطورية",
+    "example": "The empire expanded rapidly through trade and conquest.",
+    "level": "intermediate"
+  },
+  {
+    "id": 327,
+    "word": "revolution",
+    "pronunciation": "/ˌrevəˈluːʃən/",
+    "topic": "History & Culture",
+    "definition": "A sudden, major change, often in government or technology",
+    "arabicTranslation": "ثورة",
+    "example": "The Industrial Revolution transformed the way people lived and worked.",
+    "level": "intermediate"
+  },
+  {
+    "id": 328,
+    "word": "oral tradition",
+    "pronunciation": "/ˌɔːrəl trəˈdɪʃən/",
+    "topic": "History & Culture",
+    "definition": "Stories and knowledge passed on by speaking rather than writing",
+    "arabicTranslation": "التراث الشفهي",
+    "example": "Oral tradition preserved the community's history for generations.",
+    "level": "advanced"
+  },
+  {
+    "id": 329,
+    "word": "linguistic",
+    "pronunciation": "/lɪŋˈɡwɪstɪk/",
+    "topic": "History & Culture",
+    "definition": "Relating to language",
+    "arabicTranslation": "لغوي",
+    "example": "Linguistic diversity is declining as small languages disappear.",
+    "level": "advanced"
+  },
+  {
+    "id": 330,
+    "word": "dialect",
+    "pronunciation": "/ˈdaɪəlekt/",
+    "topic": "History & Culture",
+    "definition": "A regional form of a language with its own words and grammar",
+    "arabicTranslation": "لهجة",
+    "example": "Each region of the country has its own dialect.",
+    "level": "intermediate"
+  },
+  {
+    "id": 331,
+    "word": "multilingual",
+    "pronunciation": "/ˌmʌltiˈlɪŋɡwəl/",
+    "topic": "History & Culture",
+    "definition": "Able to speak or using several languages",
+    "arabicTranslation": "متعدد اللغات",
+    "example": "A multilingual workforce is an advantage for international companies.",
+    "level": "intermediate"
+  },
+  {
+    "id": 332,
+    "word": "manuscript",
+    "pronunciation": "/ˈmænjuskrɪpt/",
+    "topic": "History & Culture",
+    "definition": "A handwritten or typed document, especially an old one",
+    "arabicTranslation": "مخطوطة",
+    "example": "The library holds a rare medieval manuscript.",
+    "level": "advanced"
+  },
+  {
+    "id": 333,
+    "word": "antiquity",
+    "pronunciation": "/ænˈtɪkwəti/",
+    "topic": "History & Culture",
+    "definition": "The ancient past, especially before the Middle Ages",
+    "arabicTranslation": "العصور القديمة",
+    "example": "Scholars still study texts written in antiquity.",
+    "level": "advanced"
+  },
+  {
+    "id": 334,
+    "word": "legacy",
+    "pronunciation": "/ˈleɡəsi/",
+    "topic": "History & Culture",
+    "definition": "Something handed down from the past or from a predecessor",
+    "arabicTranslation": "إرث",
+    "example": "The scientist left a lasting legacy in modern medicine.",
+    "level": "intermediate"
+  },
+  {
+    "id": 335,
+    "word": "vernacular",
+    "pronunciation": "/vəˈnækjələ/",
+    "topic": "History & Culture",
+    "definition": "The everyday language spoken by ordinary people of a region",
+    "arabicTranslation": "اللغة العامية المحلية",
+    "example": "Literature written in the vernacular reached a wider audience.",
+    "level": "advanced"
+  }
+]

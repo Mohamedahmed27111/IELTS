@@ -99,6 +99,10 @@ class IELTSApp {
 
         this.currentTab = tabName;
         if (tabName === 'vocabulary') window.vocabularyModule.onActivate?.();
+        if (tabName === 'reading') {
+            window.readingModule.init();
+            window.readingModule.onActivate();
+        }
     }
 
     loadUserData() {

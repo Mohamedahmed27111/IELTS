@@ -151,7 +151,7 @@ class VocabularyModule {
         const word = this.words[this.index];
         view.innerHTML = `
             <div class="flash-focus">
-                <article class="focus-card brutal-card ${this.flipped ? 'flipped' : ''}" style="--card-turn:-.6deg">
+                <article class="focus-card ${this.flipped ? 'flipped' : ''}" style="--card-turn:-.6deg">
                     <div class="focus-card-face">
                         <div class="focus-card-meta"><span class="chip" style="--chip-color:${this.color(word.topic)}">${this.escape(word.topic)}</span><span class="tag">${this.escape(word.level)}</span></div>
                         <h2>${this.escape(word.word)}</h2><p class="ipa">${this.escape(word.pronunciation)}</p>
@@ -337,8 +337,18 @@ class VocabularyModule {
     escapeAttr(value) { return this.escape(value); }
     highlightExample(example, word) {
         const escaped = this.escape(example);
-        const pattern = new RegExp(`(${this.escape(word).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})`, 'ig');
-        return escaped.replace(pattern, '<mark>$1</mark>');
+        const text = String(example);
+        const target = String(word);
+        const escapeRegex = value => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const exactPattern = new RegExp(`\\b(${escapeRegex(target)})\\b`, 'ig');
+        if (exactPattern.test(text)) return escaped.replace(exactPattern, '<mark>$1</mark>');
+
+        for (let length = target.length - 1; length >= 5; length--) {
+            const stem = target.slice(0, length);
+            const variantPattern = new RegExp(`\\b(${escapeRegex(stem)}\\w*)\\b`, 'ig');
+            if (variantPattern.test(text)) return escaped.replace(variantPattern, '<mark>$1</mark>');
+        }
+        return escaped;
     }
 }
 

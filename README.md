@@ -1,58 +1,33 @@
-# IELTS Master
+# IELTS Studio
 
-A lightweight static web app for practicing IELTS vocabulary and reading skills.
+A light-only, static IELTS practice app built with HTML, CSS, and vanilla JavaScript. No build step or dependencies are required.
 
 ## Features
 
-- Vocabulary study cards with topic and level filters
-- Quiz mode for vocabulary practice
-- Reading passage selection and timed practice
-- Multiple question types: true/false, multiple choice, and short answer
-- Progress tracking with local storage
-- Achievement badges and score tracking
+- **Vocabulary:** Search the vocabulary deck, filter by the data's topics and level, browse flip cards, practice keyboard-controlled flashcards, and take four-option English-to-Arabic quizzes.
+- **Reading:** Explore the passage library, filter by topic and difficulty, practice with a countdown timer, highlight passage text, and review scored answers. Short answers are self-marked.
+- **Progress:** Track known words by topic, study streaks, completed passages, and best passage scores. Progress is stored locally in the browser.
+- **Responsive layout:** Desktop sidebar and split reading practice; mobile bottom navigation and passage/questions tabs.
 
-## Project Structure
+## Run locally
 
-- `index.html` — app layout and sections
-- `css/style.css` — styling
-- `js/app.js` — main app state and progress logic
-- `js/vocabulary.js` — vocabulary module
-- `js/reading.js` — reading practice module
-- `data/vocabulary.json` — vocabulary dataset
-- `data/reading.json` — reading passages and questions
-
-## Run Locally
-
-Because this is a static front-end project, you can open it directly in a browser or serve it locally.
-
-### Option 1: Open directly
-
-- Open `index.html` in your browser.
-
-### Option 2: Use a local web server
-
-From the project root, run:
+Serve the repository root over HTTP so the browser can fetch the JSON data:
 
 ```bash
 python -m http.server 8000
 ```
 
-Then open:
+Then open <http://localhost:8000>.
 
-```text
-http://localhost:8000
-```
+## Project structure
 
-## Notes
+- `index.html` — app shell and navigation
+- `css/style.css` — design tokens, responsive layout, and component styles
+- `js/app.js` — shared data loading, navigation, and progress persistence
+- `js/vocabulary.js` — vocabulary filters and study modes
+- `js/reading.js` — passage practice, timer, questions, and results
+- `js/progress.js` — progress dashboard
+- `data/vocabulary.json` — vocabulary records
+- `data/reading.json` — reading passages and questions
 
-- User progress is saved in the browser using `localStorage`.
-- This project does not require a backend or database.
-- Data is stored as JSON files in the `data/` folder.
-
-## Future Improvements
-
-- Add speaking and writing modules
-- Add more IELTS passages and question sets
-- Add export/import for progress data
-- Improve accessibility and mobile responsiveness
-- Add authentication for multi-device progress tracking
+Both JSON datasets are loaded together at app startup. Progress stays in this browser's `localStorage`; clearing browser storage or using another browser/device will not carry it over.

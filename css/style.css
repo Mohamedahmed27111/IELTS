@@ -86,7 +86,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .segmented { display: inline-flex; flex-wrap: wrap; gap: 8px; }
 .segmented button { padding: 8px 16px; }
 .segmented button[aria-pressed="true"], .filter-chip[aria-pressed="true"] { background: var(--marker); }
-.filter-chip { min-height: 38px; padding: 6px 12px; }
+.filter-chip { min-height: 44px; padding: 6px 12px; }
 .bento-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start; }
 .topic-chip-list { display: flex; flex-wrap: wrap; gap: 9px; }
 .empty-state { padding: 32px; border: 2px dashed var(--ink); border-radius: var(--radius); text-align: center; }
@@ -119,11 +119,10 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .known-toggle { min-height: 44px; margin-top: 10px; padding: 8px 12px; border: 2px solid var(--ink); border-radius: 8px; background: var(--correct); cursor: pointer; font-weight: 700; }
 .word-card.is-known { border-width: 4px; }
 .flash-focus { max-width: 720px; margin: 25px auto; }
-.focus-card { position: relative; min-height: 420px; padding: clamp(24px, 5vw, 54px); transform: rotate(var(--card-turn)); transition: transform 350ms ease, box-shadow 180ms ease; }
-.focus-card.flipped { transform: rotateY(180deg); }
-.focus-card-face { min-height: 300px; }
-.focus-card.flipped .focus-card-face:first-child { display: none; }
-.focus-card-answer { animation: appear 180ms ease both; }
+.focus-card { position: relative; min-height: 420px; padding: clamp(24px, 5vw, 54px); border: var(--border); border-radius: var(--radius); background: var(--paper); box-shadow: var(--hard-shadow); transform: rotate(var(--card-turn)) rotateY(0deg); transform-style: preserve-3d; transition: transform 350ms ease, box-shadow 180ms ease; }
+.focus-card.flipped { transform: rotate(var(--card-turn)) rotateY(180deg); }
+.focus-card-face { position: absolute; inset: clamp(24px, 5vw, 54px); min-height: 300px; backface-visibility: hidden; }
+.focus-card-answer { transform: rotateY(180deg); }
 .focus-card-meta { display: flex; justify-content: space-between; gap: 12px; }
 .focus-card h2 { margin: 55px 0 0; font-size: clamp(48px, 8vw, 82px); letter-spacing: -.08em; overflow-wrap: anywhere; line-height: .95; }
 .focus-card .ipa { font-size: 17px; }

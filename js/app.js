@@ -1,5 +1,20 @@
 // ===== APP.JS - Main Application Logic =====
 
+window.TOPIC_COLORS = Object.freeze({
+    'Education': '#FFD166',
+    'Technology': '#9EDFFF',
+    'Environment': '#8DE0A1',
+    'Health': '#FFAAA8',
+    'Society': '#E2B8FF',
+    'Economy': '#FFBE7D',
+    'Government & Law': '#B2C7FF',
+    'Media & Advertising': '#FFB5D9',
+    'Work & Careers': '#B8E8D0',
+    'Science & Research': '#9FE8E2',
+    'Urban Life & Transport': '#C5D97C',
+    'History & Culture': '#FFD6A0'
+});
+
 class IELTSApp {
     constructor() {
         this.currentTab = 'vocabulary';
@@ -24,6 +39,7 @@ class IELTSApp {
         this.updateUI();
         document.getElementById('vocabCount').textContent = this.vocabularyData.length;
         document.getElementById('passageCount').textContent = this.readingData.length;
+        window.vocabularyModule.init();
     }
 
     async loadData() {
@@ -82,6 +98,7 @@ class IELTSApp {
         });
 
         this.currentTab = tabName;
+        if (tabName === 'vocabulary') window.vocabularyModule.onActivate?.();
     }
 
     loadUserData() {
@@ -164,7 +181,7 @@ class IELTSApp {
     }
 
     markVocabularyLearned(wordId) {
-        if (!this.userData.vocabularyLearned.includes(wordId)) {
+        if (!this.userData.vocabularyLearned.some(id => String(id) === String(wordId))) {
             this.userData.vocabularyLearned.push(wordId);
             this.userData.streak = Math.max(this.userData.streak + 1, this.userData.streak);
             this.addPoints(10);

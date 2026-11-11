@@ -103,7 +103,16 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .vocab-mode-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
 .word-count, .keyboard-hint { font: 600 13px var(--mono-font); }
 .keyboard-hint { min-height: 20px; margin: 20px 0; color: #444; text-align: center; }
-.word-card { position: relative; min-height: 310px; padding: 20px; transform: rotate(var(--card-turn, 0deg)); }
+.word-card { position: relative; min-height: 310px; padding: 20px; perspective: 1000px; transform: rotate(var(--card-turn, 0deg)); }
+.word-card[role="button"], .focus-card[role="button"] { cursor: pointer; }
+.word-card-inner { position: relative; min-height: 270px; transform-style: preserve-3d; transition: transform 350ms ease; }
+.word-card.flipped { min-height: 410px; }
+.word-card.flipped .word-card-inner { min-height: 370px; transform: rotateY(180deg); }
+.word-card-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.word-card-back { transform: rotateY(180deg); }
+.card-flip-hint { margin: 13px 0 0; color: #555; font: 500 11px var(--mono-font); letter-spacing: .03em; }
+.word-card-back .card-flip-hint { margin-top: 8px; text-align: right; }
+.focus-card .card-flip-hint { margin-top: 25px; }
 .word-card:nth-child(4n + 2) { margin-top: 20px; }
 .word-card:nth-child(4n + 3) { margin-top: -6px; }
 .vocab-pagination { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; margin-top: 28px; padding: 14px; border: var(--border); border-radius: var(--radius); background: var(--paper); box-shadow: var(--hard-shadow); }
@@ -132,7 +141,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .flash-focus { max-width: 720px; margin: 25px auto; }
 .focus-card { position: relative; min-height: 420px; padding: clamp(24px, 5vw, 54px); border: var(--border); border-radius: var(--radius); background: var(--paper); box-shadow: var(--hard-shadow); transform: rotate(var(--card-turn)) rotateY(0deg); transform-style: preserve-3d; transition: transform 350ms ease, box-shadow 180ms ease; }
 .focus-card.flipped { transform: rotate(var(--card-turn)) rotateY(180deg); }
-.focus-card-face { position: absolute; inset: clamp(24px, 5vw, 54px); min-height: 300px; backface-visibility: hidden; }
+.focus-card-face { position: absolute; inset: clamp(24px, 5vw, 54px); min-height: 300px; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
 .focus-card-answer { transform: rotateY(180deg); }
 .focus-card-meta { display: flex; justify-content: space-between; gap: 12px; }
 .focus-card h2 { margin: 55px 0 0; font-size: clamp(48px, 8vw, 82px); letter-spacing: -.08em; overflow-wrap: anywhere; line-height: .95; }
@@ -319,4 +328,11 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 }
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+    .word-card { transform: none !important; }
+    .word-card-inner { transform: none !important; transition: none !important; }
+    .word-card .word-card-front, .word-card .word-card-back { transform: none; }
+    .word-card.flipped .word-card-front, .word-card:not(.flipped) .word-card-back { display: none; }
+    .focus-card, .focus-card.flipped { transform: none; transition: none !important; }
+    .focus-card:not(.flipped) .focus-card-answer, .focus-card.flipped .focus-card-front { display: none; }
+    .focus-card.flipped .focus-card-answer { transform: none; }
 }

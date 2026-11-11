@@ -9,6 +9,7 @@ class VocabularyModule {
         this.search = '';
         this.words = [];
         this.browsePage = 1;
+        this.flippedBrowseCards = new Set();
         this.index = 0;
         this.flipped = false;
         this.quiz = [];
@@ -105,6 +106,7 @@ class VocabularyModule {
 
     filterWords() {
         this.browsePage = 1;
+        this.flippedBrowseCards.clear();
         this.words = app.vocabularyData.filter(word =>
             (this.level === 'both' || word.level === this.level) &&
             (!this.topics.size || this.topics.has(word.topic)) &&
@@ -136,24 +138,31 @@ class VocabularyModule {
         const start = (this.browsePage - 1) * PAGE_SIZE;
         const pageWords = this.words.slice(start, start + PAGE_SIZE);
         const end = Math.min(start + pageWords.length, this.words.length);
-        view.innerHTML = `<div class="bento-grid vocab-grid" id="vocabBrowseGrid" tabindex="-1">${pageWords.map((word, index) => `
-            <article class="word-card brutal-card ${app.userData.vocabularyLearned.includes(word.id) ? 'is-known' : ''}" style="--card-turn:${index % 2 ? '1deg' : '-1deg'}">
-                <div class="word-card-front">
+        view.innerHTML = `<div class="bento-grid vocab-grid" id="vocabBrowseGrid" tabindex="-1">${pageWords.map((word, index) => {
+            const flipped = this.flippedBrowseCards.has(String(word.id));
+            const escapedWord = this.escapeAttr(word.word);
+            return `
+            <article class="word-card brutal-card ${flipped ? 'flipped' : ''} ${app.userData.vocabularyLearned.includes(word.id) ? 'is-known' : ''}" data-card-id="${this.escapeAttr(word.id)}" tabindex="0" role="button" aria-label="Flip card for '${escapedWord}'" aria-pressed="${flipped}" style="--card-turn:${index % 2 ? '1deg' : '-1deg'}">
+                <div class="word-card-inner">
+                <div class="word-card-face word-card-front" aria-hidden="${flipped}" ${flipped ? 'inert' : ''}>
                     <span class="chip" style="--chip-color:${this.color(word.topic)}">${this.escape(word.topic)}</span>
                     <span class="tag">${this.escape(word.level)}</span>
                     <h2>${this.escape(word.word)}</h2>
                     <p class="ipa">${this.escape(word.pronunciation)}</p>
                     <button class="icon-button speak-button" type="button" data-speak="${this.escapeAttr(word.id)}" aria-label="Hear ${this.escapeAttr(word.word)} pronounced">🔊</button>
-                    <button class="word-reveal" type="button" data-flip="${this.escapeAttr(word.id)}" aria-label="Reveal ${this.escapeAttr(word.word)} translation and definition">Flip card ↻</button>
+                    <p class="card-flip-hint">tap to flip</p>
                 </div>
-                <div class="word-card-back" hidden>
+                <div class="word-card-face word-card-back" aria-hidden="${!flipped}" ${flipped ? '' : 'inert'}>
                     <p class="eyebrow">MEANING</p><p>${this.escape(word.definition)}</p>
                     <p class="arabic" lang="ar" dir="rtl">${this.escape(word.arabicTranslation)}</p>
                     <p class="example">${this.highlightExample(word.example, word.word)}</p>
+                    <button class="icon-button speak-button" type="button" data-speak="${this.escapeAttr(word.id)}" aria-label="Hear ${this.escapeAttr(word.word)} pronounced">🔊</button>
                     <button class="known-toggle" type="button" data-known="${this.escapeAttr(word.id)}">${this.isKnown(word.id) ? '✓ Known' : 'Mark known'}</button>
+                    <p class="card-flip-hint">tap to flip back</p>
+                </div>
                 </div>
             </article>
-        `).join('')}</div>${pageCount > 1 ? this.renderPagination(pageCount, start + 1, end) : ''}`;
+        `}).join('')}</div>${pageCount > 1 ? this.renderPagination(pageCount, start + 1, end) : ''}`;
     }
 
     renderPagination(pageCount, firstWord, lastWord) {
@@ -193,6 +202,7 @@ class VocabularyModule {
         const pageCount = Math.ceil(this.words.length / PAGE_SIZE);
         if (!Number.isInteger(page) || page < 1 || page > pageCount || page === this.browsePage) return;
         this.browsePage = page;
+        this.flippedBrowseCards.clear();
         this.render();
         const grid = this.container.querySelector('#vocabBrowseGrid');
         grid?.focus({ preventScroll: true });
@@ -206,17 +216,19 @@ class VocabularyModule {
         const word = this.words[this.index];
         view.innerHTML = `
             <div class="flash-focus">
-                <article class="focus-card ${this.flipped ? 'flipped' : ''}" style="--card-turn:-.6deg">
-                    <div class="focus-card-face">
+                <article class="focus-card ${this.flipped ? 'flipped' : ''}" style="--card-turn:-.6deg" tabindex="0" role="button" aria-label="Flip card for '${this.escapeAttr(word.word)}'" aria-pressed="${this.flipped}" data-focus-card>
+                    <div class="focus-card-face focus-card-front" aria-hidden="${this.flipped}" ${this.flipped ? 'inert' : ''}>
                         <div class="focus-card-meta"><span class="chip" style="--chip-color:${this.color(word.topic)}">${this.escape(word.topic)}</span><span class="tag">${this.escape(word.level)}</span></div>
                         <h2>${this.escape(word.word)}</h2><p class="ipa">${this.escape(word.pronunciation)}</p>
                         <button class="icon-button speak-button" type="button" data-speak="${this.escapeAttr(word.id)}" aria-label="Hear ${this.escapeAttr(word.word)} pronounced">🔊</button>
-                        <button class="action-button" type="button" data-flip="${this.escapeAttr(word.id)}">Flip card ↻</button>
+                        <p class="card-flip-hint">tap to flip</p>
                     </div>
-                    <div class="focus-card-face focus-card-answer" ${this.flipped ? '' : 'hidden'}>
+                    <div class="focus-card-face focus-card-answer" aria-hidden="${!this.flipped}" ${this.flipped ? '' : 'inert'}>
                         <p class="eyebrow">DEFINITION</p><p class="focus-definition">${this.escape(word.definition)}</p>
                         <p class="arabic" lang="ar" dir="rtl">${this.escape(word.arabicTranslation)}</p>
                         <p class="example">${this.highlightExample(word.example, word.word)}</p>
+                        <button class="icon-button speak-button" type="button" data-speak="${this.escapeAttr(word.id)}" aria-label="Hear ${this.escapeAttr(word.word)} pronounced">🔊</button>
+                        <p class="card-flip-hint">tap to flip back</p>
                     </div>
                 </article>
                 <div class="flash-controls">
@@ -285,41 +297,34 @@ class VocabularyModule {
     }
 
     handleClick(event) {
-        const target = event.target.closest('button');
-        if (!target) return;
-        if (target.dataset.flip) {
-            const card = target.closest('.word-card, .focus-card');
-            if (card?.classList.contains('word-card')) {
-                const back = card.querySelector('.word-card-back');
-                const front = card.querySelector('.word-card-front');
-                back.hidden = !back.hidden;
-                front.hidden = !front.hidden;
-            } else {
-                this.flipped = !this.flipped;
+        const target = event.target.closest('button, a');
+        if (target) {
+            if (target.dataset.speak) this.speak(target.dataset.speak);
+            else if (target.dataset.known) {
+                this.markKnown(target.dataset.known, !this.isKnown(target.dataset.known));
+            } else if (target.dataset.flash) {
+                this.move(target.dataset.flash === 'next' ? 1 : -1);
+            } else if (target.dataset.know) {
+                this.markKnown(this.words[this.index].id, target.dataset.know === 'true');
+                this.move(1);
+            } else if (target.dataset.answer !== undefined) {
+                this.answerQuiz(Number(target.dataset.answer));
+            } else if (target.dataset.quiz === 'next') {
+                this.quizIndex++;
+                this.quizAnswered = false;
+                this.quizOptionsForCurrent = null;
                 this.render();
+            } else if (target.dataset.quiz === 'again') {
+                this.startQuiz();
+                this.render();
+            } else if (target.dataset.page) {
+                this.setBrowsePage(Number(target.dataset.page));
             }
-        } else if (target.dataset.speak) {
-            this.speak(target.dataset.speak);
-        } else if (target.dataset.known) {
-            this.markKnown(target.dataset.known, !this.isKnown(target.dataset.known));
-        } else if (target.dataset.flash) {
-            this.move(target.dataset.flash === 'next' ? 1 : -1);
-        } else if (target.dataset.know) {
-            this.markKnown(this.words[this.index].id, target.dataset.know === 'true');
-            this.move(1);
-        } else if (target.dataset.answer !== undefined) {
-            this.answerQuiz(Number(target.dataset.answer));
-        } else if (target.dataset.quiz === 'next') {
-            this.quizIndex++;
-            this.quizAnswered = false;
-            this.quizOptionsForCurrent = null;
-            this.render();
-        } else if (target.dataset.quiz === 'again') {
-            this.startQuiz();
-            this.render();
-        } else if (target.dataset.page) {
-            this.setBrowsePage(Number(target.dataset.page));
+            return;
         }
+
+        const card = event.target.closest('.word-card, .focus-card');
+        if (card) this.toggleCard(card);
     }
 
     answerQuiz(selectedIndex) {
@@ -336,35 +341,56 @@ class VocabularyModule {
     }
 
     move(offset) {
+        const restoreFocus = this.mode === 'flashcards' && Boolean(document.activeElement.closest('.focus-card'));
         const shuffle = this.container.querySelector('#shuffleWords')?.checked;
         if (shuffle && offset > 0) this.index = Math.floor(Math.random() * this.words.length);
         else this.index = (this.index + offset + this.words.length) % this.words.length;
         this.flipped = false;
         this.render();
+        if (restoreFocus) this.container.querySelector('.focus-card')?.focus({ preventScroll: true });
     }
 
     markKnown(id, known) {
         const word = app.vocabularyData.find(item => String(item.id) === String(id));
         if (!word) return;
+        const focusCard = document.activeElement.closest('.focus-card');
+        const browseCard = document.activeElement.closest('.word-card');
         if (known) app.markVocabularyLearned(word.id);
         else {
             app.userData.vocabularyLearned = app.userData.vocabularyLearned.filter(wordId => String(wordId) !== String(word.id));
             app.saveUserData();
         }
         this.render();
+        if (focusCard) this.container.querySelector('.focus-card')?.focus({ preventScroll: true });
+        else if (browseCard) {
+            [...this.container.querySelectorAll('.word-card')].find(card => card.dataset.cardId === browseCard.dataset.cardId)
+                ?.focus({ preventScroll: true });
+        }
         app.updateUI();
     }
 
     handleKeyboard(event) {
         if (!document.getElementById('vocabulary')?.classList.contains('active')) return;
+        const card = event.target.closest('.word-card, .focus-card');
+        if (card && event.target === card && (event.key === 'Enter' || event.code === 'Space')) {
+            event.preventDefault();
+            this.toggleCard(card);
+            return;
+        }
         if (event.target.matches('input, textarea, select, [contenteditable="true"]')) return;
+        const interactiveTarget = event.target.closest('button, a');
+        if (interactiveTarget && (event.key === 'Enter' || event.code === 'Space')) return;
         if (this.mode === 'quiz' && !this.quizAnswered && /^[1-4]$/.test(event.key)) {
             const option = this.container.querySelector(`[data-answer="${Number(event.key) - 1}"]`);
             if (option) this.answerQuiz(Number(event.key) - 1);
             return;
         }
         if (this.mode !== 'flashcards') return;
-        if (event.code === 'Space') { event.preventDefault(); this.flipped = !this.flipped; this.render(); }
+        if (event.code === 'Space') {
+            event.preventDefault();
+            const focusCard = this.container.querySelector('.focus-card');
+            if (focusCard) this.toggleCard(focusCard);
+        }
         else if (event.key === 'ArrowRight') this.move(1);
         else if (event.key === 'ArrowLeft') this.move(-1);
         else if (event.key.toLowerCase() === 'k') {
@@ -374,6 +400,28 @@ class VocabularyModule {
             this.markKnown(this.words[this.index].id, false);
             this.move(1);
         }
+    }
+
+    toggleCard(card) {
+        const flipped = !card.classList.contains('flipped');
+        this.setCardFlipState(card, flipped);
+        if (card.classList.contains('word-card')) {
+            this.flippedBrowseCards[flipped ? 'add' : 'delete'](card.dataset.cardId);
+        } else {
+            this.flipped = flipped;
+        }
+    }
+
+    setCardFlipState(card, flipped) {
+        card.classList.toggle('flipped', flipped);
+        card.setAttribute('aria-pressed', String(flipped));
+        const front = card.querySelector('.word-card-front, .focus-card-front');
+        const back = card.querySelector('.word-card-back, .focus-card-answer');
+        if (!front || !back) return;
+        front.setAttribute('aria-hidden', String(flipped));
+        front.inert = flipped;
+        back.setAttribute('aria-hidden', String(!flipped));
+        back.inert = !flipped;
     }
 
     speak(id) {

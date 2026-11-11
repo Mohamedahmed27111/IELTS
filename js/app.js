@@ -22,7 +22,8 @@ class IELTSApp {
         if (!this.vocabularyData.length || !this.readingData.length) return;
         this.setupEventListeners();
         this.updateUI();
-        window.vocabularyModule.init();
+        document.getElementById('vocabCount').textContent = this.vocabularyData.length;
+        document.getElementById('passageCount').textContent = this.readingData.length;
     }
 
     async loadData() {
@@ -59,13 +60,8 @@ class IELTSApp {
     setupEventListeners() {
         // Tab navigation
         document.querySelectorAll('.nav-tab').forEach(tab => {
-            tab.addEventListener('click', (e) => this.switchTab(e.target.closest('.nav-tab').dataset.tab));
+            tab.addEventListener('click', (e) => this.switchTab(e.currentTarget.dataset.tab));
         });
-
-        // Update total cards display
-        if (this.vocabularyData.length > 0) {
-            document.getElementById('totalCards').textContent = this.vocabularyData.length;
-        }
     }
 
     switchTab(tabName) {
@@ -75,32 +71,17 @@ class IELTSApp {
         });
 
         // Remove active from all tabs
-        document.querySelectorAll('.nav-tab').forEach(tab => {
-            tab.classList.remove('active');
-        });
-
         // Show selected section
         const section = document.getElementById(tabName);
-        if (section) {
-            section.classList.add('active');
-        }
-
-        // Mark selected tab as active
-        const activeTab = document.querySelector(`[data-tab="${tabName}"]`);
-        if (activeTab) {
-            activeTab.classList.add('active');
-        }
+        if (!section) return;
+        section.classList.add('active');
+        document.querySelectorAll('.nav-tab').forEach(tab => {
+            const active = tab.dataset.tab === tabName;
+            tab.classList.toggle('active', active);
+            tab.setAttribute('aria-current', active ? 'page' : 'false');
+        });
 
         this.currentTab = tabName;
-
-        // Initialize section-specific content
-        if (tabName === 'vocabulary') {
-            window.vocabularyModule.init();
-        } else if (tabName === 'reading') {
-            window.readingModule.init();
-        } else if (tabName === 'progress') {
-            this.updateProgressSection();
-        }
     }
 
     loadUserData() {
@@ -124,9 +105,11 @@ class IELTSApp {
 
     updateUI() {
         document.getElementById('streak').textContent = this.userData.streak;
-        document.getElementById('progress').textContent = Math.round(
-            (this.userData.vocabularyLearned.length / this.vocabularyData.length) * 100
-        ) || 0;
+        const progress = this.vocabularyData.length
+            ? Math.round((this.userData.vocabularyLearned.length / this.vocabularyData.length) * 100)
+            : 0;
+        document.getElementById('progress').textContent = progress;
+        document.getElementById('progressBar').style.width = `${progress}%`;
     }
 
     updateProgressSection() {

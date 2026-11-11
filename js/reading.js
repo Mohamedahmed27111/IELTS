@@ -11,6 +11,7 @@ class ReadingModule {
         this.timer = null;
         this.timeRemaining = 0;
         this.highlights = new Set();
+        this.mobilePane = 'passage';
     }
 
     init() {
@@ -90,6 +91,7 @@ class ReadingModule {
         this.selfMarks = {};
         this.submitted = false;
         this.highlights.clear();
+        this.mobilePane = 'passage';
         this.container.querySelector('#readingListView').hidden = true;
         this.container.querySelector('#readingResultsView').hidden = true;
         const practice = this.container.querySelector('#readingPracticeView');
@@ -126,7 +128,7 @@ class ReadingModule {
             </div>`;
         this.updateTimerDisplay();
         this.updateQuestionStates();
-        this.setMobilePane('passage');
+        this.setMobilePane(this.mobilePane);
         this.attachHighlightButton();
     }
 
@@ -352,6 +354,7 @@ class ReadingModule {
     }
 
     setMobilePane(pane) {
+        this.mobilePane = pane;
         this.container.querySelectorAll('[data-practice-pane]').forEach(element => element.classList.toggle('mobile-hidden', element.dataset.practicePane !== pane));
         this.container.querySelectorAll('[data-pane]').forEach(button => button.setAttribute('aria-selected', String(button.dataset.pane === pane)));
     }

@@ -1,3 +1,5 @@
+const PAGE_SIZE = 24;
+
 class VocabularyModule {
     constructor() {
         this.initialized = false;
@@ -6,6 +8,7 @@ class VocabularyModule {
         this.topics = new Set();
         this.search = '';
         this.words = [];
+        this.browsePage = 1;
         this.index = 0;
         this.flipped = false;
         this.quiz = [];
@@ -101,6 +104,7 @@ class VocabularyModule {
     }
 
     filterWords() {
+        this.browsePage = 1;
         this.words = app.vocabularyData.filter(word =>
             (this.level === 'both' || word.level === this.level) &&
             (!this.topics.size || this.topics.has(word.topic)) &&
@@ -127,7 +131,12 @@ class VocabularyModule {
     }
 
     renderBrowse(view) {
-        view.innerHTML = `<div class="bento-grid vocab-grid">${this.words.map((word, index) => `
+        const pageCount = Math.ceil(this.words.length / PAGE_SIZE);
+        this.browsePage = Math.min(this.browsePage, Math.max(1, pageCount));
+        const start = (this.browsePage - 1) * PAGE_SIZE;
+        const pageWords = this.words.slice(start, start + PAGE_SIZE);
+        const end = Math.min(start + pageWords.length, this.words.length);
+        view.innerHTML = `<div class="bento-grid vocab-grid" id="vocabBrowseGrid" tabindex="-1">${pageWords.map((word, index) => `
             <article class="word-card brutal-card ${app.userData.vocabularyLearned.includes(word.id) ? 'is-known' : ''}" style="--card-turn:${index % 2 ? '1deg' : '-1deg'}">
                 <div class="word-card-front">
                     <span class="chip" style="--chip-color:${this.color(word.topic)}">${this.escape(word.topic)}</span>
@@ -144,7 +153,53 @@ class VocabularyModule {
                     <button class="known-toggle" type="button" data-known="${this.escapeAttr(word.id)}">${this.isKnown(word.id) ? '✓ Known' : 'Mark known'}</button>
                 </div>
             </article>
-        `).join('')}</div>`;
+        `).join('')}</div>${pageCount > 1 ? this.renderPagination(pageCount, start + 1, end) : ''}`;
+    }
+
+    renderPagination(pageCount, firstWord, lastWord) {
+        const pageItems = this.paginationItems(pageCount);
+        const pageButtons = pageItems.map(item => item === 'ellipsis'
+            ? '<span class="pagination-ellipsis" aria-hidden="true">…</span>'
+            : `<button class="pagination-page" type="button" data-page="${item}" aria-label="Page ${item}"${item === this.browsePage ? ' aria-current="page"' : ''}>${item}</button>`
+        ).join('');
+        return `
+            <nav class="vocab-pagination" aria-label="Vocabulary pages">
+                <button class="pagination-prev" type="button" data-page="${this.browsePage - 1}" ${this.browsePage === 1 ? 'disabled' : ''}>Prev</button>
+                <span class="pagination-pages">${pageButtons}</span>
+                <button class="pagination-next" type="button" data-page="${this.browsePage + 1}" ${this.browsePage === pageCount ? 'disabled' : ''}>Next</button>
+                <span class="pagination-desktop-label" aria-live="polite">Showing ${firstWord}–${lastWord} of ${this.words.length} words</span>
+                <span class="pagination-mobile-label" aria-live="polite">Page ${this.browsePage} of ${pageCount}</span>
+            </nav>`;
+    }
+
+    paginationItems(pageCount) {
+        if (pageCount <= 7) return Array.from({ length: pageCount }, (_, index) => index + 1);
+        const pages = new Set([1, pageCount]);
+        for (let page = Math.max(2, this.browsePage - 2); page <= Math.min(pageCount - 1, this.browsePage + 2); page++) {
+            pages.add(page);
+        }
+        const items = [];
+        let previous = 0;
+        [...pages].sort((a, b) => a - b).forEach(page => {
+            if (page - previous === 2) items.push(previous + 1);
+            else if (page - previous > 2) items.push('ellipsis');
+            items.push(page);
+            previous = page;
+        });
+        return items;
+    }
+
+    setBrowsePage(page) {
+        const pageCount = Math.ceil(this.words.length / PAGE_SIZE);
+        if (!Number.isInteger(page) || page < 1 || page > pageCount || page === this.browsePage) return;
+        this.browsePage = page;
+        this.render();
+        const grid = this.container.querySelector('#vocabBrowseGrid');
+        grid?.focus({ preventScroll: true });
+        grid?.scrollIntoView({
+            behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+            block: 'start'
+        });
     }
 
     renderFlashcard(view) {
@@ -262,6 +317,8 @@ class VocabularyModule {
         } else if (target.dataset.quiz === 'again') {
             this.startQuiz();
             this.render();
+        } else if (target.dataset.page) {
+            this.setBrowsePage(Number(target.dataset.page));
         }
     }
 

@@ -30,6 +30,7 @@ class VocabularyModule {
         this.spellingAnswered = false;
         this.spellingCorrect = false;
         this.spellingTyped = '';
+        this.copyResetTimers = new WeakMap();
     }
 
     init() {
@@ -69,6 +70,7 @@ class VocabularyModule {
                 <p class="word-count" id="filteredCount" aria-live="polite"></p>
             </div>
             <div id="vocabView"></div>
+            <p id="copyAnnouncement" class="sr-only" aria-live="polite" aria-atomic="true"></p>
             <p class="keyboard-hint" id="vocabKeyboardHint"></p>
         `;
         const topics = [...new Set(app.vocabularyData.map(item => item.topic))];
@@ -170,7 +172,9 @@ class VocabularyModule {
         else this.renderQuiz(view);
         this.container.querySelector('#vocabKeyboardHint').textContent =
             this.mode === 'flashcards' ? 'SPACE flip · ←/→ move · K know it · L still learning' :
-            this.mode === 'quiz' && this.quizType === 'choose' && this.quiz.length ? 'Press 1–4 to choose an answer' : '';
+            this.mode === 'quiz' && this.quizType === 'choose' && this.words.length >= 4 &&
+            this.quiz.length && this.quizIndex < this.quiz.length && !this.quizAnswered
+                ? 'Press 1–4 to choose an answer' : '';
     }
 
     renderBrowse(view) {
@@ -190,14 +194,20 @@ class VocabularyModule {
                     <span class="tag">${this.escape(word.level)}</span>
                     <h2>${this.escape(word.word)}</h2>
                     <p class="ipa">${this.escape(word.pronunciation)}</p>
-                    <button class="icon-button speak-button" type="button" data-speak="${this.escapeAttr(word.id)}" aria-label="Hear ${this.escapeAttr(word.word)} pronounced">🔊</button>
+                    <div class="card-actions">
+                        <button class="icon-button speak-button" type="button" data-speak="${this.escapeAttr(word.id)}" aria-label="Hear ${this.escapeAttr(word.word)} pronounced">🔊</button>
+                        ${this.copyButton(word.word)}
+                    </div>
                     <p class="card-flip-hint">tap to flip</p>
                 </div>
                 <div class="word-card-face word-card-back" aria-hidden="${!flipped}" ${flipped ? '' : 'inert'}>
                     <p class="eyebrow">MEANING</p><p>${this.escape(word.definition)}</p>
                     <p class="arabic" lang="ar" dir="rtl">${this.escape(word.arabicTranslation)}</p>
                     <p class="example">${this.highlightExample(word.example, word.word)}</p>
-                    <button class="icon-button speak-button" type="button" data-speak="${this.escapeAttr(word.id)}" aria-label="Hear ${this.escapeAttr(word.word)} pronounced">🔊</button>
+                    <div class="card-actions">
+                        <button class="icon-button speak-button" type="button" data-speak="${this.escapeAttr(word.id)}" aria-label="Hear ${this.escapeAttr(word.word)} pronounced">🔊</button>
+                        ${this.copyButton(word.word)}
+                    </div>
                     <button class="known-toggle" type="button" data-known="${this.escapeAttr(word.id)}">${this.isKnown(word.id) ? '✓ Known' : 'Mark known'}</button>
                     <p class="card-flip-hint">tap to flip back</p>
                 </div>
@@ -261,14 +271,20 @@ class VocabularyModule {
                     <div class="focus-card-face focus-card-front" aria-hidden="${this.flipped}" ${this.flipped ? 'inert' : ''}>
                         <div class="focus-card-meta"><span class="chip" style="--chip-color:${this.color(word.topic)}">${this.escape(word.topic)}</span><span class="tag">${this.escape(word.level)}</span></div>
                         <h2>${this.escape(word.word)}</h2><p class="ipa">${this.escape(word.pronunciation)}</p>
-                        <button class="icon-button speak-button" type="button" data-speak="${this.escapeAttr(word.id)}" aria-label="Hear ${this.escapeAttr(word.word)} pronounced">🔊</button>
+                        <div class="card-actions">
+                            <button class="icon-button speak-button" type="button" data-speak="${this.escapeAttr(word.id)}" aria-label="Hear ${this.escapeAttr(word.word)} pronounced">🔊</button>
+                            ${this.copyButton(word.word)}
+                        </div>
                         <p class="card-flip-hint">tap to flip</p>
                     </div>
                     <div class="focus-card-face focus-card-answer" aria-hidden="${!this.flipped}" ${this.flipped ? '' : 'inert'}>
                         <p class="eyebrow">DEFINITION</p><p class="focus-definition">${this.escape(word.definition)}</p>
                         <p class="arabic" lang="ar" dir="rtl">${this.escape(word.arabicTranslation)}</p>
                         <p class="example">${this.highlightExample(word.example, word.word)}</p>
-                        <button class="icon-button speak-button" type="button" data-speak="${this.escapeAttr(word.id)}" aria-label="Hear ${this.escapeAttr(word.word)} pronounced">🔊</button>
+                        <div class="card-actions">
+                            <button class="icon-button speak-button" type="button" data-speak="${this.escapeAttr(word.id)}" aria-label="Hear ${this.escapeAttr(word.word)} pronounced">🔊</button>
+                            ${this.copyButton(word.word)}
+                        </div>
                         <p class="card-flip-hint">tap to flip back</p>
                     </div>
                 </article>
@@ -323,13 +339,14 @@ class VocabularyModule {
                     <button type="button" data-quiz-type="spell" aria-pressed="${this.quizType === 'spell'}">Spell it</button>
                 </div>
                 <p class="quiz-scope" aria-live="polite">${this.escape(scope)}</p>
+                ${this.words.length < 4 ? `<p class="notice quiz-availability" role="status">Choose meaning is disabled: it needs at least 4 words; this filtered pool has ${this.words.length}.</p>` : ''}
             </div>`;
         if (this.quizType === 'spell') {
             this.renderSpellingQuiz(view, tabs);
             return;
         }
         if (this.words.length < 4) {
-            view.innerHTML = `${tabs}<div class="empty-state"><h2>Choose meaning needs at least 4 words.</h2><p>This filtered pool has ${this.words.length}. Adjust your filters or choose Spell it.</p></div>`;
+            view.innerHTML = `${tabs}<div class="empty-state"><h2>Choose meaning is unavailable.</h2><p>Adjust your filters or continue with Spell it.</p></div>`;
             return;
         }
         if (!this.quiz.length) {
@@ -460,7 +477,10 @@ class VocabularyModule {
              </div>`;
         return `<div class="spelling-feedback" aria-live="polite" role="status">
             ${result}
-            <div class="spelling-answer-detail"><p class="ipa">${this.escape(word.pronunciation)}</p><button class="icon-button speak-button" type="button" data-speak="${this.escapeAttr(word.id)}" aria-label="Hear ${this.escapeAttr(word.word)} pronounced">🔊</button></div>
+            <div class="spelling-answer-detail"><p class="ipa">${this.escape(word.pronunciation)}</p>
+                <button class="icon-button speak-button" type="button" data-speak="${this.escapeAttr(word.id)}" aria-label="Hear ${this.escapeAttr(word.word)} pronounced">🔊</button>
+                ${this.copyButton(word.word)}
+            </div>
             ${correct ? '' : `<p class="example">${this.highlightExample(word.example, word.word)}</p>`}
         </div>`;
     }
@@ -551,6 +571,7 @@ class VocabularyModule {
         const target = event.target.closest('button, a');
         if (target) {
             if (target.dataset.speak) this.speak(target.dataset.speak);
+            else if (target.dataset.copyWord !== undefined) this.copyWord(target, target.dataset.copyWord);
             else if (target.dataset.quizType === 'spell') {
                 this.startQuiz('spell');
                 this.render();
@@ -674,6 +695,7 @@ class VocabularyModule {
 
         if (event.target.matches('input, textarea, select, [contenteditable="true"]')) return;
         const interactiveTarget = event.target.closest('button, a');
+        if (interactiveTarget?.matches('[data-copy-word]')) return;
         if (interactiveTarget && (event.key === 'Enter' || event.code === 'Space')) return;
         if (this.mode === 'quiz' && !this.quizAnswered && /^[1-4]$/.test(event.key)) {
             const option = this.container.querySelector(`[data-answer="${Number(event.key) - 1}"]`);
@@ -738,6 +760,78 @@ class VocabularyModule {
         utterance.lang = 'en-GB';
         utterance.rate = .85;
         window.speechSynthesis.speak(utterance);
+    }
+
+    copyButton(word) {
+        const label = `Copy '${word}'`;
+        return `<button class="icon-button copy-button" type="button" data-copy-word="${this.escapeAttr(word)}" aria-label="${this.escapeAttr(label)}">📋</button>`;
+    }
+
+    async copyWord(button, word) {
+        try {
+            if (navigator.clipboard?.writeText) {
+                try {
+                    await navigator.clipboard.writeText(word);
+                } catch (clipboardError) {
+                    try {
+                        this.copyTextFallback(word);
+                    } catch (fallbackError) {
+                        console.error('Unable to copy vocabulary word:', { clipboardError, fallbackError });
+                        this.announceCopy('Copy failed. Please copy the word manually.');
+                        return;
+                    }
+                }
+            } else {
+                this.copyTextFallback(word);
+            }
+        } catch (error) {
+            console.error('Unable to copy vocabulary word:', error);
+            this.announceCopy('Copy failed. Please copy the word manually.');
+            return;
+        }
+
+        const announcement = this.container.querySelector('#copyAnnouncement');
+        if (announcement) {
+            announcement.textContent = '';
+            window.requestAnimationFrame(() => { announcement.textContent = `Copied ${word}`; });
+        }
+        const previousTimer = this.copyResetTimers.get(button);
+        if (previousTimer) window.clearTimeout(previousTimer);
+        button.textContent = 'Copied ✓';
+        button.setAttribute('aria-label', 'Copied ✓');
+        this.copyResetTimers.set(button, window.setTimeout(() => {
+            if (!button.isConnected) return;
+            button.textContent = '📋';
+            button.setAttribute('aria-label', `Copy '${word}'`);
+        }, 1500));
+    }
+
+    copyTextFallback(text) {
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.setAttribute('readonly', '');
+        textarea.setAttribute('aria-hidden', 'true');
+        textarea.tabIndex = -1;
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        const activeElement = document.activeElement;
+        let copied;
+        try {
+            textarea.select();
+            copied = document.execCommand('copy');
+        } finally {
+            textarea.remove();
+            if (activeElement?.isConnected) activeElement.focus({ preventScroll: true });
+        }
+        if (!copied) throw new Error('The browser refused to copy the selected word.');
+    }
+
+    announceCopy(message) {
+        const announcement = this.container.querySelector('#copyAnnouncement');
+        if (!announcement) return;
+        announcement.textContent = '';
+        window.requestAnimationFrame(() => { announcement.textContent = message; });
     }
 
     color(topic) { return window.TOPIC_COLORS[topic] || '#FFFFFF'; }

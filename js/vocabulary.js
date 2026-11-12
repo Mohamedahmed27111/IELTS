@@ -19,6 +19,17 @@ class VocabularyModule {
         this.quizAnswered = false;
         this.quizOptionsForCurrent = null;
         this.quizCorrect = false;
+        this.quizType = 'choose';
+        this.quizStarted = false;
+        this.searchFilterEditConfirmed = false;
+        this.spellingQuiz = [];
+        this.spellingIndex = 0;
+        this.spellingScore = 0;
+        this.spellingMissed = [];
+        this.spellingHintsUsed = 0;
+        this.spellingAnswered = false;
+        this.spellingCorrect = false;
+        this.spellingTyped = '';
     }
 
     init() {
@@ -71,6 +82,7 @@ class VocabularyModule {
             button.setAttribute('aria-pressed', 'false');
             button.style.setProperty('--chip-color', window.TOPIC_COLORS[topic]);
             button.addEventListener('click', () => {
+                if (!this.confirmQuizFilterChange()) return;
                 if (this.topics.has(topic)) this.topics.delete(topic);
                 else this.topics.add(topic);
                 button.setAttribute('aria-pressed', String(this.topics.has(topic)));
@@ -83,11 +95,24 @@ class VocabularyModule {
 
     bindEvents() {
         this.container.querySelector('#vocabSearch').addEventListener('input', event => {
-            this.search = event.target.value.trim().toLocaleLowerCase();
+            const value = event.target.value.trim().toLocaleLowerCase();
+            if (value === this.search) return;
+            if (this.mode === 'quiz' && this.isQuizInProgress() && !this.searchFilterEditConfirmed) {
+                if (!window.confirm('Changing filters will start a fresh quiz. Continue?')) {
+                    event.target.value = this.search;
+                    return;
+                }
+                this.searchFilterEditConfirmed = true;
+            }
+            this.search = value;
             this.filterWords();
             this.render();
         });
+        this.container.querySelector('#vocabSearch').addEventListener('change', () => {
+            this.searchFilterEditConfirmed = false;
+        });
         this.container.querySelectorAll('[data-level]').forEach(button => button.addEventListener('click', () => {
+            if (button.dataset.level === this.level || !this.confirmQuizFilterChange()) return;
             this.level = button.dataset.level;
             this.container.querySelectorAll('[data-level]').forEach(option => option.setAttribute('aria-pressed', String(option === button)));
             this.filterWords();
@@ -96,12 +121,27 @@ class VocabularyModule {
         this.container.querySelectorAll('[data-mode]').forEach(button => button.addEventListener('click', () => {
             const nextMode = button.dataset.mode;
             if (nextMode === 'quiz' && this.mode !== 'quiz') this.startQuiz();
-            else this.mode = nextMode;
+            else if (nextMode !== 'quiz') this.mode = nextMode;
             this.container.querySelectorAll('[data-mode]').forEach(option => option.setAttribute('aria-pressed', String(option.dataset.mode === this.mode)));
             this.render();
         }));
         this.container.addEventListener('click', event => this.handleClick(event));
+        this.container.addEventListener('submit', event => {
+            if (!event.target.matches('.spelling-form')) return;
+            event.preventDefault();
+            this.checkSpelling();
+        });
         document.addEventListener('keydown', event => this.handleKeyboard(event));
+    }
+
+    confirmQuizFilterChange() {
+        return this.mode !== 'quiz' || !this.isQuizInProgress() || window.confirm('Changing filters will start a fresh quiz. Continue?');
+    }
+
+    isQuizInProgress() {
+        return this.quizType === 'spell'
+            ? this.spellingIndex < this.spellingQuiz.length
+            : this.quizIndex < this.quiz.length;
     }
 
     filterWords() {
@@ -115,11 +155,12 @@ class VocabularyModule {
         this.index = Math.min(this.index, Math.max(0, this.words.length - 1));
         this.container.querySelector('#filteredCount').textContent = `${this.words.length} ${this.words.length === 1 ? 'word' : 'words'}`;
         document.getElementById('vocabCount').textContent = app.vocabularyData.length;
+        if (this.mode === 'quiz' && this.quizStarted) this.startQuiz(this.quizType);
     }
 
     render() {
         const view = this.container.querySelector('#vocabView');
-        if (!this.words.length) {
+        if (!this.words.length && this.mode !== 'quiz') {
             view.innerHTML = '<div class="empty-state"><h2>No words match those filters.</h2><p>Try clearing a topic or changing your search.</p></div>';
             this.container.querySelector('#vocabKeyboardHint').textContent = '';
             return;
@@ -129,7 +170,7 @@ class VocabularyModule {
         else this.renderQuiz(view);
         this.container.querySelector('#vocabKeyboardHint').textContent =
             this.mode === 'flashcards' ? 'SPACE flip · ←/→ move · K know it · L still learning' :
-            this.mode === 'quiz' && this.quiz.length ? 'Press 1–4 to choose an answer' : '';
+            this.mode === 'quiz' && this.quizType === 'choose' && this.quiz.length ? 'Press 1–4 to choose an answer' : '';
     }
 
     renderBrowse(view) {
@@ -244,9 +285,22 @@ class VocabularyModule {
             </div>`;
     }
 
-    startQuiz() {
+    startQuizType(type, selectedWords = this.words) {
         this.mode = 'quiz';
-        const pool = [...this.words].sort(() => Math.random() - .5);
+        this.quizType = type;
+        const pool = this.shuffle([...selectedWords]);
+        this.quizStarted = true;
+        if (type === 'spell') {
+            this.spellingQuiz = pool.slice(0, Math.min(10, pool.length));
+            this.spellingIndex = 0;
+            this.spellingScore = 0;
+            this.spellingMissed = [];
+            this.spellingHintsUsed = 0;
+            this.spellingAnswered = false;
+            this.spellingCorrect = false;
+            this.spellingTyped = '';
+            return;
+        }
         this.quiz = pool.slice(0, Math.min(10, pool.length));
         this.quizIndex = 0;
         this.quizScore = 0;
@@ -256,13 +310,35 @@ class VocabularyModule {
         this.quizCorrect = false;
     }
 
+    startQuiz(type = this.quizType, selectedWords = this.words) {
+        this.startQuizType(type, selectedWords);
+    }
+
     renderQuiz(view) {
+        const scope = this.quizScope();
+        const tabs = `
+            <div class="quiz-mode-control">
+                <div class="segmented" role="group" aria-label="Quiz type">
+                    <button type="button" data-quiz-type="choose" aria-pressed="${this.quizType === 'choose'}" ${this.words.length < 4 ? 'disabled' : ''}>Choose meaning</button>
+                    <button type="button" data-quiz-type="spell" aria-pressed="${this.quizType === 'spell'}">Spell it</button>
+                </div>
+                <p class="quiz-scope" aria-live="polite">${this.escape(scope)}</p>
+            </div>`;
+        if (this.quizType === 'spell') {
+            this.renderSpellingQuiz(view, tabs);
+            return;
+        }
+        if (this.words.length < 4) {
+            view.innerHTML = `${tabs}<div class="empty-state"><h2>Choose meaning needs at least 4 words.</h2><p>This filtered pool has ${this.words.length}. Adjust your filters or choose Spell it.</p></div>`;
+            return;
+        }
         if (!this.quiz.length) {
-            view.innerHTML = '<div class="empty-state"><h2>No words to quiz yet.</h2><p>Adjust your filters and try again.</p></div>';
+            view.innerHTML = `${tabs}<div class="empty-state"><h2>${this.words.length < 4 ? 'Choose meaning needs at least 4 words.' : 'No words to quiz yet.'}</h2><p>Adjust your filters and try again, or choose Spell it.</p></div>`;
             return;
         }
         if (this.quizIndex >= this.quiz.length) {
             view.innerHTML = `
+                ${tabs}
                 <section class="quiz-result brutal-card">
                     <span class="stamp">${this.quizScore === this.quiz.length ? 'Perfect!' : 'Quiz complete'}</span>
                     <h2>${this.quizScore} / ${this.quiz.length}</h2><p>Correct answers</p>
@@ -275,6 +351,7 @@ class VocabularyModule {
         if (!this.quizOptionsForCurrent) this.quizOptionsForCurrent = this.quizOptions(word);
         const answers = this.quizOptionsForCurrent;
         view.innerHTML = `
+            ${tabs}
             <section class="quiz-card brutal-card">
                 <div class="quiz-topline"><span class="eyebrow">ARABIC MEANING</span><span class="mono-counter">${this.quizIndex + 1} / ${this.quiz.length}</span></div>
                 <h2>${this.escape(word.word)}</h2><p class="ipa">${this.escape(word.pronunciation)}</p>
@@ -285,8 +362,8 @@ class VocabularyModule {
     }
 
     quizOptions(word) {
-        const sameTopic = app.vocabularyData.filter(item => item.topic === word.topic && item.id !== word.id && item.arabicTranslation !== word.arabicTranslation);
-        const any = app.vocabularyData.filter(item => item.id !== word.id && item.arabicTranslation !== word.arabicTranslation);
+        const sameTopic = this.words.filter(item => item.topic === word.topic && item.id !== word.id && item.arabicTranslation !== word.arabicTranslation);
+        const any = this.words.filter(item => item.id !== word.id && item.arabicTranslation !== word.arabicTranslation);
         const distractors = [...sameTopic.sort(() => Math.random() - .5), ...any.sort(() => Math.random() - .5)];
         const unique = [];
         for (const option of distractors) {
@@ -296,10 +373,217 @@ class VocabularyModule {
         return [word, ...unique].sort(() => Math.random() - .5);
     }
 
+    quizScope() {
+        const topics = [...this.topics];
+        const parts = [
+            topics.length ? topics.join(', ') : 'All topics',
+            this.level === 'both' ? '' : this.level,
+            this.search ? `Search: ${this.search}` : ''
+        ].filter(Boolean);
+        return `Quiz scope: ${parts.join(' · ')} · ${this.words.length} ${this.words.length === 1 ? 'word' : 'words'}`;
+    }
+
+    renderSpellingQuiz(view, tabs) {
+        const questions = this.spellingQuiz;
+        if (!questions.length) {
+            view.innerHTML = `${tabs}<div class="empty-state"><h2>No words to spell yet.</h2><p>Adjust your filters and try again.</p></div>`;
+            return;
+        }
+        if (this.spellingIndex >= questions.length) {
+            view.innerHTML = `
+                ${tabs}
+                <section class="quiz-result spelling-result brutal-card">
+                    <span class="stamp">${this.spellingScore === questions.length ? 'Perfect!' : 'Quiz complete'}</span>
+                    <h2>${this.spellingScore} / ${questions.length}</h2><p>Correct spellings</p>
+                    ${this.spellingMissed.length ? `<h3>Words to revisit</h3><ul>${this.spellingMissed.map(item => `<li><strong>${this.escape(item.word.word)}</strong> — you typed <code>${this.escape(item.typed || '(skipped)')}</code>; ${item.hintsUsed} hint${item.hintsUsed === 1 ? '' : 's'} used</li>`).join('')}</ul><button class="action-button" type="button" data-spelling="retry">Retry missed words only</button>` : '<p>All clear. You spelled every word correctly.</p>'}
+                    <button class="action-button primary" type="button" data-spelling="new">New quiz</button>
+                </section>`;
+            return;
+        }
+        const word = questions[this.spellingIndex];
+        const isAnswered = this.spellingAnswered;
+        const feedback = isAnswered ? this.renderSpellingFeedback(word) : '';
+        view.innerHTML = `
+            ${tabs}
+            <section class="quiz-card spelling-card brutal-card">
+                <div class="quiz-topline"><span class="eyebrow">SPELL THE WORD</span><span class="mono-counter">${this.spellingIndex + 1} / ${questions.length} · Score ${this.spellingScore}</span></div>
+                <div class="spelling-definition-card">
+                    <div class="spelling-word-meta"><span class="chip" style="--chip-color:${this.color(word.topic)}">${this.escape(word.topic)}</span><span class="tag">${this.escape(word.level)}</span></div>
+                    <p>${this.escape(this.maskDefinition(word.definition, word.word))}</p>
+                </div>
+                ${!isAnswered ? `<div class="spelling-hints">
+                    <button class="hint-button" type="button" data-spelling="hint-pattern" ${this.spellingHintsUsed >= 1 ? 'disabled' : ''}>Hint 1 · Letter pattern</button>
+                    <button class="hint-button" type="button" data-spelling="hint-arabic" ${this.spellingHintsUsed >= 2 ? 'disabled' : ''}>Hint 2 · Arabic</button>
+                </div>
+                <div id="spellingHint" class="spelling-hint-content" aria-live="polite">${this.renderSpellingHints(word)}</div>
+                <form class="spelling-form">
+                    <label class="spelling-input-label" for="spellingAnswer">Type the word</label>
+                    <input class="field spelling-input" id="spellingAnswer" name="spellingAnswer" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" autofocus>
+                    <button class="action-button primary" type="submit">Check</button>
+                    <button class="action-button spelling-skip" type="button" data-spelling="skip">Show answer / Skip</button>
+                </form>` : feedback}
+                ${isAnswered ? '<button class="action-button primary spelling-next" type="button" data-spelling="next">Next</button>' : ''}
+            </section>`;
+        if (!isAnswered) {
+            const input = view.querySelector('#spellingAnswer');
+            input?.focus({ preventScroll: true });
+            input?.scrollIntoView({
+                behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+                block: 'center'
+            });
+        }
+    }
+
+    renderSpellingHints(word) {
+        const parts = [];
+        if (this.spellingHintsUsed >= 1) {
+            const pattern = word.word.split(/([ -])/).map(part => part === ' '
+                ? '   '
+                : part === '-' ? ' - ' : [...part].map((character, index) => index === 0 ? this.escape(character) : '_').join(' ')
+            ).join('');
+            const count = word.word.replace(/[^a-z]/gi, '').length;
+            parts.push(`<p class="letter-pattern"><span>${pattern}</span> <small>(${count} letters)</small></p>`);
+        }
+        if (this.spellingHintsUsed >= 2) {
+            parts.push(`<p class="arabic spelling-arabic-hint" lang="ar" dir="rtl">${this.escape(word.arabicTranslation)}</p>`);
+        }
+        return parts.join('');
+    }
+
+    renderSpellingFeedback(word) {
+        const correct = this.spellingCorrect;
+        const result = correct ? '<span class="stamp spelling-stamp correct-stamp">Correct</span>' :
+            `<span class="stamp spelling-stamp wrong-stamp">Not quite</span>
+             <div class="spelling-diff" aria-label="Spelling comparison">
+                <p><strong>Your answer</strong><code>${this.diffMarkup(this.spellingTyped, word.word, 'typed')}</code></p>
+                <p><strong>Correct spelling</strong><code>${this.diffMarkup(word.word, this.spellingTyped, 'correct')}</code></p>
+             </div>`;
+        return `<div class="spelling-feedback" aria-live="polite" role="status">
+            ${result}
+            <div class="spelling-answer-detail"><p class="ipa">${this.escape(word.pronunciation)}</p><button class="icon-button speak-button" type="button" data-speak="${this.escapeAttr(word.id)}" aria-label="Hear ${this.escapeAttr(word.word)} pronounced">🔊</button></div>
+            ${correct ? '' : `<p class="example">${this.highlightExample(word.example, word.word)}</p>`}
+        </div>`;
+    }
+
+    maskDefinition(definition, word) {
+        const target = String(word);
+        const candidates = new Set([target]);
+        if (target.includes(' ')) candidates.add(target.split(/\s+/).pop());
+        if (target.includes('-')) candidates.add(target.replace(/-/g, ''));
+        const stems = [...candidates].flatMap(candidate => {
+            if (!/^[a-z]+$/i.test(candidate)) return [];
+            return Array.from({ length: Math.max(0, candidate.length - 4) }, (_, index) =>
+                candidate.slice(0, candidate.length - index) + '\\w*'
+            );
+        });
+        stems.forEach(stem => candidates.add(stem));
+        const pattern = [...candidates].sort((a, b) => b.length - a.length)
+            .map(value => value.includes('\\w*') ? value : value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+            .join('|');
+        return pattern ? String(definition).replace(new RegExp(`\\b(?:${pattern})\\b`, 'gi'), '_____') : String(definition);
+    }
+
+    normalizeSpelling(value) {
+        return String(value).trim().toLocaleLowerCase().replace(/-/g, ' ').replace(/\s+/g, ' ');
+    }
+
+    checkSpelling() {
+        if (this.spellingAnswered || !this.spellingQuiz[this.spellingIndex]) return;
+        const input = this.container.querySelector('#spellingAnswer');
+        this.spellingTyped = input.value;
+        this.answerSpelling(this.normalizeSpelling(this.spellingTyped) === this.normalizeSpelling(this.spellingQuiz[this.spellingIndex].word));
+    }
+
+    answerSpelling(correct) {
+        const word = this.spellingQuiz[this.spellingIndex];
+        if (!word || this.spellingAnswered) return;
+        this.spellingCorrect = correct;
+        this.spellingAnswered = true;
+        if (correct) this.spellingScore++;
+        else this.spellingMissed.push({ word, typed: this.spellingTyped, hintsUsed: this.spellingHintsUsed });
+        this.render();
+    }
+
+    diffMarkup(first, second, side) {
+        const left = [...this.normalizeSpelling(first)];
+        const right = [...this.normalizeSpelling(second)];
+        const rows = Array.from({ length: left.length + 1 }, () => Array(right.length + 1).fill(0));
+        for (let i = left.length; i >= 0; i--) {
+            for (let j = right.length; j >= 0; j--) {
+                if (i === left.length) rows[i][j] = right.length - j;
+                else if (j === right.length) rows[i][j] = left.length - i;
+                else if (left[i] === right[j]) rows[i][j] = rows[i + 1][j + 1];
+                else rows[i][j] = 1 + Math.min(rows[i + 1][j + 1], rows[i + 1][j], rows[i][j + 1]);
+            }
+        }
+        const output = [];
+        let i = 0;
+        let j = 0;
+        while (i < left.length || j < right.length) {
+            if (i < left.length && j < right.length && left[i] === right[j]) {
+                output.push(this.escape(left[i]));
+                i++;
+                j++;
+            } else if (i < left.length && j < right.length && rows[i][j] === 1 + rows[i + 1][j + 1]) {
+                output.push(`<span class="diff-wrong">${this.escape(left[i])}</span>`);
+                i++;
+                j++;
+            } else if (i < left.length && rows[i][j] === 1 + rows[i + 1][j]) {
+                output.push(`<span class="${side === 'typed' ? 'diff-extra' : 'diff-missing'}">${this.escape(left[i])}</span>`);
+                i++;
+            } else {
+                output.push(`<span class="${side === 'typed' ? 'diff-missing' : 'diff-extra'}" aria-label="missing letter">_</span>`);
+                j++;
+            }
+        }
+        return output.join('');
+    }
+
+    shuffle(items) {
+        for (let index = items.length - 1; index > 0; index--) {
+            const swap = Math.floor(Math.random() * (index + 1));
+            [items[index], items[swap]] = [items[swap], items[index]];
+        }
+        return items;
+    }
+
     handleClick(event) {
         const target = event.target.closest('button, a');
         if (target) {
             if (target.dataset.speak) this.speak(target.dataset.speak);
+            else if (target.dataset.quizType === 'spell') {
+                this.startQuiz('spell');
+                this.render();
+            } else if (target.dataset.quizType === 'choose' && this.words.length >= 4) {
+                this.startQuiz('choose');
+                this.render();
+            } else if (target.dataset.spelling === 'hint-pattern' && this.spellingHintsUsed < 1) {
+                this.spellingHintsUsed = 1;
+                this.container.querySelector('#spellingHint').innerHTML = this.renderSpellingHints(this.spellingQuiz[this.spellingIndex]);
+                target.disabled = true;
+            } else if (target.dataset.spelling === 'hint-arabic' && this.spellingHintsUsed < 2) {
+                this.spellingHintsUsed = 2;
+                this.container.querySelector('#spellingHint').innerHTML = this.renderSpellingHints(this.spellingQuiz[this.spellingIndex]);
+                this.container.querySelector('[data-spelling="hint-pattern"]').disabled = true;
+                target.disabled = true;
+            } else if (target.dataset.spelling === 'skip') {
+                this.spellingTyped = '';
+                this.answerSpelling(false);
+            } else if (target.dataset.spelling === 'next') {
+                this.spellingIndex++;
+                this.spellingHintsUsed = 0;
+                this.spellingAnswered = false;
+                this.spellingCorrect = false;
+                this.spellingTyped = '';
+                this.render();
+            } else if (target.dataset.spelling === 'retry') {
+                const missedWords = this.spellingMissed.map(item => item.word);
+                this.startQuiz('spell', missedWords);
+                this.render();
+            } else if (target.dataset.spelling === 'new') {
+                this.startQuiz('spell');
+                this.render();
+            }
             else if (target.dataset.known) {
                 this.markKnown(target.dataset.known, !this.isKnown(target.dataset.known));
             } else if (target.dataset.flash) {
@@ -371,12 +655,23 @@ class VocabularyModule {
 
     handleKeyboard(event) {
         if (!document.getElementById('vocabulary')?.classList.contains('active')) return;
+        if (this.mode === 'quiz' && this.quizType === 'spell' && event.key === 'Enter') {
+            if (event.target.closest('.spelling-form') && !this.spellingAnswered) {
+                event.preventDefault();
+                this.checkSpelling();
+            } else if (this.spellingAnswered && !event.target.matches('button')) {
+                event.preventDefault();
+                this.advanceSpelling();
+            }
+            return;
+        }
         const card = event.target.closest('.word-card, .focus-card');
         if (card && event.target === card && (event.key === 'Enter' || event.code === 'Space')) {
             event.preventDefault();
             this.toggleCard(card);
             return;
         }
+
         if (event.target.matches('input, textarea, select, [contenteditable="true"]')) return;
         const interactiveTarget = event.target.closest('button, a');
         if (interactiveTarget && (event.key === 'Enter' || event.code === 'Space')) return;
@@ -400,6 +695,15 @@ class VocabularyModule {
             this.markKnown(this.words[this.index].id, false);
             this.move(1);
         }
+    }
+
+    advanceSpelling() {
+        this.spellingIndex++;
+        this.spellingHintsUsed = 0;
+        this.spellingAnswered = false;
+        this.spellingCorrect = false;
+        this.spellingTyped = '';
+        this.render();
     }
 
     toggleCard(card) {

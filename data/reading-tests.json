@@ -467,6 +467,274 @@
             ]
           }
         ]
+      },
+      {
+        "id": "t1-p3",
+        "title": "The Paradox of Choice in Learning: Motivation, Autonomy, and Cognitive Load",
+        "topic": "Education",
+        "difficulty": "advanced",
+        "intro": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3.",
+        "paragraphs": [
+          {
+            "label": "A",
+            "text": "The relationship between learner autonomy and academic achievement has long preoccupied educational researchers. Intuitively, granting students greater control over their learning pathways might seem unambiguously beneficial: individuals who choose their own topics, pace, and methods are presumed to invest more effort because the choices reflect their own preferences and goals. This reasoning has underpinned successive waves of educational reform, from the progressive movements of the early twentieth century to the personalised learning platforms that proliferate in contemporary digital education. Yet the empirical picture is considerably more complex than reformers typically acknowledge."
+          },
+          {
+            "label": "B",
+            "text": "Cognitive science offers a partial explanation for why unrestricted choice does not reliably improve learning. Working memory — the mental workspace in which new information is processed — has finite capacity. When learners are simultaneously managing decisions about what to study, in what sequence, for how long, and by which methods, they consume cognitive resources that might otherwise support the actual acquisition of knowledge. This phenomenon, termed cognitive load, can paradoxically make freedom counterproductive. A student navigating a highly flexible curriculum may spend so much effort on its architecture that less attention remains for its content. Structured guidance, by pre-resolving these decisions, can liberate cognitive resources for deeper engagement with material itself."
+          },
+          {
+            "label": "C",
+            "text": "Motivation theory complicates this picture further. Self-determination theory, one of the most influential frameworks in educational psychology, holds that intrinsic motivation — the drive to engage with an activity for its own reward rather than for external incentives — depends on three psychological needs: competence, relatedness, and autonomy. When learners feel genuinely capable, socially connected, and self-directed, they are more likely to pursue challenging goals and to persevere through difficulty. This framework suggests that autonomy is not merely pleasant but psychologically necessary for sustained engagement. The challenge is to provide autonomy in ways that support rather than overwhelm the learner."
+          },
+          {
+            "label": "D",
+            "text": "The evidence from comparative studies of different instructional designs is genuinely mixed. Some investigations find that students given latitude to direct their own learning outperform those in conventional, teacher-led settings, particularly in measures of creativity, metacognitive awareness, and long-term retention. Others find the opposite pattern, especially among novice learners who lack the domain knowledge necessary to make productive choices. Experts, by contrast, often benefit from autonomy precisely because their existing knowledge provides a framework within which new choices can be made meaningfully. This interaction between prior knowledge and the value of choice appears to be one of the most robust findings in the field, though its implications for curriculum design are contested."
+          },
+          {
+            "label": "E",
+            "text": "Educational institutions respond to these tensions in varied and sometimes contradictory ways. Some systems impose detailed prescriptions, specifying not only which subjects students must study but the precise sequence and time allocation. Such approaches prioritise consistency and facilitate standardised assessment, but risk producing disengaged learners who experience the curriculum as an external constraint rather than a personally meaningful undertaking. At the other extreme, fully elective systems allow students to construct idiosyncratic programmes of study aligned with individual interests. These may sustain motivation but can generate significant attainment gaps, particularly along socioeconomic lines, as students from less advantaged backgrounds may lack the information and guidance needed to navigate broad choice effectively."
+          },
+          {
+            "label": "F",
+            "text": "A growing consensus among practitioners favours what might be called structured autonomy: the deliberate design of bounded choice within carefully sequenced frameworks. Rather than offering unlimited freedom or imposing rigid prescription, educators define a space of meaningful decisions — which of several elective modules to pursue, how to present a research project, in what depth to explore a particular theme — while ensuring that foundational knowledge and skills are systematically developed. This approach attempts to harness the motivational benefits of agency while managing cognitive load through scaffolding. Empirical evaluations of such models generally report positive outcomes, though the optimal degree of constraint appears to vary with subject matter, learner age, and institutional context."
+          },
+          {
+            "label": "G",
+            "text": "Underlying these debates is a question that cannot be resolved by empirical research alone: what is education ultimately for? If the primary goal is the efficient transmission of a defined body of knowledge, then prescriptive curricula may be appropriate and autonomy a secondary concern. If, however, education aims to develop self-regulating, curious individuals capable of directing their own intellectual growth beyond formal schooling, then preserving authentic agency becomes indispensable, even at some cost to short-term performance metrics. The tension between these aims is not new — it has animated philosophical debates about education for centuries — but it takes on fresh urgency in an era when lifelong learning is not merely desirable but widely regarded as essential for participation in a rapidly changing workforce and society."
+          }
+        ],
+        "groups": [
+          {
+            "type": "matchingHeadings",
+            "range": [
+              27,
+              31
+            ],
+            "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below. Write the correct number, i–viii.",
+            "headings": [
+              {
+                "id": "i",
+                "text": "The competing goals that define educational philosophy"
+              },
+              {
+                "id": "ii",
+                "text": "Why freedom to choose can interfere with the learning process itself"
+              },
+              {
+                "id": "iii",
+                "text": "Contrasting approaches used by different educational systems"
+              },
+              {
+                "id": "iv",
+                "text": "An approach that balances direction with learner agency"
+              },
+              {
+                "id": "v",
+                "text": "The psychological conditions required for sustained motivation"
+              },
+              {
+                "id": "vi",
+                "text": "Contradictory findings from studies comparing teaching methods"
+              },
+              {
+                "id": "vii",
+                "text": "Historical evidence for the advantages of prescriptive education"
+              },
+              {
+                "id": "viii",
+                "text": "The assumption behind giving students control over their studies"
+              }
+            ],
+            "items": [
+              {
+                "number": 27,
+                "id": "t1-q27",
+                "paragraph": "B",
+                "answer": "ii",
+                "evidence": {
+                  "paragraph": "B",
+                  "quote": "cognitive resources that might otherwise support the actual acquisition of knowledge"
+                },
+                "explanation": "Paragraph B explains the cognitive load paradox: how choosing can consume resources needed for learning."
+              },
+              {
+                "number": 28,
+                "id": "t1-q28",
+                "paragraph": "C",
+                "answer": "v",
+                "evidence": {
+                  "paragraph": "C",
+                  "quote": "intrinsic motivation — the drive to engage with an activity for its own reward"
+                },
+                "explanation": "Paragraph C describes self-determination theory and the three needs for sustained motivation."
+              },
+              {
+                "number": 29,
+                "id": "t1-q29",
+                "paragraph": "D",
+                "answer": "vi",
+                "evidence": {
+                  "paragraph": "D",
+                  "quote": "The evidence from comparative studies of different instructional designs is genuinely mixed"
+                },
+                "explanation": "Paragraph D reviews mixed evidence from comparative studies."
+              },
+              {
+                "number": 30,
+                "id": "t1-q30",
+                "paragraph": "E",
+                "answer": "iii",
+                "evidence": {
+                  "paragraph": "E",
+                  "quote": "Educational institutions respond to these tensions in varied and sometimes contradictory ways"
+                },
+                "explanation": "Paragraph E contrasts prescriptive and fully elective institutional approaches."
+              },
+              {
+                "number": 31,
+                "id": "t1-q31",
+                "paragraph": "F",
+                "answer": "iv",
+                "evidence": {
+                  "paragraph": "F",
+                  "quote": "structured autonomy: the deliberate design of bounded choice within carefully sequenced frameworks"
+                },
+                "explanation": "Paragraph F introduces the structured autonomy model balancing direction and agency."
+              }
+            ]
+          },
+          {
+            "type": "trueFalseNotGiven",
+            "range": [
+              32,
+              36
+            ],
+            "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write TRUE if the statement agrees with the claims of the writer, FALSE if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+            "items": [
+              {
+                "number": 32,
+                "id": "t1-q32",
+                "statement": "Digital personalised learning platforms always improve academic outcomes",
+                "answer": "FALSE",
+                "evidence": {
+                  "paragraph": "A",
+                  "quote": "the empirical picture is considerably more complex than reformers typically acknowledge"
+                },
+                "explanation": "Paragraph A explicitly contradicts the idea that greater autonomy is unambiguously beneficial."
+              },
+              {
+                "number": 33,
+                "id": "t1-q33",
+                "statement": "Learners with extensive subject knowledge benefit more from autonomous learning than beginners do",
+                "answer": "TRUE",
+                "evidence": {
+                  "paragraph": "D",
+                  "quote": "Experts, by contrast, often benefit from autonomy precisely because their existing knowledge provides a framework"
+                },
+                "explanation": "Paragraph D states experts benefit from autonomy while novices often do not."
+              },
+              {
+                "number": 34,
+                "id": "t1-q34",
+                "statement": "Prescriptive curricula tend to produce learners who feel the curriculum is externally imposed",
+                "answer": "TRUE",
+                "evidence": {
+                  "paragraph": "E",
+                  "quote": "risk producing disengaged learners who experience the curriculum as an external constraint"
+                },
+                "explanation": "Paragraph E warns that prescriptive systems risk disengagement from learners who feel constrained."
+              },
+              {
+                "number": 35,
+                "id": "t1-q35",
+                "statement": "Students from disadvantaged backgrounds perform equally well under elective systems",
+                "answer": "FALSE",
+                "evidence": {
+                  "paragraph": "E",
+                  "quote": "can generate significant attainment gaps, particularly along socioeconomic lines"
+                },
+                "explanation": "Paragraph E states that elective systems can produce attainment gaps along socioeconomic lines."
+              },
+              {
+                "number": 36,
+                "id": "t1-q36",
+                "statement": "The question of what education is for has only recently become a source of debate",
+                "answer": "FALSE",
+                "evidence": {
+                  "paragraph": "G",
+                  "quote": "it has animated philosophical debates about education for centuries"
+                },
+                "explanation": "Paragraph G notes this debate has continued for centuries, not just recently."
+              }
+            ]
+          },
+          {
+            "type": "sentenceCompletion",
+            "range": [
+              37,
+              40
+            ],
+            "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+            "wordLimit": "NO MORE THAN TWO WORDS",
+            "items": [
+              {
+                "number": 37,
+                "id": "t1-q37",
+                "sentence": "The mental workspace in which new information is processed is known as ____.",
+                "answers": [
+                  "working memory"
+                ],
+                "evidence": {
+                  "paragraph": "B",
+                  "quote": "Working memory — the mental workspace in which new information is processed"
+                },
+                "explanation": "Paragraph B defines working memory as the mental workspace for processing information."
+              },
+              {
+                "number": 38,
+                "id": "t1-q38",
+                "sentence": "According to self-determination theory, one of the three psychological needs for intrinsic motivation is ____.",
+                "answers": [
+                  "competence",
+                  "relatedness",
+                  "autonomy"
+                ],
+                "evidence": {
+                  "paragraph": "C",
+                  "quote": "three psychological needs: competence, relatedness, and autonomy"
+                },
+                "explanation": "Paragraph C lists competence, relatedness, and autonomy as the three needs."
+              },
+              {
+                "number": 39,
+                "id": "t1-q39",
+                "sentence": "The structured autonomy model uses ____ to help manage cognitive load.",
+                "answers": [
+                  "scaffolding"
+                ],
+                "evidence": {
+                  "paragraph": "F",
+                  "quote": "managing cognitive load through scaffolding"
+                },
+                "explanation": "Paragraph F states that scaffolding manages cognitive load in structured autonomy models."
+              },
+              {
+                "number": 40,
+                "id": "t1-q40",
+                "sentence": "The writer suggests that in an era of rapid change, ____ is widely considered necessary for workforce participation.",
+                "answers": [
+                  "lifelong learning"
+                ],
+                "evidence": {
+                  "paragraph": "G",
+                  "quote": "lifelong learning is not merely desirable but widely regarded as essential"
+                },
+                "explanation": "Paragraph G states lifelong learning is essential for participation in a changing workforce."
+              }
+            ]
+          }
+        ]
       }
     ]
   }

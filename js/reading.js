@@ -1,6 +1,7 @@
 class ReadingModule {
     constructor() {
         this.initialized = false;
+        this.mode = 'practice'; // 'practice' or 'fulltest'
         this.currentPassage = null;
         this.currentIndex = 0;
         this.topic = '';
@@ -33,6 +34,10 @@ class ReadingModule {
     renderShell() {
         const topics = [...new Set(app.readingData.map(passage => passage.topic))];
         this.container.innerHTML = `
+            <div class="reading-mode-switch">
+                <button type="button" class="reading-mode-btn active" data-mode="practice">Quick Practice</button>
+                <button type="button" class="reading-mode-btn" data-mode="fulltest">Full Test</button>
+            </div>
             <div id="readingListView">
                 <div class="reading-filters control-panel">
                     <label><span class="eyebrow">TOPIC</span><select id="readingTopic" class="field"><option value="">All topics</option>${topics.map(topic => `<option value="${this.escapeAttr(topic)}">${this.escape(topic)}</option>`).join('')}</select></label>
@@ -41,12 +46,16 @@ class ReadingModule {
                 </div>
                 <div id="passageTiles" class="bento-grid passage-grid"></div>
             </div>
+            <div id="readingFTView" hidden></div>
             <div id="readingPracticeView" hidden></div>
             <div id="readingResultsView" hidden></div>
         `;
     }
 
     bindEvents() {
+        this.container.querySelectorAll('.reading-mode-btn').forEach(btn => {
+            btn.addEventListener('click', () => this.setReadingMode(btn.dataset.mode));
+        });
         this.container.querySelector('#readingTopic').addEventListener('change', event => {
             this.topic = event.target.value;
             this.renderList();
@@ -60,6 +69,24 @@ class ReadingModule {
         this.container.addEventListener('change', event => this.handleInput(event));
         this.container.addEventListener('mouseup', event => this.offerHighlight(event));
         document.addEventListener('selectionchange', () => this.updateHighlightButton());
+    }
+
+    setReadingMode(mode) {
+        this.mode = mode;
+        this.container.querySelectorAll('.reading-mode-btn').forEach(btn => {
+            btn.classList.toggle('active', btn.dataset.mode === mode);
+        });
+        if (mode === 'practice') {
+            this.container.querySelector('#readingListView').hidden = false;
+            this.container.querySelector('#readingFTView').hidden = true;
+            this.renderList();
+        } else if (mode === 'fulltest') {
+            this.container.querySelector('#readingListView').hidden = true;
+            this.container.querySelector('#readingFTView').hidden = false;
+            if (window.readingTestModule) {
+                window.readingTestModule.init();
+            }
+        }
     }
 
     renderList() {

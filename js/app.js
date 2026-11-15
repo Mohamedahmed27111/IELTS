@@ -19,6 +19,7 @@ class IELTSApp {
         this.userData = this.defaultUserData();
         this.vocabularyData = [];
         this.readingData = [];
+        this.readingTestsData = null;
         this.dataLoaded = false;
         this.init();
     }
@@ -56,6 +57,24 @@ class IELTSApp {
         } catch (error) {
             console.error('Unable to load IELTS study data:', error);
             this.setDataStatus('Study data could not be loaded. Please refresh or check your connection.', 'error');
+        }
+    }
+
+    async loadReadingTests() {
+        if (this.readingTestsData !== null) return;
+        try {
+            const response = await fetch('data/reading-tests.json');
+            if (!response.ok) {
+                throw new Error(`Failed to load reading tests: ${response.status}`);
+            }
+            const data = await response.json();
+            if (!Array.isArray(data)) {
+                throw new Error('Reading tests data must be a JSON array.');
+            }
+            this.readingTestsData = data;
+        } catch (error) {
+            console.error('Unable to load reading tests:', error);
+            this.readingTestsData = [];
         }
     }
 

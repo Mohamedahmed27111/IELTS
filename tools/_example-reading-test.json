@@ -1,0 +1,229 @@
+[
+  {
+    "id": "example-01",
+    "title": "Example Test (All Question Types)",
+    "timeLimitMinutes": 60,
+    "passages": [
+      {
+        "id": "ex-p1",
+        "title": "Example Passage One",
+        "topic": "Technology",
+        "difficulty": "intermediate",
+        "intro": "You should spend about 20 minutes on Questions 1–13.",
+        "paragraphs": [
+          {
+            "label": "A",
+            "text": "The first computers were massive machines that filled entire rooms. Early models used vacuum tubes and consumed enormous amounts of electricity. Programming these devices required specialist knowledge, as operators had to manually input instructions using punch cards or toggle switches."
+          },
+          {
+            "label": "B",
+            "text": "Modern computers, by contrast, fit in the palm of your hand. Smartphones contain more computing power than the machines that sent astronauts to the moon. This miniaturization has been driven by advances in semiconductor technology, particularly the ability to etch ever smaller transistors onto silicon chips."
+          },
+          {
+            "label": "C",
+            "text": "Artificial intelligence represents the latest frontier in computing. Machine learning algorithms can now recognize faces, translate languages, and even compose music. However, current systems still lack true understanding and rely heavily on statistical patterns gleaned from massive datasets."
+          },
+          {
+            "label": "D",
+            "text": "Quantum computers promise to revolutionize the field once again. Unlike traditional machines that process information as binary ones and zeros, quantum systems use qubits that can exist in multiple states simultaneously. This allows them to solve certain problems exponentially faster than classical computers."
+          },
+          {
+            "label": "E",
+            "text": "Despite these advances, concerns about digital privacy continue to grow. Companies collect vast amounts of personal data, and government surveillance programs monitor online activity on an unprecedented scale. Cybersecurity experts warn that protecting individual rights in the digital age remains one of the most pressing challenges facing society."
+          }
+        ],
+        "groups": [
+          {
+            "type": "trueFalseNotGiven",
+            "range": [1, 3],
+            "instructions": "Do the following statements agree with the information in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+            "items": [
+              {
+                "number": 1,
+                "id": "ex-q01",
+                "statement": "Early computers consumed large amounts of electricity",
+                "answer": "TRUE",
+                "evidence": {
+                  "paragraph": "A",
+                  "quote": "consumed enormous amounts of electricity"
+                },
+                "explanation": "Paragraph A states that early computers 'consumed enormous amounts of electricity'."
+              },
+              {
+                "number": 2,
+                "id": "ex-q02",
+                "statement": "Smartphones are more powerful than the computers used in the Apollo moon missions",
+                "answer": "TRUE",
+                "evidence": {
+                  "paragraph": "B",
+                  "quote": "Smartphones contain more computing power than the machines that sent astronauts to the moon"
+                },
+                "explanation": "Paragraph B explicitly states that smartphones contain more computing power than the machines used for moon missions."
+              },
+              {
+                "number": 3,
+                "id": "ex-q03",
+                "statement": "Quantum computers will replace all traditional computers within five years",
+                "answer": "NOT GIVEN",
+                "evidence": null,
+                "ngNote": "The passage mentions quantum computers but gives no timeframe for their adoption."
+              }
+            ]
+          },
+          {
+            "type": "matchingInformation",
+            "range": [4, 6],
+            "instructions": "The passage has five paragraphs, A–E. Which paragraph contains the following information? You may use any letter more than once.",
+            "items": [
+              {
+                "number": 4,
+                "id": "ex-q04",
+                "statement": "A description of how binary computing differs from quantum computing",
+                "answer": "D",
+                "evidence": {
+                  "paragraph": "D",
+                  "quote": "Unlike traditional machines that process information as binary ones and zeros, quantum systems use qubits"
+                },
+                "explanation": "Paragraph D explains the difference between binary and quantum systems."
+              },
+              {
+                "number": 5,
+                "id": "ex-q05",
+                "statement": "Concerns about government monitoring of internet use",
+                "answer": "E",
+                "evidence": {
+                  "paragraph": "E",
+                  "quote": "government surveillance programs monitor online activity on an unprecedented scale"
+                },
+                "explanation": "Paragraph E discusses government surveillance."
+              },
+              {
+                "number": 6,
+                "id": "ex-q06",
+                "statement": "The role of silicon chips in computer miniaturization",
+                "answer": "B",
+                "evidence": {
+                  "paragraph": "B",
+                  "quote": "the ability to etch ever smaller transistors onto silicon chips"
+                },
+                "explanation": "Paragraph B explains how silicon chips enabled miniaturization."
+              }
+            ]
+          },
+          {
+            "type": "sentenceCompletion",
+            "range": [7, 9],
+            "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+            "wordLimit": "NO MORE THAN TWO WORDS",
+            "items": [
+              {
+                "number": 7,
+                "id": "ex-q07",
+                "sentence": "Early computer operators used ____ to input instructions.",
+                "answers": ["punch cards", "toggle switches"],
+                "evidence": {
+                  "paragraph": "A",
+                  "quote": "using punch cards or toggle switches"
+                },
+                "explanation": "Paragraph A mentions these methods."
+              },
+              {
+                "number": 8,
+                "id": "ex-q08",
+                "sentence": "Machine learning algorithms rely on ____ from large datasets.",
+                "answers": ["statistical patterns", "patterns"],
+                "evidence": {
+                  "paragraph": "C",
+                  "quote": "rely heavily on statistical patterns"
+                },
+                "explanation": "Paragraph C describes their reliance on patterns."
+              },
+              {
+                "number": 9,
+                "id": "ex-q09",
+                "sentence": "Quantum computers use ____ instead of binary digits.",
+                "answers": ["qubits"],
+                "evidence": {
+                  "paragraph": "D",
+                  "quote": "quantum systems use qubits"
+                },
+                "explanation": "Paragraph D introduces qubits."
+              }
+            ]
+          },
+          {
+            "type": "multipleChoice",
+            "range": [10, 11],
+            "instructions": "Choose the correct letter, A, B, C or D.",
+            "items": [
+              {
+                "number": 10,
+                "id": "ex-q10",
+                "question": "According to the passage, current AI systems",
+                "options": {
+                  "A": "possess true understanding of information",
+                  "B": "rely on patterns learned from large datasets",
+                  "C": "can fully replace human decision-making",
+                  "D": "operate independently of training data"
+                },
+                "answer": "B",
+                "evidence": {
+                  "paragraph": "C",
+                  "quote": "rely heavily on statistical patterns gleaned from massive datasets"
+                },
+                "explanation": "Paragraph C states that AI systems rely on statistical patterns from data."
+              },
+              {
+                "number": 11,
+                "id": "ex-q11",
+                "question": "The main advantage of quantum computers is that they",
+                "options": {
+                  "A": "consume less electricity than traditional computers",
+                  "B": "are smaller in size than classical systems",
+                  "C": "can solve certain problems much faster",
+                  "D": "are easier to program for beginners"
+                },
+                "answer": "C",
+                "evidence": {
+                  "paragraph": "D",
+                  "quote": "solve certain problems exponentially faster"
+                },
+                "explanation": "Paragraph D highlights their speed advantage."
+              }
+            ]
+          },
+          {
+            "type": "shortAnswer",
+            "range": [12, 13],
+            "instructions": "Answer the questions below. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
+            "wordLimit": "NO MORE THAN THREE WORDS",
+            "items": [
+              {
+                "number": 12,
+                "id": "ex-q12",
+                "question": "What material are transistors etched onto?",
+                "answers": ["silicon chips", "silicon"],
+                "evidence": {
+                  "paragraph": "B",
+                  "quote": "onto silicon chips"
+                },
+                "explanation": "Paragraph B mentions silicon chips."
+              },
+              {
+                "number": 13,
+                "id": "ex-q13",
+                "question": "Who warns about protecting individual rights in the digital age?",
+                "answers": ["cybersecurity experts", "experts"],
+                "evidence": {
+                  "paragraph": "E",
+                  "quote": "Cybersecurity experts warn"
+                },
+                "explanation": "Paragraph E identifies the experts."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

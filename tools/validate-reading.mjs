@@ -48,7 +48,7 @@ function validateWordLimit(answer, limit) {
 
 try {
   // Load test data
-  const testsPath = join(projectRoot, 'data', 'reading-tests.json');
+  const testsPath = process.argv[2] || join(projectRoot, 'data', 'reading-tests.json');
   const tests = JSON.parse(readFileSync(testsPath, 'utf-8'));
 
   // Load vocabulary for cross-checking

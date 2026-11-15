@@ -1,8 +1,11 @@
 #!/usr/bin/env node
 /**
- * Generator for test-01 pilot data
- * Run: node tools/generate-test-01.mjs > data/reading-tests.json
+ * Generator for test-01 pilot data (builds incrementally)
+ * Usage: node tools/generate-test-01.mjs [1|2|3|all]
+ * Default: all passages
  */
+
+const mode = process.argv[2] || 'all';
 
 const test01 = {
   id: 'test-01',
@@ -21,23 +24,27 @@ test01.passages.push({
   paragraphs: [
     {
       label: 'A',
-      text: 'Coastal erosion has accelerated dramatically over recent decades, threatening communities across the globe. Rising sea levels, increasingly severe storms, and altered wave patterns are reshaping shorelines at unprecedented rates. Low-lying islands face particular vulnerability, with some nations confronting the prospect of losing habitable land within this century. Urban coastal areas witness property damage worth billions annually, while agricultural zones lose fertile soil as saltwater intrudes into groundwater systems.'
+      text: 'Coastal erosion has accelerated dramatically over recent decades, threatening communities across the globe. Rising sea levels, increasingly severe storms, and altered wave patterns are reshaping shorelines at unprecedented rates. Low-lying islands face particular vulnerability, with some nations confronting the prospect of losing habitable land within this century. Urban coastal areas witness property damage worth billions annually, while agricultural zones lose fertile soil as saltwater intrudes into groundwater systems. The economic and social costs continue mounting as governments struggle to protect vulnerable populations.'
     },
     {
       label: 'B',
-      text: 'Traditional engineering approaches have dominated coastal protection for generations. Concrete seawalls, stone barriers and artificial beaches provide immediate defensive structures against wave action. These solutions appeal to decision-makers because their effects appear quickly and can be measured directly. However, such interventions often prove expensive to maintain and may accelerate erosion elsewhere along the coast by disrupting natural sediment movement. Furthermore, rigid structures withstand storm forces poorly compared with flexible natural systems.'
+      text: 'Traditional engineering approaches have dominated coastal protection for generations. Concrete seawalls, stone barriers and artificial beaches provide immediate defensive structures against wave action. These solutions appeal to decision-makers because their effects appear quickly and can be measured directly. However, such interventions often prove expensive to maintain and may accelerate erosion elsewhere along the coast by disrupting natural sediment movement. Furthermore, rigid structures withstand storm forces poorly compared with flexible natural systems. Evidence from multiple continents demonstrates that hard infrastructure alone cannot guarantee long-term security against rising seas and intensifying weather events.'
     },
     {
       label: 'C',
-      text: 'Nature-based solutions offer sustainable alternatives that work with environmental processes rather than against them. Restoring wetlands creates natural buffers that absorb wave energy while providing habitat for biodiversity. Mangrove forests demonstrate remarkable capacity to mitigate storm surge effects, reducing wave heights substantially before they reach populated areas. Sand dune systems, when properly managed and protected from human activity, regenerate naturally and adapt dynamically to changing conditions. These approaches typically cost less over extended periods while delivering multiple co-benefits for ecosystems and local communities.'
+      text: 'Nature-based solutions offer sustainable alternatives that work with environmental processes rather than against them. Restoring wetlands creates natural buffers that absorb wave energy while providing habitat for biodiversity. Mangrove forests demonstrate remarkable capacity to mitigate storm surge effects, reducing wave heights substantially before they reach populated areas. Sand dunes, when properly managed and protected from human activity, regenerate naturally and adapt dynamically to changing conditions. Beach vegetation helps stabilize sediments while reducing wind-driven sand transport. These approaches typically cost less over extended periods while delivering multiple co-benefits for ecosystems and local communities. Research indicates that combining natural features with selective engineering interventions produces the most resilient outcomes.'
     },
     {
       label: 'D',
-      text: 'Successful adaptation requires integrating various strategies rather than relying exclusively on single methods. Singapore combines engineered defences with green infrastructure, creating resilient hybrid systems. The Netherlands implements spatial planning that accommodates periodic flooding in designated zones, protecting critical urban and industrial centres while allowing water to occupy less valuable land temporarily. Australia encourages managed retreat in the most exposed locations, relocating infrastructure landward before damage occurs rather than attempting to defend every metre of coastline indefinitely.'
+      text: 'Successful adaptation requires integrating various strategies rather than relying exclusively on single methods. Singapore combines engineered defences with green infrastructure, creating resilient hybrid systems that balance protection with environmental sustainability. The city-state has pioneered techniques for incorporating mangrove restoration alongside conventional seawalls, demonstrating that seemingly contradictory approaches can complement each other effectively. The Netherlands implements spatial planning that accommodates periodic flooding in designated zones, protecting critical urban and industrial centres while allowing water to occupy less valuable land temporarily. This pragmatic acceptance of occasional inundation marks a significant shift from absolute flood prevention policies that dominated twentieth-century thinking. Australia encourages managed retreat in the most exposed locations, relocating infrastructure landward before damage occurs rather than attempting to defend every metre of coastline indefinitely. These forward-looking policies acknowledge that some coastal areas may become uninhabitable regardless of defensive measures.'
     },
     {
       label: 'E',
-      text: 'Community participation proves essential for effective coastal management. Local knowledge identifies subtle environmental changes that scientific instruments might overlook initially. Involving residents in planning decisions increases acceptance of potentially difficult measures such as relocation programmes. Educational initiatives help populations understand long-term risks and the rationale behind chosen strategies. Without broad social support, even technically sound proposals may fail to achieve their intended goals.'
+      text: 'Community participation proves essential for effective coastal management. Local knowledge identifies subtle environmental changes that scientific instruments might overlook initially. Residents observe daily variations in tide patterns, sediment deposits, and vegetation health that provide early warnings of accelerating erosion. Involving residents in planning decisions increases acceptance of potentially difficult measures such as relocation programmes. Educational initiatives help populations understand long-term risks and the rationale behind chosen strategies. Without broad social support, even technically sound proposals may fail to achieve their intended goals. Successful programmes demonstrate that partnerships between technical experts and affected communities yield more durable and equitable outcomes than top-down imposition of solutions.'
+    },
+    {
+      label: 'F',
+      text: 'Financing coastal adaptation presents ongoing challenges globally. Developed nations can mobilize substantial resources through taxation and borrowing, yet even wealthy countries face difficult trade-offs between coastal protection and other priorities such as healthcare and education. Developing nations often lack sufficient funds to implement comprehensive strategies, making them dependent on international assistance and climate finance mechanisms. Insurance markets struggle to price risks accurately in rapidly changing conditions, leaving many property owners without affordable coverage. Economic analyses increasingly emphasize the cost-effectiveness of proactive investment compared with reactive disaster response, yet political systems typically reward visible short-term actions over long-term resilience building. Innovative financing instruments, including green bonds and resilience funds, offer potential pathways for closing funding gaps and ensuring vulnerable communities receive necessary support. Collaboration between public and private sectors will prove crucial for scaling up adaptation efforts.'
     }
   ],
   groups: []
@@ -176,13 +183,13 @@ test01.passages[0].groups = [
       {
         number: 11,
         id: 't1-q11',
-        question: 'What type of systems regenerate naturally when protected from human activity?',
-        answers: ['sand dune systems', 'sand dunes', 'dune systems'],
+        question: 'What type of features regenerate naturally when protected from human activity?',
+        answers: ['sand dunes', 'dunes'],
         evidence: {
           paragraph: 'C',
-          quote: 'Sand dune systems, when properly managed and protected from human activity, regenerate naturally'
+          quote: 'Sand dunes, when properly managed and protected from human activity, regenerate naturally'
         },
-        explanation: 'Paragraph C identifies sand dune systems as naturally regenerating.'
+        explanation: 'Paragraph C identifies sand dunes as naturally regenerating.'
       },
       {
         number: 12,

@@ -747,11 +747,15 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .ft-notes textarea:focus-visible { outline: 4px solid var(--ink); outline-offset: 3px; }
 
 @media (max-width: 650px) {
-    .ft-top-bar { position: sticky; top: 0; gap: 10px; padding: 10px; }
-    .ft-passage-tabs { justify-content: center; }
-    .ft-passage-tab { min-width: 0; padding: 8px 10px; }
-    .ft-submit-btn { padding: 9px 12px; }
-    .ft-mobile-tab-btns { position: sticky; z-index: 8; top: 92px; display: flex; gap: 6px; padding: 8px; border-bottom: var(--border); background: var(--paper); }
+    .ft-top-bar {
+        position: sticky; top: 0; display: grid; grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center; gap: 8px; padding: 10px;
+    }
+    .ft-timer { grid-column: 1 / -1; order: 0; width: auto; justify-self: center; }
+    .ft-passage-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; width: 100%; }
+    .ft-passage-tab { min-width: 0; padding: 8px 2px; font-size: 11px; white-space: nowrap; }
+    .ft-submit-btn { grid-column: 2; grid-row: 2; padding: 9px 8px; white-space: nowrap; }
+    .ft-mobile-tab-btns { position: sticky; z-index: 8; top: 126px; display: flex; gap: 6px; padding: 8px; border-bottom: var(--border); background: var(--paper); }
     .ft-mobile-tab-btn { min-height: 44px; padding: 8px; }
     .ft-split-view { display: block; height: auto; min-height: 0; overflow: visible; }
     .ft-passage-pane, .ft-questions-pane {
@@ -767,5 +771,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
     .ft-navigator { padding: 16px; }
     .ft-summary-gap { max-width: 100%; }
     .ft-submission-notice { top: 0; }
+}
+@media (max-width: 360px) {
+    .ft-passage-tab { font-size: 10px; white-space: normal; line-height: 1.15; }
 }
 

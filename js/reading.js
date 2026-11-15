@@ -81,10 +81,15 @@ class ReadingModule {
         if (mode === 'practice') {
             this.container.querySelector('#readingListView').hidden = false;
             this.container.querySelector('#readingFTView').hidden = true;
+            this.container.querySelector('#readingPracticeView').hidden = true;
+            this.container.querySelector('#readingResultsView').hidden = true;
             this.renderList();
         } else if (mode === 'fulltest') {
             this.container.querySelector('#readingListView').hidden = true;
             this.container.querySelector('#readingFTView').hidden = false;
+            this.container.querySelector('#readingPracticeView').hidden = true;
+            this.container.querySelector('#readingResultsView').hidden = true;
+            this.stopTimer();
             if (window.readingTestModule) {
                 window.readingTestModule.init();
             }

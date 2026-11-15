@@ -735,8 +735,11 @@ class ReadingTestModule {
     }
 
     parseWordLimit(limit) {
-        const match = typeof limit === 'string' ? limit.match(/(\d+)/) : null;
-        return match ? Number(match[1]) : null;
+        if (typeof limit !== 'string') return null;
+        const match = limit.match(/\b(ONE|TWO|THREE|FOUR)\b|(\d+)/i);
+        if (!match) return null;
+        const words = { ONE: 1, TWO: 2, THREE: 3, FOUR: 4 };
+        return match[1] ? words[match[1].toUpperCase()] : Number(match[2]);
     }
 
     countWords(text) {

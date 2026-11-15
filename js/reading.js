@@ -35,8 +35,8 @@ class ReadingModule {
         const topics = [...new Set(app.readingData.map(passage => passage.topic))];
         this.container.innerHTML = `
             <div class="reading-mode-switch">
-                <button type="button" class="reading-mode-btn active" data-mode="practice">Quick Practice</button>
-                <button type="button" class="reading-mode-btn" data-mode="fulltest">Full Test</button>
+                <button type="button" class="reading-mode-btn active" data-mode="practice" aria-pressed="true">Quick Practice</button>
+                <button type="button" class="reading-mode-btn" data-mode="fulltest" aria-pressed="false">Full Test</button>
             </div>
             <div id="readingListView">
                 <div class="reading-filters control-panel">
@@ -74,7 +74,9 @@ class ReadingModule {
     setReadingMode(mode) {
         this.mode = mode;
         this.container.querySelectorAll('.reading-mode-btn').forEach(btn => {
-            btn.classList.toggle('active', btn.dataset.mode === mode);
+            const active = btn.dataset.mode === mode;
+            btn.classList.toggle('active', active);
+            btn.setAttribute('aria-pressed', String(active));
         });
         if (mode === 'practice') {
             this.container.querySelector('#readingListView').hidden = false;

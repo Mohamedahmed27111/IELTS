@@ -20,6 +20,7 @@ class IELTSApp {
         this.vocabularyData = [];
         this.readingData = [];
         this.readingTestsData = null;
+        this.readingTestsError = null;
         this.dataLoaded = false;
         this.init();
     }
@@ -74,6 +75,7 @@ class IELTSApp {
             this.readingTestsData = data;
         } catch (error) {
             console.error('Unable to load reading tests:', error);
+            this.readingTestsError = error;
             this.readingTestsData = [];
         }
     }

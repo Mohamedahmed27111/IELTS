@@ -217,4 +217,228 @@ test01.passages[0].groups = [
   }
 ];
 
+// ─── PASSAGE 2: Technology (Q14-26) ─────────────────────────────────────────
+
+const passage2 = {
+  id: 't1-p2',
+  title: 'The Algorithmic Society: Automation and Human Oversight',
+  topic: 'Technology',
+  difficulty: 'intermediate',
+  intro: 'You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2.',
+  paragraphs: [
+    {
+      label: 'A',
+      text: 'Automation and digital systems have become ubiquitous features of contemporary life, shaping everything from how goods are manufactured to how medical diagnoses are reached. The proliferation of connected devices, cloud computing, and machine learning has enabled organisations of every kind to streamline processes that once demanded substantial human labour. Banks now approve loan applications through automated systems within seconds; hospitals rely on imaging software to flag abnormalities in scans; logistics companies direct fleets of vehicles using real-time algorithmic routing. The pace of this transition is itself a defining feature of the current era, with capabilities emerging faster than regulatory or social frameworks can adapt.'
+    },
+    {
+      label: 'B',
+      text: 'The economic case for automation rests primarily on productivity gains and cost reduction. When repetitive, well-defined tasks are handed to machines, organisations achieve consistent output at lower expense. Automated production lines operate continuously without fatigue, illness, or the variability inherent in human performance. Data-processing algorithms handle volumes of information that would require thousands of human analysts. The resulting efficiency gains enable lower prices for consumers, higher profit margins for companies, and in principle the reallocation of human effort towards more creative and judgement-intensive work.'
+    },
+    {
+      label: 'C',
+      text: 'Critics, however, challenge the assumption that displaced workers will smoothly find new, better-paid roles. Historical transitions, such as the shift from agricultural to industrial labour, took generations and caused widespread hardship in the interim. The current wave of automation disproportionately affects workers in routine cognitive and manual roles, groups that may lack the resources or flexibility to acquire entirely different skill sets. Labour economists warn of a growing polarisation: high-skill, well-compensated roles at one extreme; low-paid, precarious service work at the other; and a hollowing-out of the middle. The timeline for adjustment may exceed the working careers of many affected individuals.'
+    },
+    {
+      label: 'D',
+      text: 'Beyond employment, the pervasive role of algorithms in daily decision-making raises questions about accountability and transparency. When a software system denies a loan application or flags an individual for additional security screening, understanding the basis for that decision can be genuinely difficult. Complex machine learning models function as what practitioners call "black boxes": they produce outputs without generating explanations comprehensible to non-specialists. This opacity sits uncomfortably alongside democratic values of due process and the right to understand consequential judgements. Regulators in several jurisdictions have begun requiring that automated decisions be explainable, though enforcement remains patchy.'
+    },
+    {
+      label: 'E',
+      text: 'Concerns about algorithmic bias compound these transparency issues. Training data reflects the historical patterns of human society, including its inequalities and prejudices. A recruitment algorithm trained on the hiring records of a firm that historically employed few women may learn to downgrade female candidates systematically, even if gender is not explicitly included as a variable. Face-recognition systems have demonstrated significantly lower accuracy for certain demographic groups, raising serious concerns about their use in law enforcement and border control contexts. Critics argue that deploying such systems without adequate safeguards effectively encodes existing social disparities into the architecture of digital infrastructure.'
+    },
+    {
+      label: 'F',
+      text: 'Proponents of automated systems counter that human judgement is itself prone to bias, inconsistency, and error. A well-designed algorithm, applied uniformly, may produce fairer outcomes than a process reliant on individual assessors whose decisions vary with mood, fatigue, and unconscious prejudice. The key, they argue, lies not in rejecting innovation but in developing robust methods for auditing algorithms, diversifying the data used to train them, and maintaining meaningful human oversight at critical decision points. This interface between human judgement and machine capability is likely to define debates about governance and accountability for years to come.'
+    },
+    {
+      label: 'G',
+      text: 'The challenge of governing automated systems ultimately reflects a broader tension in technological development: innovation tends to outpace institutional capacity. Legal and regulatory systems designed for earlier eras struggle to address entities and processes that did not exist when foundational rules were established. Achieving the benefits of automation while mitigating its risks requires sustained, interdisciplinary collaboration among engineers, policymakers, social scientists, and affected communities. No single discipline commands the full range of expertise needed. Progress will likely be incremental, contested, and uneven across different sectors and societies, but the alternative — allowing powerful systems to operate without adequate scrutiny — carries risks that most observers regard as unacceptable.'
+    }
+  ],
+  groups: [
+    {
+      type: 'matchingInformation',
+      range: [14, 18],
+      instructions: 'The passage has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G. You may use any letter more than once.',
+      items: [
+        {
+          number: 14,
+          id: 't1-q14',
+          statement: 'a comparison between human decision-making and algorithmic decision-making',
+          answer: 'F',
+          evidence: {
+            paragraph: 'F',
+            quote: 'human judgement is itself prone to bias, inconsistency, and error'
+          },
+          explanation: 'Paragraph F directly compares human and algorithmic judgement.'
+        },
+        {
+          number: 15,
+          id: 't1-q15',
+          statement: 'the difficulty of understanding how automated systems reach their conclusions',
+          answer: 'D',
+          evidence: {
+            paragraph: 'D',
+            quote: 'understanding the basis for that decision can be genuinely difficult'
+          },
+          explanation: 'Paragraph D discusses the opacity of algorithmic decisions.'
+        },
+        {
+          number: 16,
+          id: 't1-q16',
+          statement: 'examples of automated systems used in sectors such as banking and healthcare',
+          answer: 'A',
+          evidence: {
+            paragraph: 'A',
+            quote: 'Banks now approve loan applications through automated systems'
+          },
+          explanation: 'Paragraph A lists banking, hospitals, and logistics as examples.'
+        },
+        {
+          number: 17,
+          id: 't1-q17',
+          statement: 'a warning that the gap between high-paid and low-paid work may widen',
+          answer: 'C',
+          evidence: {
+            paragraph: 'C',
+            quote: 'growing polarisation: high-skill, well-compensated roles at one extreme; low-paid, precarious service work at the other'
+          },
+          explanation: 'Paragraph C describes labour market polarisation.'
+        },
+        {
+          number: 18,
+          id: 't1-q18',
+          statement: 'the view that solving problems with automation requires expertise from many different fields',
+          answer: 'G',
+          evidence: {
+            paragraph: 'G',
+            quote: 'sustained, interdisciplinary collaboration among engineers, policymakers, social scientists, and affected communities'
+          },
+          explanation: 'Paragraph G calls for interdisciplinary collaboration.'
+        }
+      ]
+    },
+    {
+      type: 'summaryCompletion',
+      range: [19, 23],
+      instructions: 'Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.',
+      wordLimit: 'NO MORE THAN TWO WORDS',
+      summaryTitle: 'Problems with Algorithmic Systems',
+      text: 'Automated systems present several concerns beyond job displacement. Because machine learning models function as [[19]], their outputs are hard to explain. Regulators have called for decisions to be [[20]], but implementation is inconsistent. A further problem is [[21]]: systems trained on data reflecting past inequalities may reproduce those inequalities in new contexts. For instance, face-recognition tools show lower accuracy for particular [[22]], which raises concerns when such tools are used in [[23]] and similar applications.',
+      items: [
+        {
+          number: 19,
+          id: 't1-q19',
+          answers: ['black boxes'],
+          evidence: {
+            paragraph: 'D',
+            quote: 'function as what practitioners call "black boxes"'
+          },
+          explanation: 'Paragraph D uses the phrase "black boxes" for opaque models.'
+        },
+        {
+          number: 20,
+          id: 't1-q20',
+          answers: ['explainable'],
+          evidence: {
+            paragraph: 'D',
+            quote: 'requiring that automated decisions be explainable'
+          },
+          explanation: 'Paragraph D states regulators require explainability.'
+        },
+        {
+          number: 21,
+          id: 't1-q21',
+          answers: ['algorithmic bias'],
+          evidence: {
+            paragraph: 'E',
+            quote: 'Concerns about algorithmic bias'
+          },
+          explanation: 'Paragraph E introduces the concept of algorithmic bias.'
+        },
+        {
+          number: 22,
+          id: 't1-q22',
+          answers: ['demographic groups'],
+          evidence: {
+            paragraph: 'E',
+            quote: 'significantly lower accuracy for certain demographic groups'
+          },
+          explanation: 'Paragraph E notes reduced accuracy for demographic groups.'
+        },
+        {
+          number: 23,
+          id: 't1-q23',
+          answers: ['law enforcement', 'border control'],
+          evidence: {
+            paragraph: 'E',
+            quote: 'their use in law enforcement and border control contexts'
+          },
+          explanation: 'Paragraph E mentions law enforcement and border control as application contexts.'
+        }
+      ]
+    },
+    {
+      type: 'multipleChoice',
+      range: [24, 26],
+      instructions: 'Choose the correct letter, A, B, C or D.',
+      items: [
+        {
+          number: 24,
+          id: 't1-q24',
+          question: 'What do labour economists say about the effect of automation on the workforce?',
+          options: {
+            A: 'All workers will eventually find better-paid roles',
+            B: 'Only manual workers face a risk of unemployment',
+            C: 'Middle-income roles are increasingly disappearing',
+            D: 'The transition will be completed within one generation'
+          },
+          answer: 'C',
+          evidence: {
+            paragraph: 'C',
+            quote: 'hollowing-out of the middle'
+          },
+          explanation: 'Paragraph C describes a polarisation that squeezes out middle-income jobs.'
+        },
+        {
+          number: 25,
+          id: 't1-q25',
+          question: 'According to the passage, one economic benefit of automation is that it allows',
+          options: {
+            A: 'organisations to consistently produce output at lower cost',
+            B: 'governments to collect more tax revenue from businesses',
+            C: 'workers to retire earlier with better pension arrangements',
+            D: 'consumers to participate in designing products directly'
+          },
+          answer: 'A',
+          evidence: {
+            paragraph: 'B',
+            quote: 'achieve consistent output at lower expense'
+          },
+          explanation: 'Paragraph B states that automation enables consistent output at lower expense.'
+        },
+        {
+          number: 26,
+          id: 't1-q26',
+          question: 'The author implies that the main challenge in governing automated systems is that',
+          options: {
+            A: 'engineers refuse to cooperate with policymakers',
+            B: 'technology develops more quickly than the rules meant to control it',
+            C: 'automation has no proven economic benefits',
+            D: 'public opposition prevents any regulation being passed'
+          },
+          answer: 'B',
+          evidence: {
+            paragraph: 'G',
+            quote: 'innovation tends to outpace institutional capacity'
+          },
+          explanation: 'Paragraph G describes innovation outpacing regulatory and institutional capacity.'
+        }
+      ]
+    }
+  ]
+};
+
+test01.passages.push(passage2);
+
 console.log(JSON.stringify([test01], null, 2));

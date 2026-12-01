@@ -33,6 +33,36 @@ class VocabularyModule {
         this.copyResetTimers = new WeakMap();
     }
 
+    clearFilters() {
+        this.search = '';
+        this.level = 'both';
+        this.topics.clear();
+        this.container.querySelector('#vocabSearch').value = '';
+        this.container.querySelectorAll('[data-level]').forEach(button => {
+            button.setAttribute('aria-pressed', String(button.dataset.level === 'both'));
+        });
+        this.container.querySelectorAll('[data-topic]').forEach(button => button.setAttribute('aria-pressed', 'false'));
+        this.filterWords();
+        this.render();
+    }
+
+    fitWordTitles(root) {
+        const canvas = document.createElement('canvas');
+        const context = canvas.getContext('2d');
+        if (!context) return;
+        root.querySelectorAll('.word-title').forEach(title => {
+            if (/\s/.test(title.textContent.trim())) return;
+            const style = window.getComputedStyle(title);
+            const fontSize = Number.parseFloat(style.fontSize);
+            const spacing = Number.parseFloat(style.letterSpacing) || 0;
+            context.font = style.font;
+            const measured = context.measureText(title.textContent).width + spacing * Math.max(0, title.textContent.length - 1);
+            if (title.clientWidth && measured > title.clientWidth) {
+                title.style.fontSize = `${Math.max(18, fontSize * title.clientWidth / measured)}px`;
+            }
+        });
+    }
+
     init() {
         this.container = document.getElementById('vocabContent');
         if (!this.container) return;
@@ -47,20 +77,29 @@ class VocabularyModule {
 
     renderShell() {
         this.container.innerHTML = `
-            <div class="vocab-toolbar control-panel">
-                <label class="search-wrap"><span class="eyebrow">FIND A WORD</span>
-                    <input class="field" id="vocabSearch" type="search" placeholder="Search words, definitions..." autocomplete="off">
-                </label>
-                <div class="level-picker">
-                    <span class="eyebrow">LEVEL</span>
-                    <div class="segmented" role="group" aria-label="Vocabulary level">
-                        <button type="button" data-level="both" aria-pressed="true">Both</button>
-                        <button type="button" data-level="intermediate" aria-pressed="false">Intermediate</button>
-                        <button type="button" data-level="advanced" aria-pressed="false">Advanced</button>
+            <details class="vocab-toolbar control-panel" id="vocabFilters">
+                <summary class="vocab-filter-toggle"><span>Filters</span><span class="filter-summary" id="vocabFilterSummary"></span></summary>
+                <div class="vocab-filter-content">
+                    <label class="search-wrap"><span class="eyebrow">FIND A WORD</span>
+                        <input class="field" id="vocabSearch" type="search" placeholder="Search words, definitions..." autocomplete="off">
+                    </label>
+                    <div class="level-picker">
+                        <span class="eyebrow">LEVEL</span>
+                        <div class="segmented" role="group" aria-label="Vocabulary level">
+                            <button type="button" data-level="both" aria-pressed="true">Both</button>
+                            <button type="button" data-level="intermediate" aria-pressed="false">Intermediate</button>
+                            <button type="button" data-level="advanced" aria-pressed="false">Advanced</button>
+                        </div>
+                    </div>
+                    <div class="topic-filter">
+                        <div class="topic-group"><span class="eyebrow">TOPICS</span><div id="topicChips" class="topic-chip-list"></div></div>
+                        <details class="topic-group academic-topic-group">
+                            <summary class="eyebrow">ACADEMIC <span>(5 categories)</span></summary>
+                            <div id="academicTopicChips" class="topic-chip-list"></div>
+                        </details>
                     </div>
                 </div>
-                <div class="topic-filter"><span class="eyebrow">TOPICS · SELECT ANY</span><div id="topicChips" class="topic-chip-list"></div></div>
-            </div>
+            </details>
             <div class="vocab-mode-row">
                 <div class="segmented mode-segment" role="group" aria-label="Vocabulary study mode">
                     <button type="button" data-mode="browse" aria-pressed="true">Browse</button>
@@ -74,8 +113,9 @@ class VocabularyModule {
             <p class="keyboard-hint" id="vocabKeyboardHint"></p>
         `;
         const topics = [...new Set(app.vocabularyData.map(item => item.topic))];
-        const chips = this.container.querySelector('#topicChips');
+        const academicTopics = new Set(['Academic Verbs', 'Academic Adjectives', 'Academic Nouns', 'Linking Words', 'Trends & Data']);
         topics.forEach(topic => {
+            const chips = this.container.querySelector(academicTopics.has(topic) ? '#academicTopicChips' : '#topicChips');
             const button = document.createElement('button');
             button.type = 'button';
             button.className = 'filter-chip';
@@ -124,6 +164,7 @@ class VocabularyModule {
             const nextMode = button.dataset.mode;
             if (nextMode === 'quiz' && this.mode !== 'quiz') this.startQuiz();
             else if (nextMode !== 'quiz') this.mode = nextMode;
+            if (this.mode !== 'browse') this.container.querySelector('#vocabFilters').open = false;
             this.container.querySelectorAll('[data-mode]').forEach(option => option.setAttribute('aria-pressed', String(option.dataset.mode === this.mode)));
             this.render();
         }));
@@ -149,6 +190,15 @@ class VocabularyModule {
     filterWords() {
         this.browsePage = 1;
         this.flippedBrowseCards.clear();
+        const filterSummary = this.container.querySelector('#vocabFilterSummary');
+        if (filterSummary) {
+            const filters = [
+                this.level === 'both' ? 'Both levels' : `${this.level[0].toUpperCase()}${this.level.slice(1)}`,
+                this.topics.size ? [...this.topics].join(', ') : 'All topics'
+            ];
+            if (this.search) filters.push(`Search: ${this.search}`);
+            filterSummary.textContent = filters.join(' · ');
+        }
         this.words = app.vocabularyData.filter(word =>
             (this.level === 'both' || word.level === this.level) &&
             (!this.topics.size || this.topics.has(word.topic)) &&
@@ -162,14 +212,18 @@ class VocabularyModule {
 
     render() {
         const view = this.container.querySelector('#vocabView');
+        const focused = this.mode !== 'browse';
+        document.getElementById('vocabulary').classList.toggle('vocab-focused', focused);
+        document.querySelector('.app-shell').classList.toggle('vocab-focused', focused);
         if (!this.words.length && this.mode !== 'quiz') {
-            view.innerHTML = '<div class="empty-state"><h2>No words match those filters.</h2><p>Try clearing a topic or changing your search.</p></div>';
+            view.innerHTML = '<div class="empty-state"><h2>No words match those filters.</h2><p>Try clearing a topic or changing your search.</p><button class="action-button primary" type="button" data-clear-filters>Clear filters</button></div>';
             this.container.querySelector('#vocabKeyboardHint').textContent = '';
             return;
         }
         if (this.mode === 'browse') this.renderBrowse(view);
         else if (this.mode === 'flashcards') this.renderFlashcard(view);
         else this.renderQuiz(view);
+        this.fitWordTitles(view);
         this.container.querySelector('#vocabKeyboardHint').textContent =
             this.mode === 'flashcards' ? 'SPACE flip · ←/→ move · K know it · L still learning' :
             this.mode === 'quiz' && this.quizType === 'choose' && this.words.length >= 4 &&
@@ -187,12 +241,13 @@ class VocabularyModule {
             const flipped = this.flippedBrowseCards.has(String(word.id));
             const escapedWord = this.escapeAttr(word.word);
             return `
-            <article class="word-card brutal-card ${flipped ? 'flipped' : ''} ${app.userData.vocabularyLearned.includes(word.id) ? 'is-known' : ''}" data-card-id="${this.escapeAttr(word.id)}" tabindex="0" role="button" aria-label="Flip card for '${escapedWord}'" aria-pressed="${flipped}" style="--card-turn:${index % 2 ? '1deg' : '-1deg'}">
+            <article class="word-card brutal-card ${flipped ? 'flipped' : ''} ${app.userData.vocabularyLearned.some(id => String(id) === String(word.id)) ? 'is-known' : ''}" data-card-id="${this.escapeAttr(word.id)}" tabindex="0" role="button" aria-label="Flip card for '${escapedWord}'" aria-pressed="${flipped}" style="--card-turn:${index % 2 ? '1deg' : '-1deg'}">
                 <div class="word-card-inner">
                 <div class="word-card-face word-card-front" aria-hidden="${flipped}" ${flipped ? 'inert' : ''}>
                     <span class="chip" style="--chip-color:${this.color(word.topic)}">${this.escape(word.topic)}</span>
                     <span class="tag">${this.escape(word.level)}</span>
-                    <h2>${this.escape(word.word)}</h2>
+                    ${app.userData.vocabularyLearned.some(id => String(id) === String(word.id)) ? '<span class="known-badge" aria-label="Known word">✓ Known</span>' : ''}
+                    <h2 class="word-title">${this.escape(word.word)}</h2>
                     <p class="ipa">${this.escape(word.pronunciation)}</p>
                     <div class="card-actions">
                         <button class="icon-button speak-button" type="button" data-speak="${this.escapeAttr(word.id)}" aria-label="Hear ${this.escapeAttr(word.word)} pronounced">🔊</button>
@@ -270,7 +325,7 @@ class VocabularyModule {
                 <article class="focus-card ${this.flipped ? 'flipped' : ''}" style="--card-turn:-.6deg" tabindex="0" role="button" aria-label="Flip card for '${this.escapeAttr(word.word)}'" aria-pressed="${this.flipped}" data-focus-card>
                     <div class="focus-card-face focus-card-front" aria-hidden="${this.flipped}" ${this.flipped ? 'inert' : ''}>
                         <div class="focus-card-meta"><span class="chip" style="--chip-color:${this.color(word.topic)}">${this.escape(word.topic)}</span><span class="tag">${this.escape(word.level)}</span></div>
-                        <h2>${this.escape(word.word)}</h2><p class="ipa">${this.escape(word.pronunciation)}</p>
+                        <h2 class="word-title">${this.escape(word.word)}</h2><p class="ipa">${this.escape(word.pronunciation)}</p>
                         <div class="card-actions">
                             <button class="icon-button speak-button" type="button" data-speak="${this.escapeAttr(word.id)}" aria-label="Hear ${this.escapeAttr(word.word)} pronounced">🔊</button>
                             ${this.copyButton(word.word)}
@@ -371,7 +426,7 @@ class VocabularyModule {
             ${tabs}
             <section class="quiz-card brutal-card">
                 <div class="quiz-topline"><span class="eyebrow">ARABIC MEANING</span><span class="mono-counter">${this.quizIndex + 1} / ${this.quiz.length}</span></div>
-                <h2>${this.escape(word.word)}</h2><p class="ipa">${this.escape(word.pronunciation)}</p>
+                <h2 class="word-title">${this.escape(word.word)}</h2><p class="ipa">${this.escape(word.pronunciation)}</p>
                 <div class="quiz-answer-grid">${answers.map((option, index) => `<button type="button" class="quiz-answer ${this.quizAnswered && option.id === word.id ? 'correct' : ''} ${this.quizAnswered && option.id !== word.id && index === this.selectedQuizIndex ? 'incorrect' : ''}" data-answer="${index}" ${this.quizAnswered ? 'disabled' : ''}><kbd>${index + 1}</kbd><span lang="ar" dir="rtl" class="arabic">${this.escape(option.arabicTranslation)}</span></button>`).join('')}</div>
                 <p id="quizNotice" class="notice" aria-live="polite" ${this.quizAnswered ? '' : 'hidden'}>${this.quizAnswered ? (this.quizCorrect ? 'Correct — nicely done!' : `Not quite. The meaning is ${this.escape(word.arabicTranslation)}.`) : ''}</p>
                 ${this.quizAnswered ? '<button class="action-button primary" type="button" data-quiz="next">Next word →</button>' : ''}
@@ -469,19 +524,23 @@ class VocabularyModule {
 
     renderSpellingFeedback(word) {
         const correct = this.spellingCorrect;
+        const answerDetail = `<div class="spelling-answer-detail"><p class="ipa">${this.escape(word.pronunciation)}</p>
+            <button class="icon-button speak-button" type="button" data-speak="${this.escapeAttr(word.id)}" aria-label="Hear ${this.escapeAttr(word.word)} pronounced">🔊</button>
+            ${this.copyButton(word.word)}
+        </div>`;
         const result = correct ? '<span class="stamp spelling-stamp correct-stamp">Correct</span>' :
-            `<span class="stamp spelling-stamp wrong-stamp">Not quite</span>
-             <div class="spelling-diff" aria-label="Spelling comparison">
-                <p><strong>Your answer</strong><code>${this.diffMarkup(this.spellingTyped, word.word, 'typed')}</code></p>
-                <p><strong>Correct spelling</strong><code>${this.diffMarkup(word.word, this.spellingTyped, 'correct')}</code></p>
-             </div>`;
+            '<span class="stamp spelling-stamp wrong-stamp">Not quite</span>';
+        const spellingDiff = `<div class="spelling-diff" aria-label="Spelling comparison">
+            <p><strong>Your answer</strong><code>${this.diffMarkup(this.spellingTyped, word.word, 'typed')}</code></p>
+            <p><strong>Correct spelling</strong><code>${this.diffMarkup(word.word, this.spellingTyped, 'correct')}</code></p>
+        </div>`;
         return `<div class="spelling-feedback" aria-live="polite" role="status">
             ${result}
-            <div class="spelling-answer-detail"><p class="ipa">${this.escape(word.pronunciation)}</p>
-                <button class="icon-button speak-button" type="button" data-speak="${this.escapeAttr(word.id)}" aria-label="Hear ${this.escapeAttr(word.word)} pronounced">🔊</button>
-                ${this.copyButton(word.word)}
-            </div>
-            ${correct ? '' : `<p class="example">${this.highlightExample(word.example, word.word)}</p>`}
+            ${correct ? answerDetail : `<details class="spelling-review"><summary>Review spelling and example</summary>
+                ${spellingDiff}
+                ${answerDetail}
+                <p class="example">${this.highlightExample(word.example, word.word)}</p>
+            </details>`}
         </div>`;
     }
 
@@ -570,7 +629,8 @@ class VocabularyModule {
     handleClick(event) {
         const target = event.target.closest('button, a');
         if (target) {
-            if (target.dataset.speak) this.speak(target.dataset.speak);
+            if (target.dataset.clearFilters !== undefined) this.clearFilters();
+            else if (target.dataset.speak) this.speak(target.dataset.speak);
             else if (target.dataset.copyWord !== undefined) this.copyWord(target, target.dataset.copyWord);
             else if (target.dataset.quizType === 'spell') {
                 this.startQuiz('spell');

@@ -73,6 +73,7 @@ class ReadingModule {
 
     setReadingMode(mode) {
         this.mode = mode;
+        document.querySelector('.app-shell').classList.remove('reading-session-active');
         this.container.querySelectorAll('.reading-mode-btn').forEach(btn => {
             const active = btn.dataset.mode === mode;
             btn.classList.toggle('active', active);
@@ -126,11 +127,13 @@ class ReadingModule {
         this.submitted = false;
         this.highlights.clear();
         this.mobilePane = 'passage';
+        document.querySelector('.app-shell').classList.add('reading-session-active');
         this.container.querySelector('#readingListView').hidden = true;
         this.container.querySelector('#readingResultsView').hidden = true;
         const practice = this.container.querySelector('#readingPracticeView');
         practice.hidden = false;
         this.renderPractice();
+        window.scrollTo({ top: 0, behavior: 'auto' });
         this.startTimer();
     }
 
@@ -154,9 +157,11 @@ class ReadingModule {
                     <div class="highlight-tools"><button class="action-button" type="button" data-reading-action="clear-highlights">Clear highlights</button></div>
                 </article>
                 <section class="questions-pane mobile-hidden" data-practice-pane="questions" aria-label="Questions">
-                    <div class="questions-head"><h3>Questions</h3><span class="mono-counter">${passage.questions.length} total</span></div>
-                    <nav class="question-nav" aria-label="Jump to question">${passage.questions.map((question, index) => `<button type="button" class="question-nav-button" data-jump-question="${index}" aria-label="Go to question ${index + 1}">${index + 1}</button>`).join('')}</nav>
-                    <div class="question-list">${passage.questions.map((question, index) => this.renderQuestion(question, index)).join('')}</div>
+                    <div class="questions-scroll">
+                        <div class="questions-head"><h3>Questions</h3><span class="mono-counter">${passage.questions.length} total</span></div>
+                        <nav class="question-nav" aria-label="Jump to question">${passage.questions.map((question, index) => `<button type="button" class="question-nav-button" data-jump-question="${index}" aria-label="Go to question ${index + 1}">${index + 1}</button>`).join('')}</nav>
+                        <div class="question-list">${passage.questions.map((question, index) => this.renderQuestion(question, index)).join('')}</div>
+                    </div>
                     <div class="submit-row"><p class="submit-hint" id="submitHint"></p><button class="action-button primary submit-reading" type="button" data-reading-action="submit">${this.submitted ? 'Show results' : 'Submit answers'}</button></div>
                 </section>
             </div>`;
@@ -214,8 +219,10 @@ class ReadingModule {
             }
         } else if (button.dataset.readingAction === 'list') {
             this.stopTimer();
+            document.querySelector('.app-shell').classList.remove('reading-session-active');
             this.container.querySelector('#readingPracticeView').hidden = true;
             this.container.querySelector('#readingListView').hidden = false;
+            window.scrollTo({ top: 0, behavior: 'auto' });
         } else if (button.dataset.readingAction === 'clear-highlights') {
             this.highlights.clear();
             this.renderPractice();
@@ -274,6 +281,7 @@ class ReadingModule {
             return;
         }
         this.stopTimer();
+        document.querySelector('.app-shell').classList.remove('reading-session-active');
         const questions = this.currentPassage.questions;
         const score = questions.filter(question => this.isCorrect(question)).length;
         app.markReadingCompleted(this.currentPassage.id, score, questions.length);

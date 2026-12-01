@@ -114,6 +114,7 @@ class ReadingTestModule {
 
     renderTestList() {
         this.stopTimer();
+        document.querySelector('.app-shell').classList.remove('reading-session-active');
         this.currentTest = null;
         const savedAttempt = this.readSavedAttempt();
         const testsHTML = app.readingTestsData.map(test => {
@@ -163,9 +164,11 @@ class ReadingTestModule {
         this.timeRemaining = Number(test.timeLimitMinutes) * 60;
         this.deadline = Date.now() + this.timeRemaining * 1000;
         this.mobilePane = 'passage';
+        document.querySelector('.app-shell').classList.add('reading-session-active');
         this.submitted = false;
         this.submittedMessage = '';
         this.renderExamScreen();
+        window.scrollTo({ top: 0, behavior: 'auto' });
         this.startTimer();
         this.autosave();
     }
@@ -203,15 +206,18 @@ class ReadingTestModule {
         ));
         this.deadline = Date.now() + this.timeRemaining * 1000;
         this.mobilePane = 'passage';
+        document.querySelector('.app-shell').classList.add('reading-session-active');
         this.submitted = false;
         this.submittedMessage = '';
         this.renderExamScreen();
+        window.scrollTo({ top: 0, behavior: 'auto' });
         if (this.timeRemaining === 0) this.autoSubmitTest();
         else this.startTimer();
     }
 
     renderExamScreen() {
         if (!this.currentTest) return;
+        document.querySelector('.app-shell').classList.add('reading-session-active');
         this.container.innerHTML = `
             <div class="ft-exam-screen">
                 <header class="ft-top-bar">

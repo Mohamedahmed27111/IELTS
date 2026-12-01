@@ -10,7 +10,12 @@ window.TOPIC_COLORS = Object.freeze({
     'Work & Careers': '#B8E8D0',
     'Science & Research': '#9FE8E2',
     'Urban Life & Transport': '#C5D97C',
-    'History & Culture': '#FFD6A0'
+    'History & Culture': '#FFD6A0',
+    'Academic Verbs': '#A7E8C3',
+    'Academic Adjectives': '#C8B8FF',
+    'Academic Nouns': '#FFE08A',
+    'Linking Words': '#A9D9FF',
+    'Trends & Data': '#FFB7A2'
 });
 
 class IELTSApp {
@@ -96,6 +101,15 @@ class IELTSApp {
             tab.setAttribute('aria-current', active ? 'page' : 'false');
         });
         this.currentTab = tabName;
+        const practiceView = document.querySelector('#readingPracticeView');
+        const activeTest = document.querySelector('.ft-exam-screen');
+        const readingSessionActive = tabName === 'reading' && (
+            (practiceView && !practiceView.hidden && window.readingModule.currentPassage && window.readingModule.mode === 'practice') ||
+            (activeTest && window.readingTestModule.currentTest && window.readingModule.mode === 'fulltest')
+        );
+        document.querySelector('.app-shell').classList.toggle('reading-session-active', Boolean(readingSessionActive));
+        document.querySelector('.app-shell').classList.toggle('vocab-focused', tabName === 'vocabulary' && window.vocabularyModule.mode !== 'browse');
+        window.scrollTo({ top: 0, behavior: 'auto' });
         if (tabName === 'vocabulary') window.vocabularyModule.onActivate?.();
         if (tabName === 'reading') {
             window.readingModule.init();

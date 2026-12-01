@@ -29,14 +29,17 @@ class ProgressModule {
                 <div class="topic-progress-track" role="progressbar" aria-label="${this.escapeAttr(topic)} words known" aria-valuemin="0" aria-valuemax="${words.length}" aria-valuenow="${known}"><span style="width:${percent}%;--bar-color:${this.color(topic)}"></span></div>
             </div>`;
         }).join('');
-        const bestScores = app.readingData.map(passage => {
+        const attemptedPassages = [];
+        const unattemptedPassages = [];
+        app.readingData.forEach(passage => {
             const best = app.userData.readingBestScores[String(passage.id)];
-            return `<article class="best-score-tile" style="--tile-color:${this.color(passage.topic)}">
+            const tile = `<article class="best-score-tile" style="--tile-color:${this.color(passage.topic)}">
                 <span class="chip" style="--chip-color:${this.color(passage.topic)}">${this.escape(passage.topic)}</span>
                 <h3>${this.escape(passage.title)}</h3>
                 <p>${best ? `<strong>${best.score} / ${best.total}</strong> best score` : '<span class="unattempted">Not attempted</span>'}</p>
             </article>`;
-        }).join('');
+            (best ? attemptedPassages : unattemptedPassages).push(tile);
+        });
 
         this.container.innerHTML = `
             <div class="progress-summary bento-grid">
@@ -51,7 +54,8 @@ class ProgressModule {
             </section>
             <section class="progress-panel">
                 <div class="progress-section-heading"><div><p class="eyebrow">KEEP YOUR EDGE</p><h2>Best reading scores</h2></div></div>
-                <div class="best-score-grid">${bestScores}</div>
+                ${attemptedPassages.length ? `<div class="best-score-grid">${attemptedPassages.join('')}</div>` : '<p>No passages attempted yet.</p>'}
+                ${unattemptedPassages.length ? `<details class="unattempted-passages"><summary>Not attempted (${unattemptedPassages.length})</summary><div class="best-score-grid">${unattemptedPassages.join('')}</div></details>` : ''}
             </section>
             <section class="reset-panel control-panel">
                 <div><p class="eyebrow">START FRESH</p><h2>Reset all progress</h2><p>This clears known words, streak, scores, and saved passage results from this browser.</p></div>
